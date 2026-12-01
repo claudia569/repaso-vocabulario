@@ -143,6 +143,7 @@ def preparar(fichas):
 
 
 CSS = """
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
 *,*::before,*::after{box-sizing:border-box}
 :root{
   --azul:#1268b3; --cian:#00b0f0; --verde:#00a94f; --verdeclaro:#92d050;
@@ -252,6 +253,74 @@ button.acc:disabled{opacity:.4;cursor:default}
   .botones button.acc{flex:1 1 auto}
   .palabra{font-size:28px}
   .definicion{font-size:17px}
+}
+
+/* ===== Versión visual 2 (prueba): más color, letra redonda, tarjetas suaves ===== */
+:root{
+  --azul:#2b6cb0; --cian:#0ea5e9; --verde:#16a34a; --verdeclaro:#a3e635;
+  --rojo:#f43f5e; --rojoosc:#be185d; --ambar:#f59e0b;
+  --gris:#f5f7fb; --borde:#e2e8f0; --texto:#1e293b;
+}
+body{font-family:"Nunito","Segoe UI",system-ui,sans-serif;
+     background:linear-gradient(160deg,#eef4ff 0%,#faf7ff 100%);background-attachment:fixed}
+#indice{background:#fff;border-right:none;box-shadow:4px 0 18px rgba(30,41,59,.06)}
+#indice h1{font-size:19px;font-weight:800;color:#1e3a5f}
+#indice h1 small{font-weight:600;color:#64748b;font-size:13px}
+#buscar{border:2px solid #e2e8f0;border-radius:999px;padding:9px 16px;font-family:inherit;
+        font-size:14px;outline:none}
+#buscar:focus{border-color:var(--cian)}
+.grupo{background:#f8fafc;color:#475569;font-weight:800;letter-spacing:.08em;border-color:#eef2f7}
+.item{border-bottom:none;margin:2px 10px;border-radius:10px;padding:9px 12px;
+      font-weight:600;font-size:15px;color:#334155}
+.item:hover{background:#eef6ff}
+.item.activo{background:linear-gradient(135deg,#2b6cb0,#0ea5e9);color:#fff;
+             box-shadow:0 4px 10px rgba(43,108,176,.25)}
+.item .u{font-weight:700;font-size:11px;background:#eef2f7;color:#475569;
+         border-radius:999px;padding:2px 8px}
+.item.activo .u{background:rgba(255,255,255,.25);color:#fff}
+#panel{padding:28px 34px 44px}
+.cabecera{margin-bottom:20px}
+.cabecera .titulo{font-size:38px;font-weight:800;color:#1e3a5f}
+.cabecera .meta{font-size:14px;font-weight:700;color:#2b6cb0;background:#e0efff;
+                padding:5px 12px;border-radius:999px}
+button.acc{border:none;background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;
+           color:#334155;box-shadow:0 1px 3px rgba(15,23,42,.12);transition:transform .1s}
+button.acc:hover{background:#f1f5f9;transform:translateY(-1px)}
+#abrir{background:#2b6cb0;color:#fff}
+#abrir:hover{background:#245d99}
+.ficha{gap:14px}
+.bloque{border:none;border-radius:18px;background:#fff;
+        box-shadow:0 6px 18px rgba(30,58,95,.08)}
+.bloque > h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;
+             padding:10px 14px}
+.b-fon>h2{background:linear-gradient(135deg,#2b6cb0,#3b82f6)}
+.b-esc>h2{background:linear-gradient(135deg,#0ea5e9,#22d3ee)}
+.b-def>h2{background:linear-gradient(135deg,#16a34a,#22c55e)}
+.b-dib>h2{background:linear-gradient(135deg,#84cc16,#bef264);color:#1a2e05}
+.b-sin>h2{background:linear-gradient(135deg,#f43f5e,#fb7185)}
+.b-ant>h2{background:linear-gradient(135deg,#be185d,#db2777)}
+.b-fra>h2{background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#451a03}
+.cuerpo{background:#fbfcfe}
+.tapa{background:repeating-linear-gradient(45deg,#f8fafc 0 10px,#f1f5f9 10px 20px);
+      color:#475569;font-weight:700;font-size:15px}
+.tapa:hover{background:repeating-linear-gradient(45deg,#eef6ff 0 10px,#e0efff 10px 20px);
+            color:#2b6cb0}
+.palabra{font-size:46px;font-weight:800;color:#1e3a5f}
+.definicion{font-size:21px;color:#334155}
+.frase{font-size:20px;color:#334155;font-style:italic}
+.silabas span{background:#eef6ff;border:none;color:#1e3a5f;border-radius:999px;
+              padding:5px 14px;font-weight:700}
+.fonemas img{border-radius:12px;box-shadow:0 2px 6px rgba(15,23,42,.10)}
+.ilustra{border-radius:14px;box-shadow:0 2px 8px rgba(15,23,42,.10)}
+.sa{width:104px}
+.sa img{width:84px;height:84px;border-radius:14px;border:none;
+        box-shadow:0 2px 6px rgba(15,23,42,.10)}
+.sa span{font-size:14px;font-weight:800;color:#334155}
+.altavoz{font-size:22px;opacity:.7}
+.creditos{font-size:12px;color:#64748b}
+@media (max-width:760px){
+  .cabecera .titulo{font-size:30px}
+  .palabra{font-size:36px}
 }
 """
 
@@ -443,6 +512,7 @@ def generar(etapa, fichas):
 
 
 INDICE_CSS = """
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#22262b;
      background:#e9ecef;display:flex;justify-content:center;padding:48px 20px}
@@ -460,6 +530,21 @@ a.etapa:hover{border-color:#1268b3;background:#f4f9fe}
 .pendiente{opacity:.5;border-style:dashed;cursor:default}
 .pie{margin-top:26px;font-size:12px;color:#79828f;line-height:1.5}
 .pie a{color:#5b6472}
+/* Versión visual 2 (prueba) */
+body{font-family:"Nunito","Segoe UI",system-ui,sans-serif;
+     background:linear-gradient(160deg,#eef4ff 0%,#faf7ff 100%);min-height:100vh}
+.caja{border:none;border-radius:22px;padding:36px 38px;box-shadow:0 12px 32px rgba(30,58,95,.12)}
+h1{font-size:32px;font-weight:800;color:#1e3a5f}
+.sub{font-size:16px;color:#475569}
+.etapa{border:none;border-radius:16px;padding:18px 20px;margin-bottom:14px;
+       background:#f8fafc;box-shadow:0 2px 8px rgba(30,58,95,.06);
+       transition:transform .12s,box-shadow .12s}
+a.etapa:hover{background:#eef6ff;transform:translateY(-2px);box-shadow:0 6px 16px rgba(43,108,176,.15)}
+.etapa strong{font-size:20px;font-weight:800;color:#1e3a5f}
+.etapa small{font-size:14px;font-weight:600}
+.etapa .n{background:#e0efff;color:#2b6cb0;font-weight:700;border-radius:999px;padding:4px 12px}
+.pendiente{background:#f8fafc;border:2px dashed #cbd5e1}
+.pendiente .n{background:#e2e8f0;color:#64748b}
 """
 
 
