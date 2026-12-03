@@ -128,7 +128,14 @@ def preparar(fichas):
             "cursoNombre": f["curso_nombre"],
             "unidad": f["unidad"],
             "palabra": f["palabra"],
-            "fonemas": [{"letra": x, "src": src_articulema(x)} for x in f["fonemas"]],
+            # Si el power trae su slide de sonidos, se usan SUS bocas (con la letra real
+            # de la palabra: J, V, Z…); si no, el set genérico ARTICULEMAS/.
+            # Si el power no trae slide de sonidos (INF3 U3-U10), no se muestran bocas
+            # genéricas: podrían no coincidir con la letra real. Solo quedan las sílabas.
+            "fonemas": ([{"letra": x, "src": src_img(c, n)}
+                         for x, n in zip(f["fonemas"], f["fonemas_img"])]
+                        if f.get("fonemas_img") and len(f["fonemas_img"]) == len(f["fonemas"])
+                        else []),
             "silabas": f.get("silabas", []),
             "definicion": f["definicion"],
             "dibujo": src_img(c, f.get("img_dibujo")),
@@ -322,6 +329,29 @@ button.acc:hover{background:#f1f5f9;transform:translateY(-1px)}
   .cabecera .titulo{font-size:30px}
   .palabra{font-size:36px}
 }
+
+/* ===== Menú lateral plegable: por defecto oculto, para ver solo el repaso ===== */
+body{display:block}
+#indice{position:fixed;top:0;left:0;bottom:0;width:300px;max-width:88vw;height:auto;z-index:30;
+        transform:translateX(-105%);transition:transform .25s ease;
+        box-shadow:6px 0 28px rgba(15,23,42,.18);border-bottom:none}
+body.menu-abierto #indice{transform:none}
+#velo{position:fixed;inset:0;background:rgba(15,23,42,.35);z-index:20;display:none}
+body.menu-abierto #velo{display:block}
+#lista{max-height:none}
+#btn-menu{font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;
+          border:none;border-radius:999px;padding:8px 16px;color:#fff;background:var(--azul);
+          box-shadow:0 2px 6px rgba(15,23,42,.15)}
+#btn-menu:hover{filter:brightness(1.08)}
+#cerrar-menu{position:absolute;top:10px;right:12px;border:none;background:#f1f5f9;
+             border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;color:#475569}
+#sel-curso{font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;
+          border:2px solid var(--azul);border-radius:999px;padding:6px 12px;color:var(--azul);
+          background:#fff}
+#sel-curso:focus{outline:3px solid rgba(37,99,235,.25)}
+@media (max-width:760px){
+  #indice{width:300px;height:auto;position:fixed;border-bottom:none}
+}
 """
 
 JS = r"""
@@ -342,11 +372,24 @@ function leerHash(){
 
 function claveGrupo(f){ return f.cursoNombre + " · " + f.unidad; }
 
+/* Curso elegido en el desplegable ("" = todos los cursos) */
+let cursoSel = "";
+const visible = i => !cursoSel || FICHAS[i].curso === cursoSel;
+function vecina(i, paso){
+  for (let j = i + paso; j >= 0 && j < FICHAS.length; j += paso) if (visible(j)) return j;
+  return -1;
+}
+function actualizarFlechas(){
+  $("#prev").disabled = vecina(actual, -1) < 0;
+  $("#next").disabled = vecina(actual, 1) < 0;
+}
+
 function pintarIndice(filtro=""){
   const lista = $("#lista"); lista.innerHTML = "";
   const f = filtro.trim().toLowerCase();
   let grupo = null;
   FICHAS.forEach((ficha, i) => {
+    if (!visible(i)) return;
     if (f && !ficha.palabra.toLowerCase().includes(f)
           && !ficha.cursoNombre.toLowerCase().includes(f)
           && !ficha.unidad.toLowerCase().includes(f)) return;
@@ -396,8 +439,10 @@ function mostrar(i){
   $("#titulo").textContent = f.palabra;
   $("#meta").textContent = `${f.cursoNombre} · Unidad ${f.unidad.replace("U","")}`;
 
-  const fon = `<div class="fonemas">${f.fonemas.map(x =>
-      x.src ? `<img src="${x.src}" alt="${x.letra}">` : `<span>${x.letra}</span>`).join("")}</div>`
+  const fon = (f.fonemas.length
+      ? `<div class="fonemas">${f.fonemas.map(x =>
+          x.src ? `<img src="${x.src}" alt="${x.letra}">` : `<span>${x.letra}</span>`).join("")}</div>`
+      : "")
     + (f.silabas.length
         ? `<div class="silabas">${f.silabas.map(s => `<span>👏 ${s}</span>`).join("")}</div>`
         : "");
@@ -407,7 +452,7 @@ function mostrar(i){
       onclick="event.stopPropagation();decir('${f.palabra.replace(/'/g,"\\'")}')">🔊</button>`;
 
   $("#ficha").innerHTML =
-      bloque("b-fon", "Conciencia fonémica", fon)
+      bloque("b-fon", f.fonemas.length ? "Conciencia fonémica" : "Sílabas", fon)
     + bloque("b-esc", "Escritura", esc)
     + bloque("b-def", "Definición", `<div class="definicion">${f.definicion || ""}</div>`)
     + bloque("b-dib", "Dibujo", f.dibujo
@@ -428,8 +473,10 @@ function mostrar(i){
   const h = "#" + encodeURIComponent(f.palabra) + (abrirPorDefecto ? ",abrir" : "");
   history.replaceState(null, "", h);
 
-  $("#prev").disabled = i === 0;
-  $("#next").disabled = i === FICHAS.length - 1;
+  if ($("#sel-curso") && cursoSel && FICHAS[i].curso !== cursoSel){
+    cursoSel = ""; $("#sel-curso").value = "";   // se abrió por URL una palabra de otro curso
+  }
+  actualizarFlechas();
   pintarIndice($("#buscar").value);
   document.querySelector(".item.activo")?.scrollIntoView({block:"nearest"});
 }
@@ -447,14 +494,32 @@ function todos(abrir){
 
 document.addEventListener("DOMContentLoaded", () => {
   $("#buscar").addEventListener("input", e => pintarIndice(e.target.value));
-  $("#prev").onclick = () => mostrar(Math.max(0, actual - 1));
-  $("#next").onclick = () => mostrar(Math.min(FICHAS.length - 1, actual + 1));
+  const menu = abrir => {
+    document.body.classList.toggle("menu-abierto", abrir);
+    if (abrir) setTimeout(() => $("#buscar").focus(), 260);
+  };
+  $("#btn-menu").onclick = () => menu(!document.body.classList.contains("menu-abierto"));
+  $("#cerrar-menu").onclick = () => menu(false);
+  $("#velo").onclick = () => menu(false);
+  // al elegir una palabra del índice, el menú se esconde solo
+  $("#lista").addEventListener("click", e => { if (e.target.closest(".item")) menu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
+  const sel = $("#sel-curso");
+  if (sel) sel.onchange = () => {
+    cursoSel = sel.value;
+    // salta a la primera palabra del curso elegido (si ya estás en él, te quedas)
+    const j = visible(actual) ? actual : FICHAS.findIndex((_, k) => visible(k));
+    mostrar(j);
+  };
+  $("#prev").onclick = () => { const j = vecina(actual, -1); if (j >= 0) mostrar(j); };
+  $("#next").onclick = () => { const j = vecina(actual, 1); if (j >= 0) mostrar(j); };
   $("#abrir").onclick = () => todos(true);
   $("#cerrar").onclick = () => { abrirPorDefecto = false; todos(false); };
   document.addEventListener("keydown", e => {
     if (e.target.tagName === "INPUT") return;
-    if (e.key === "ArrowLeft" && actual > 0) mostrar(actual - 1);
-    if (e.key === "ArrowRight" && actual < FICHAS.length - 1) mostrar(actual + 1);
+    if (e.target.tagName === "SELECT") return;
+    if (e.key === "ArrowLeft"  && vecina(actual, -1) >= 0) mostrar(vecina(actual, -1));
+    if (e.key === "ArrowRight" && vecina(actual, 1)  >= 0) mostrar(vecina(actual, 1));
   });
   mostrar(leerHash());
 });
@@ -464,6 +529,16 @@ document.addEventListener("DOMContentLoaded", () => {
 def generar(etapa, fichas):
     datos = json.dumps(preparar(fichas), ensure_ascii=False, separators=(",", ":"))
     cursos = sorted({f["curso_nombre"] for f in fichas})
+    # desplegable de curso: solo si la etapa tiene más de uno (Infantil sí, Primaria aún no)
+    orden = []
+    for f in fichas:
+        if (f["curso"], f["curso_nombre"]) not in orden:
+            orden.append((f["curso"], f["curso_nombre"]))
+    selector_curso = ""
+    if len(orden) > 1:
+        ops = "".join(f'<option value="{c}">{n}</option>' for c, n in orden)
+        selector_curso = ('<select id="sel-curso" title="Elegir curso">'
+                          f'<option value="">Todos los cursos</option>{ops}</select>')
     html = f"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -473,7 +548,9 @@ def generar(etapa, fichas):
 <style>{CSS}</style>
 </head>
 <body>
+<div id="velo"></div>
 <aside id="indice">
+  <button id="cerrar-menu" title="Cerrar el menú">✕</button>
   <h1>Repaso de vocabulario<small>{etapa} · {len(fichas)} palabras</small></h1>
   <input id="buscar" type="search" placeholder="Buscar palabra o unidad…" autocomplete="off">
   <div id="lista"></div>
@@ -484,6 +561,8 @@ def generar(etapa, fichas):
     <h2 class="titulo" id="titulo"></h2>
     <span class="meta" id="meta"></span>
     <div class="botones">
+      {selector_curso}
+      <button id="btn-menu" title="Ver la lista de palabras">☰ Palabras</button>
       <button class="acc" id="prev">← Anterior</button>
       <button class="acc" id="next">Siguiente →</button>
       <button class="acc" id="abrir">Destapar todo</button>

@@ -3,6 +3,7 @@
   "curso": "INF3",
   "unidad": "U1",
   "archivo": "U1_DEBAJO_INF3.pptx",
+  "slides": 11,
   "palabra": "DEBAJO",
   "img_dibujo": "INF3_U1_DEBAJO_dibujo.webp",
   "fonemas": [
@@ -13,6 +14,14 @@
    "GJ",
    "O"
   ],
+  "fonemas_img": [
+   "INF3_U1_DEBAJO_fon1.webp",
+   "INF3_U1_DEBAJO_fon2.webp",
+   "INF3_U1_DEBAJO_fon3.webp",
+   "INF3_U1_DEBAJO_fon4.webp",
+   "INF3_U1_DEBAJO_fon5.webp",
+   "INF3_U1_DEBAJO_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -20,6 +29,7 @@
    "BA",
    "JO"
   ],
+  "contexto": "EL PERRO SE TUMBA DEBAJO DEL ÁRBOL PARA REFRESCARSE A LA SOMBRA. LAS ZAPATILLAS ESTÁN DEBAJO DE LA CAMA, ESPERANDO A QUE LAS BUSQUEMOS. 👟",
   "definicion": "DEBAJO 🔽 SIGNIFICA ESTAR EN LA PARTE DE ABAJO DE ALGO.",
   "sinonimos": [
    {
@@ -58,6 +68,7 @@
   "curso": "INF3",
   "unidad": "U1",
   "archivo": "U1_DENTRO_INF3.pptx",
+  "slides": 11,
   "palabra": "DENTRO",
   "img_dibujo": "INF3_U1_DENTRO_dibujo.webp",
   "fonemas": [
@@ -68,12 +79,21 @@
    "R",
    "O"
   ],
+  "fonemas_img": [
+   "INF3_U1_DENTRO_fon1.webp",
+   "INF3_U1_DENTRO_fon2.webp",
+   "INF3_U1_DENTRO_fon3.webp",
+   "INF3_U1_DENTRO_fon4.webp",
+   "INF3_U1_DENTRO_fon5.webp",
+   "INF3_U1_DENTRO_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "DEN",
    "TRO"
   ],
+  "contexto": "EL JUGUETE ESTÁ DENTRO DE LA CAJA, ESPERANDO A QUE LO SAQUEMOS PARA JUGAR. LOS LÁPICES ESTÁN DENTRO DEL ESTUCHE, BIEN GUARDADOS. ✏",
   "definicion": "DENTRO 🔽 SIGNIFICA ESTAR EN LA PARTE DE ADENTRO DE ALGO.",
   "sinonimos": [
    {
@@ -112,6 +132,7 @@
   "curso": "INF3",
   "unidad": "U1",
   "archivo": "U1_ENCIMA_INF3.pptx",
+  "slides": 11,
   "palabra": "ENCIMA",
   "img_dibujo": "INF3_U1_ENCIMA_dibujo.webp",
   "fonemas": [
@@ -122,6 +143,14 @@
    "M",
    "A"
   ],
+  "fonemas_img": [
+   "INF3_U1_ENCIMA_fon1.webp",
+   "INF3_U1_ENCIMA_fon2.webp",
+   "INF3_U1_ENCIMA_fon3.webp",
+   "INF3_U1_ENCIMA_fon4.webp",
+   "INF3_U1_ENCIMA_fon5.webp",
+   "INF3_U1_ENCIMA_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -129,6 +158,7 @@
    "CI",
    "MA"
   ],
+  "contexto": "EL GATO SE SUBE ENCIMA DE LA MESA PARA MIRAR POR LA VENTANA. EL LIBRO ESTÁ ENCIMA DEL ESCRITORIO, LISTO PARA LEER. 📚",
   "definicion": "ENCIMA 🔼 SIGNIFICA ESTAR EN LA PARTE DE ARRIBA DE ALGO.",
   "sinonimos": [
    {
@@ -167,6 +197,7 @@
   "curso": "INF3",
   "unidad": "U2",
   "archivo": "U2_AHORA_INF3.pptx",
+  "slides": 11,
   "palabra": "AHORA",
   "img_dibujo": "INF3_U2_AHORA_dibujo.webp",
   "fonemas": [
@@ -176,6 +207,13 @@
    "R",
    "A"
   ],
+  "fonemas_img": [
+   "INF3_U2_AHORA_fon1.webp",
+   "INF3_U2_AHORA_fon2.webp",
+   "INF3_U2_AHORA_fon3.webp",
+   "INF3_U2_AHORA_fon4.webp",
+   "INF3_U2_AHORA_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
@@ -183,6 +221,7 @@
    "HO",
    "RA"
   ],
+  "contexto": "EL NIÑO JUEGA AHORA EN EL PARQUE CON SUS AMIGOS. AHORA ES EL MOMENTO DE MERENDAR JUNTOS. 🍎",
   "definicion": "AHORA ⏰ SIGNIFICA EN ESTE MOMENTO, JUSTO EN EL PRESENTE.",
   "sinonimos": [
    {
@@ -221,6 +260,7 @@
   "curso": "INF3",
   "unidad": "U2",
   "archivo": "U2_ANTES_INF3.pptx",
+  "slides": 11,
   "palabra": "ANTES",
   "img_dibujo": "INF3_U2_ANTES_dibujo.webp",
   "fonemas": [
@@ -230,12 +270,20 @@
    "E",
    "S"
   ],
+  "fonemas_img": [
+   "INF3_U2_ANTES_fon1.webp",
+   "INF3_U2_ANTES_fon2.webp",
+   "INF3_U2_ANTES_fon3.webp",
+   "INF3_U2_ANTES_fon4.webp",
+   "INF3_U2_ANTES_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "AN",
    "TES"
   ],
+  "contexto": "EL NIÑO SE LAVA LAS MANOS ANTES DE COMER. ANTES DE DORMIR, SE PONE EL PIJAMA Y SE CEPILLA LOS DIENTES. 🪟",
   "definicion": "ANTES ⏪ SIGNIFICA QUE ALGO PASA PRIMERO QUE OTRA COSA.",
   "sinonimos": [
    {
@@ -274,6 +322,7 @@
   "curso": "INF3",
   "unidad": "U2",
   "archivo": "U2_DESPUÉS_INF3.pptx",
+  "slides": 11,
   "palabra": "DESPUÉS",
   "img_dibujo": "INF3_U2_DESPUES_dibujo.webp",
   "fonemas": [
@@ -285,12 +334,22 @@
    "E",
    "S"
   ],
+  "fonemas_img": [
+   "INF3_U2_DESPUES_fon1.webp",
+   "INF3_U2_DESPUES_fon2.webp",
+   "INF3_U2_DESPUES_fon3.webp",
+   "INF3_U2_DESPUES_fon4.webp",
+   "INF3_U2_DESPUES_fon5.webp",
+   "INF3_U2_DESPUES_fon6.webp",
+   "INF3_U2_DESPUES_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
    "DES",
    "PUÉS"
   ],
+  "contexto": "EL NIÑO SE LAVA LOS DIENTES DESPUÉS DE COMER. DESPUÉS DEL COLEGIO, VAMOS AL PARQUE A JUGAR. 🎠",
   "definicion": "DESPUÉS ⏩ SIGNIFICA QUE ALGO PASA MÁS TARDE QUE OTRA COSA.",
   "sinonimos": [
    {
@@ -329,6 +388,7 @@
   "curso": "INF3",
   "unidad": "U3",
   "archivo": "U3_MUCHO_INF3.pptx",
+  "slides": 8,
   "palabra": "MUCHO",
   "img_dibujo": "INF3_U3_MUCHO_dibujo.webp",
   "fonemas": [
@@ -337,12 +397,14 @@
    "CH",
    "O"
   ],
-  "fonemas_pptx": 4,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "MU",
    "CHO"
   ],
+  "contexto": "EN LA FIESTA HAY MUCHOS GLOBOS. 🎈",
   "definicion": "MUCHO 📦 SIGNIFICA UNA CANTIDAD GRANDE DE ALGO.",
   "sinonimos": [
    {
@@ -381,6 +443,7 @@
   "curso": "INF3",
   "unidad": "U3",
   "archivo": "U3_NADA_INF3.pptx",
+  "slides": 8,
   "palabra": "NADA",
   "img_dibujo": "INF3_U3_NADA_dibujo.webp",
   "fonemas": [
@@ -389,12 +452,14 @@
    "D",
    "A"
   ],
-  "fonemas_pptx": 4,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "NA",
    "DA"
   ],
+  "contexto": "EN EL PLATO NO QUEDA NADA. 🍽",
   "definicion": "NADA 🚫 SIGNIFICA NINGUNA CANTIDAD, CERO DE ALGO.",
   "sinonimos": [
    {
@@ -424,7 +489,7 @@
     "img": "INF3_U3_NADA_ant3.webp"
    }
   ],
-  "frase": "EL FRASCO DE GALLETAS NO TIENE NADA 🍪",
+  "frase": "EL FRASCO NO TIENE NADA 🍪",
   "img_frase": "INF3_U3_NADA_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -433,6 +498,7 @@
   "curso": "INF3",
   "unidad": "U3",
   "archivo": "U3_POCO_INF3.pptx",
+  "slides": 8,
   "palabra": "POCO",
   "img_dibujo": "INF3_U3_POCO_dibujo.webp",
   "fonemas": [
@@ -441,12 +507,14 @@
    "K",
    "O"
   ],
-  "fonemas_pptx": 4,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "PO",
    "CO"
   ],
+  "contexto": "EL VASO TIENE POCA AGUA. 🥛",
   "definicion": "POCO 📩 SIGNIFICA UNA CANTIDAD PEQUEÑA DE ALGO.",
   "sinonimos": [
    {
@@ -476,7 +544,7 @@
     "img": "INF3_U3_POCO_ant3.webp"
    }
   ],
-  "frase": "LA MOCHILA TIENE POCOS LIBROS 📚",
+  "frase": "LA TARTA TIENE POCAS VELAS 🎂",
   "img_frase": "INF3_U3_POCO_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -485,6 +553,7 @@
   "curso": "INF3",
   "unidad": "U4",
   "archivo": "U4_DECIR_INF3.pptx",
+  "slides": 8,
   "palabra": "DECIR",
   "img_dibujo": "INF3_U4_DECIR_dibujo.webp",
   "fonemas": [
@@ -494,12 +563,14 @@
    "I",
    "R"
   ],
-  "fonemas_pptx": 5,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "DE",
    "CIR"
   ],
+  "contexto": "EL NIÑO DICE BUENAS NOCHES. 🌙",
   "definicion": "DECIR 🗣 SIGNIFICA EXPRESAR ALGO CON PALABRAS.",
   "sinonimos": [
    {
@@ -529,7 +600,7 @@
     "img": "INF3_U4_DECIR_ant3.webp"
    }
   ],
-  "frase": "EL LORO SABE DECIR PALABRAS BONITAS 🦜",
+  "frase": "EL LORO DICE HOLA 🦜",
   "img_frase": "INF3_U4_DECIR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -538,6 +609,7 @@
   "curso": "INF3",
   "unidad": "U4",
   "archivo": "U4_PENSAR_INF3.pptx",
+  "slides": 8,
   "palabra": "PENSAR",
   "img_dibujo": "INF3_U4_PENSAR_dibujo.webp",
   "fonemas": [
@@ -548,12 +620,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "PEN",
    "SAR"
   ],
+  "contexto": "EL NIÑO PIENSA EN SU JUEGO. 🧩",
   "definicion": "PENSAR 🤔 SIGNIFICA USAR LA MENTE PARA TENER IDEAS.",
   "sinonimos": [
    {
@@ -583,7 +657,7 @@
     "img": "INF3_U4_PENSAR_ant3.webp"
    }
   ],
-  "frase": "EL SABIO SUELE PENSAR ANTES DE HABLAR 🦉",
+  "frase": "LA NIÑA PIENSA EN UN CUENTO 📖",
   "img_frase": "INF3_U4_PENSAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -592,6 +666,7 @@
   "curso": "INF3",
   "unidad": "U4",
   "archivo": "U4_SOÑAR_INF3.pptx",
+  "slides": 8,
   "palabra": "SOÑAR",
   "img_dibujo": "INF3_U4_SONAR_dibujo.webp",
   "fonemas": [
@@ -601,12 +676,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 5,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "SO",
    "ÑAR"
   ],
+  "contexto": "EL NIÑO SUEÑA CON SER ASTRONAUTA. 🚀",
   "definicion": "SOÑAR 💭 SIGNIFICA IMAGINAR COSAS BONITAS MIENTRAS DORMIMOS.",
   "sinonimos": [
    {
@@ -636,7 +713,7 @@
     "img": "INF3_U4_SONAR_ant3.webp"
    }
   ],
-  "frase": "EL FANTASMA SUELE SOÑAR CON VOLAR ALTO 👻",
+  "frase": "EL PERRITO DUERME Y SUEÑA 💤",
   "img_frase": "INF3_U4_SONAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -645,6 +722,7 @@
   "curso": "INF3",
   "unidad": "U5",
   "archivo": "U5_ESCUCHAR_INF3.pptx",
+  "slides": 8,
   "palabra": "ESCUCHAR",
   "img_dibujo": "INF3_U5_ESCUCHAR_dibujo.webp",
   "fonemas": [
@@ -656,13 +734,15 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 7,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "ES",
    "CU",
    "CHAR"
   ],
+  "contexto": "LA CLASE ESCUCHA UN CUENTO. 📖",
   "definicion": "ESCUCHAR 👂 SIGNIFICA PRESTAR ATENCIÓN A UN SONIDO.",
   "sinonimos": [
    {
@@ -692,7 +772,7 @@
     "img": "INF3_U5_ESCUCHAR_ant3.webp"
    }
   ],
-  "frase": "EL PERRO SABE ESCUCHAR LA VOZ DE SU DUEÑO 🐕",
+  "frase": "LA NIÑA ESCUCHA MÚSICA 🎧",
   "img_frase": "INF3_U5_ESCUCHAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -701,6 +781,7 @@
   "curso": "INF3",
   "unidad": "U5",
   "archivo": "U5_ESPERAR_INF3.pptx",
+  "slides": 8,
   "palabra": "ESPERAR",
   "img_dibujo": "INF3_U5_ESPERAR_dibujo.webp",
   "fonemas": [
@@ -712,13 +793,15 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 7,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "ES",
    "PE",
    "RAR"
   ],
+  "contexto": "LA GENTE ESPERA EN LA FILA. ⏳",
   "definicion": "ESPERAR ⏳ SIGNIFICA QUEDARSE QUIETO HASTA QUE LLEGUE ALGO.",
   "sinonimos": [
    {
@@ -748,7 +831,7 @@
     "img": "INF3_U5_ESPERAR_ant3.webp"
    }
   ],
-  "frase": "EL PERRO SABE ESPERAR SENTADO EN LA PUERTA 🐕",
+  "frase": "EL PERRO ESPERA SU COMIDA 🍖",
   "img_frase": "INF3_U5_ESPERAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -757,6 +840,7 @@
   "curso": "INF3",
   "unidad": "U5",
   "archivo": "U5_PINTAR_INF3.pptx",
+  "slides": 8,
   "palabra": "PINTAR",
   "img_dibujo": "INF3_U5_PINTAR_dibujo.webp",
   "fonemas": [
@@ -767,12 +851,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "PIN",
    "TAR"
   ],
+  "contexto": "LA NIÑA PINTA HUEVOS DE COLORES. 🥚",
   "definicion": "PINTAR 🖌 SIGNIFICA CUBRIR ALGO CON COLOR.",
   "sinonimos": [
    {
@@ -802,7 +888,7 @@
     "img": "INF3_U5_PINTAR_ant3.webp"
    }
   ],
-  "frase": "EL ARTISTA SABE PINTAR CUADROS FAMOSOS 🖼",
+  "frase": "EL PINTOR PINTA UN CUADRO 🖼",
   "img_frase": "INF3_U5_PINTAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -811,6 +897,7 @@
   "curso": "INF3",
   "unidad": "U6",
   "archivo": "U6_GRANDE_INF3.pptx",
+  "slides": 8,
   "palabra": "GRANDE",
   "img_dibujo": "INF3_U6_GRANDE_dibujo.webp",
   "fonemas": [
@@ -821,12 +908,14 @@
    "D",
    "E"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "GRAN",
    "DE"
   ],
+  "contexto": "EL ELEFANTE ES MUY GRANDE. 🐘",
   "definicion": "GRANDE 📏 SIGNIFICA QUE ALGO OCUPA MUCHO ESPACIO.",
   "sinonimos": [
    {
@@ -856,7 +945,7 @@
     "img": "INF3_U6_GRANDE_ant3.webp"
    }
   ],
-  "frase": "EL OSO ES GRANDE COMO UNA MONTAÑA 🏔",
+  "frase": "EL CAMIÓN ES GRANDE 🚚",
   "img_frase": "INF3_U6_GRANDE_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -865,6 +954,7 @@
   "curso": "INF3",
   "unidad": "U6",
   "archivo": "U6_MEDIANO_INF3.pptx",
+  "slides": 8,
   "palabra": "MEDIANO",
   "img_dibujo": "INF3_U6_MEDIANO_dibujo.webp",
   "fonemas": [
@@ -876,13 +966,15 @@
    "N",
    "O"
   ],
-  "fonemas_pptx": 7,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "ME",
    "DIA",
    "NO"
   ],
+  "contexto": "LA PELOTA DEL MEDIO ES MEDIANA. ⚽",
   "definicion": "MEDIANO ⚖ SIGNIFICA QUE ALGO NO ES NI GRANDE NI PEQUEÑO.",
   "sinonimos": [
    {
@@ -912,7 +1004,7 @@
     "img": "INF3_U6_MEDIANO_ant3.webp"
    }
   ],
-  "frase": "EL PATO ES MEDIANO EN ESTA GRANJA 🦆",
+  "frase": "EL PATO DEL MEDIO ES MEDIANO 🦆",
   "img_frase": "INF3_U6_MEDIANO_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -921,6 +1013,7 @@
   "curso": "INF3",
   "unidad": "U6",
   "archivo": "U6_PEQUEÑO_INF3.pptx",
+  "slides": 8,
   "palabra": "PEQUEÑO",
   "img_dibujo": "INF3_U6_PEQUENO_dibujo.webp",
   "fonemas": [
@@ -931,13 +1024,15 @@
    "Ñ",
    "O"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "PE",
    "QUE",
    "ÑO"
   ],
+  "contexto": "LA HORMIGA ES MUY PEQUEÑA. 🐜",
   "definicion": "PEQUEÑO 🔍 SIGNIFICA QUE ALGO OCUPA POCO ESPACIO.",
   "sinonimos": [
    {
@@ -967,7 +1062,7 @@
     "img": "INF3_U6_PEQUENO_ant3.webp"
    }
   ],
-  "frase": "EL PÁJARO ES PEQUEÑO COMO UN JUGUETE 🧸",
+  "frase": "LOS POLLITOS SON PEQUEÑOS 🐥",
   "img_frase": "INF3_U6_PEQUENO_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -976,6 +1071,7 @@
   "curso": "INF3",
   "unidad": "U7",
   "archivo": "U7_ASUSTADO_INF3.pptx",
+  "slides": 8,
   "palabra": "ASUSTADO",
   "img_dibujo": "INF3_U7_ASUSTADO_dibujo.webp",
   "fonemas": [
@@ -988,7 +1084,8 @@
    "D",
    "O"
   ],
-  "fonemas_pptx": 8,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "A",
@@ -996,6 +1093,7 @@
    "TA",
    "DO"
   ],
+  "contexto": "EL GATO ESTÁ ASUSTADO. ⚡",
   "definicion": "ASUSTADO 😨 SIGNIFICA SENTIR MUCHO MIEDO.",
   "sinonimos": [
    {
@@ -1025,7 +1123,7 @@
     "img": "INF3_U7_ASUSTADO_ant3.webp"
    }
   ],
-  "frase": "EL PERRO ESTÁ ASUSTADO POR LOS FUEGOS ARTIFICIALES 🎆",
+  "frase": "EL PERRO ESTÁ ASUSTADO 🐶",
   "img_frase": "INF3_U7_ASUSTADO_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1034,6 +1132,7 @@
   "curso": "INF3",
   "unidad": "U7",
   "archivo": "U7_FELIZ_INF3.pptx",
+  "slides": 8,
   "palabra": "FELIZ",
   "img_dibujo": "INF3_U7_FELIZ_dibujo.webp",
   "fonemas": [
@@ -1043,12 +1142,14 @@
    "I",
    "CZ"
   ],
-  "fonemas_pptx": 5,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "FE",
    "LIZ"
   ],
+  "contexto": "EL PAYASO ESTÁ FELIZ. 🤡",
   "definicion": "FELIZ 😊 SIGNIFICA SENTIR MUCHA ALEGRÍA.",
   "sinonimos": [
    {
@@ -1078,7 +1179,7 @@
     "img": "INF3_U7_FELIZ_ant3.webp"
    }
   ],
-  "frase": "LA ABUELA ESTÁ FELIZ AL VER A SUS NIETOS 👵",
+  "frase": "LA ABUELA ESTÁ FELIZ 👵",
   "img_frase": "INF3_U7_FELIZ_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1087,6 +1188,7 @@
   "curso": "INF3",
   "unidad": "U7",
   "archivo": "U7_TRISTE_INF3.pptx",
+  "slides": 8,
   "palabra": "TRISTE",
   "img_dibujo": "INF3_U7_TRISTE_dibujo.webp",
   "fonemas": [
@@ -1097,12 +1199,14 @@
    "T",
    "E"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "TRIS",
    "TE"
   ],
+  "contexto": "EL PERRITO ESTÁ TRISTE. 😔",
   "definicion": "TRISTE 😢 SIGNIFICA SENTIR PENA O GANAS DE LLORAR.",
   "sinonimos": [
    {
@@ -1132,7 +1236,7 @@
     "img": "INF3_U7_TRISTE_ant3.webp"
    }
   ],
-  "frase": "LA NIÑA ESTÁ TRISTE PORQUE SE FUE SU MEJOR AMIGA 🥺",
+  "frase": "LA NIÑA ESTÁ TRISTE 😢",
   "img_frase": "INF3_U7_TRISTE_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1141,6 +1245,7 @@
   "curso": "INF3",
   "unidad": "U8",
   "archivo": "U8_APLAUDIR_INF3.pptx",
+  "slides": 8,
   "palabra": "APLAUDIR",
   "img_dibujo": "INF3_U8_APLAUDIR_dibujo.webp",
   "fonemas": [
@@ -1153,13 +1258,15 @@
    "I",
    "R"
   ],
-  "fonemas_pptx": 8,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "A",
    "PLAU",
    "DIR"
   ],
+  "contexto": "EL PÚBLICO APLAUDE MUY FUERTE. 👏",
   "definicion": "APLAUDIR 👏 SIGNIFICA DAR PALMADAS PARA CELEBRAR ALGO.",
   "sinonimos": [
    {
@@ -1189,7 +1296,7 @@
     "img": "INF3_U8_APLAUDIR_ant3.webp"
    }
   ],
-  "frase": "LA NIÑA QUIERE APLAUDIR EN EL CONCIERTO DE SU HERMANO 🎸",
+  "frase": "EL SEÑOR APLAUDE 👏",
   "img_frase": "INF3_U8_APLAUDIR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1198,6 +1305,7 @@
   "curso": "INF3",
   "unidad": "U8",
   "archivo": "U8_BAILAR_INF3.pptx",
+  "slides": 8,
   "palabra": "BAILAR",
   "img_dibujo": "INF3_U8_BAILAR_dibujo.webp",
   "fonemas": [
@@ -1208,12 +1316,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "BAI",
    "LAR"
   ],
+  "contexto": "LA BAILARINA BAILA. 🩰",
   "definicion": "BAILAR 💃 SIGNIFICA MOVER EL CUERPO AL RITMO DE LA MÚSICA.",
   "sinonimos": [
    {
@@ -1243,7 +1353,7 @@
     "img": "INF3_U8_BAILAR_ant3.webp"
    }
   ],
-  "frase": "EL PAYASO QUIERE BAILAR EN EL CIRCO PARA HACER REÍR A TODOS 🎪",
+  "frase": "LA PAREJA BAILA EN LA FIESTA 💃",
   "img_frase": "INF3_U8_BAILAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1252,6 +1362,7 @@
   "curso": "INF3",
   "unidad": "U8",
   "archivo": "U8_CANTAR_INF3.pptx",
+  "slides": 8,
   "palabra": "CANTAR",
   "img_dibujo": "INF3_U8_CANTAR_dibujo.webp",
   "fonemas": [
@@ -1262,12 +1373,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "CAN",
    "TAR"
   ],
+  "contexto": "EL NIÑO CANTA CON EL MICRÓFONO. 🎤",
   "definicion": "CANTAR 🎤 SIGNIFICA EMITIR SONIDOS MUSICALES CON LA VOZ.",
   "sinonimos": [
    {
@@ -1297,7 +1410,7 @@
     "img": "INF3_U8_CANTAR_ant3.webp"
    }
   ],
-  "frase": "EL ABUELO QUIERE CANTAR EN LA FIESTA DE CUMPLEAÑOS 🎂",
+  "frase": "LOS PÁJAROS CANTAN 🐦",
   "img_frase": "INF3_U8_CANTAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1306,6 +1419,7 @@
   "curso": "INF3",
   "unidad": "U9",
   "archivo": "U9_ARRUGAR_INF3.pptx",
+  "slides": 8,
   "palabra": "ARRUGAR",
   "img_dibujo": "INF3_U9_ARRUGAR_dibujo.webp",
   "fonemas": [
@@ -1316,13 +1430,15 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "A",
    "RRU",
    "GAR"
   ],
+  "contexto": "EL NIÑO ARRUGA EL PAPEL. 📃",
   "definicion": "ARRUGAR 📃 SIGNIFICA HACER PLIEGUES EN ALGO SIN ORDEN.",
   "sinonimos": [
    {
@@ -1352,7 +1468,7 @@
     "img": "INF3_U9_ARRUGAR_ant3.webp"
    }
   ],
-  "frase": "LA NIÑA QUIERE ARRUGAR EL PAPEL DE COLORES 🎨",
+  "frase": "EL GATO ARRUGA LA BOLSA 🐱",
   "img_frase": "INF3_U9_ARRUGAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1361,6 +1477,7 @@
   "curso": "INF3",
   "unidad": "U9",
   "archivo": "U9_DOBLAR_INF3.pptx",
+  "slides": 8,
   "palabra": "DOBLAR",
   "img_dibujo": "INF3_U9_DOBLAR_dibujo.webp",
   "fonemas": [
@@ -1371,12 +1488,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 6,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "DO",
    "BLAR"
   ],
+  "contexto": "EL NIÑO DOBLA UN AVIÓN DE PAPEL. ✈",
   "definicion": "DOBLAR 📄 SIGNIFICA PLEGAR ALGO POR LA MITAD.",
   "sinonimos": [
    {
@@ -1406,7 +1525,7 @@
     "img": "INF3_U9_DOBLAR_ant3.webp"
    }
   ],
-  "frase": "EL REPARTIDOR QUIERE DOBLAR LA CAJA DE CARTÓN 📦",
+  "frase": "PAPÁ DOBLA LA CAMISA 👕",
   "img_frase": "INF3_U9_DOBLAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1415,6 +1534,7 @@
   "curso": "INF3",
   "unidad": "U9",
   "archivo": "U9_PEGAR_INF3.pptx",
+  "slides": 8,
   "palabra": "PEGAR",
   "img_dibujo": "INF3_U9_PEGAR_dibujo.webp",
   "fonemas": [
@@ -1424,12 +1544,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 5,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "PE",
    "GAR"
   ],
+  "contexto": "LA NIÑA PEGA UN DIBUJO. 🖼",
   "definicion": "PEGAR 🧴 SIGNIFICA UNIR DOS COSAS CON PEGAMENTO.",
   "sinonimos": [
    {
@@ -1459,7 +1581,7 @@
     "img": "INF3_U9_PEGAR_ant3.webp"
    }
   ],
-  "frase": "LA NIÑA QUIERE PEGAR UNA ETIQUETA EN SU LIBRETA 📔",
+  "frase": "EL PEGAMENTO PEGA EL PAPEL 📄",
   "img_frase": "INF3_U9_PEGAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1468,6 +1590,7 @@
   "curso": "INF3",
   "unidad": "U10",
   "archivo": "U10_CAMBIAR_INF3.pptx",
+  "slides": 8,
   "palabra": "CAMBIAR",
   "img_dibujo": "INF3_U10_CAMBIAR_dibujo.webp",
   "fonemas": [
@@ -1479,12 +1602,14 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 7,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "CAM",
    "BIAR"
   ],
+  "contexto": "EL SEMÁFORO CAMBIA A VERDE. 🚦",
   "definicion": "CAMBIAR 🔄 SIGNIFICA DAR UNA COSA POR OTRA.",
   "sinonimos": [
    {
@@ -1514,7 +1639,7 @@
     "img": "INF3_U10_CAMBIAR_ant3.webp"
    }
   ],
-  "frase": "EL AMIGO QUIERE CAMBIAR DE SITIO EN LA MESA 🔄",
+  "frase": "EL CAMALEÓN CAMBIA DE COLOR 🦎",
   "img_frase": "INF3_U10_CAMBIAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1523,6 +1648,7 @@
   "curso": "INF3",
   "unidad": "U10",
   "archivo": "U10_DAR_INF3.pptx",
+  "slides": 8,
   "palabra": "DAR",
   "img_dibujo": "INF3_U10_DAR_dibujo.webp",
   "fonemas": [
@@ -1530,11 +1656,13 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 3,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "DAR"
   ],
+  "contexto": "EL PAPÁ DA UN ABRAZO A LA MAMÁ. 🤗",
   "definicion": "DAR 🤝 SIGNIFICA ENTREGAR ALGO A OTRA PERSONA.",
   "sinonimos": [
    {
@@ -1564,7 +1692,7 @@
     "img": "INF3_U10_DAR_ant3.webp"
    }
   ],
-  "frase": "EL PAYASO QUIERE DAR UN GLOBO 🎈",
+  "frase": "EL PAYASO DA UN GLOBO 🎈",
   "img_frase": "INF3_U10_DAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"
@@ -1573,6 +1701,7 @@
   "curso": "INF3",
   "unidad": "U10",
   "archivo": "U10_REGALAR_INF3.pptx",
+  "slides": 8,
   "palabra": "REGALAR",
   "img_dibujo": "INF3_U10_REGALAR_dibujo.webp",
   "fonemas": [
@@ -1584,13 +1713,15 @@
    "A",
    "R"
   ],
-  "fonemas_pptx": 7,
+  "fonemas_img": [],
+  "fonemas_pptx": null,
   "fonemas_ok": true,
   "silabas": [
    "RE",
    "GA",
    "LAR"
   ],
+  "contexto": "EL NIÑO REGALA FLORES A SU MAMÁ. 💐",
   "definicion": "REGALAR 🎁 SIGNIFICA DAR ALGO A ALGUIEN CON CARIÑO.",
   "sinonimos": [
    {
@@ -1620,7 +1751,7 @@
     "img": "INF3_U10_REGALAR_ant3.webp"
    }
   ],
-  "frase": "LA NIÑA QUIERE REGALAR UN DIBUJO A SU AMIGA 🎁",
+  "frase": "EL NIÑO REGALA UN PAQUETE 🎁",
   "img_frase": "INF3_U10_REGALAR_frase.webp",
   "etapa": "infantil",
   "curso_nombre": "Infantil 3 años"

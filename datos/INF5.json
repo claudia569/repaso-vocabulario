@@ -3,6 +3,7 @@
   "curso": "INF5",
   "unidad": "U1",
   "archivo": "U1_CORTO_INFANTIL_5.pptx",
+  "slides": 11,
   "palabra": "CORTO",
   "img_dibujo": "INF5_U1_CORTO_dibujo.webp",
   "fonemas": [
@@ -12,12 +13,20 @@
    "T",
    "O"
   ],
+  "fonemas_img": [
+   "INF5_U1_CORTO_fon1.webp",
+   "INF5_U1_CORTO_fon2.webp",
+   "INF5_U1_CORTO_fon3.webp",
+   "INF5_U1_CORTO_fon4.webp",
+   "INF5_U1_CORTO_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "COR",
    "TO"
   ],
+  "contexto": "EL PANTALÓN DE JUAN ES MUY CORTO, POR ESO SE LE VEN LOS TOBILLOS. EL PELO DE LUCÍA TAMBIÉN ES CORTO DESDE QUE SE LO CORTARON. ✂",
   "definicion": "CORTO 📏 SIGNIFICA QUE ALGO NO ES LARGO, ES PEQUEÑO EN MEDIDA.",
   "sinonimos": [
    {
@@ -56,6 +65,7 @@
   "curso": "INF5",
   "unidad": "U1",
   "archivo": "U1_ENORME_INFANTIL_5.pptx",
+  "slides": 11,
   "palabra": "ENORME",
   "img_dibujo": "INF5_U1_ENORME_dibujo.webp",
   "fonemas": [
@@ -66,6 +76,14 @@
    "M",
    "E"
   ],
+  "fonemas_img": [
+   "INF5_U1_ENORME_fon1.webp",
+   "INF5_U1_ENORME_fon2.webp",
+   "INF5_U1_ENORME_fon3.webp",
+   "INF5_U1_ENORME_fon4.webp",
+   "INF5_U1_ENORME_fon5.webp",
+   "INF5_U1_ENORME_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -73,6 +91,7 @@
    "NOR",
    "ME"
   ],
+  "contexto": "EL SOL ES ENORME Y BRILLA CON MUCHA FUERZA EN EL CIELO. LA MONTAÑA TAMBIÉN ES ENORME, TAN ALTA QUE LLEGA CASI HASTA LAS NUBES. ☀",
   "definicion": "ENORME ⭐ SIGNIFICA QUE ALGO ES MUY, MUY GRANDE, MUCHÍSIMO MÁS GRANDE DE LO NORMAL.",
   "sinonimos": [
    {
@@ -111,6 +130,7 @@
   "curso": "INF5",
   "unidad": "U1",
   "archivo": "U1_LARGO_INFANTIL_5.pptx",
+  "slides": 11,
   "palabra": "LARGO",
   "img_dibujo": "INF5_U1_LARGO_dibujo.webp",
   "fonemas": [
@@ -120,12 +140,20 @@
    "GU",
    "O"
   ],
+  "fonemas_img": [
+   "INF5_U1_LARGO_fon1.webp",
+   "INF5_U1_LARGO_fon2.webp",
+   "INF5_U1_LARGO_fon3.webp",
+   "INF5_U1_LARGO_fon4.webp",
+   "INF5_U1_LARGO_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "LAR",
    "GO"
   ],
+  "contexto": "EL PASILLO DEL COLEGIO ES MUY LARGO, ASÍ QUE TARDAMOS UN RATO EN CRUZARLO. EL RÍO TAMBIÉN ES LARGO Y RECORRE MUCHOS PUEBLOS ANTES DE LLEGAR AL MAR. 🏞",
   "definicion": "LARGO 📏 SIGNIFICA QUE ALGO OCUPA MUCHO ESPACIO, ES GRANDE EN MEDIDA.",
   "sinonimos": [
    {
@@ -164,6 +192,7 @@
   "curso": "INF5",
   "unidad": "U2",
   "archivo": "U2_CALMA_INF5.pptx",
+  "slides": 11,
   "palabra": "CALMA",
   "img_dibujo": "INF5_U2_CALMA_dibujo.webp",
   "fonemas": [
@@ -173,12 +202,20 @@
    "M",
    "A"
   ],
+  "fonemas_img": [
+   "INF5_U2_CALMA_fon1.webp",
+   "INF5_U2_CALMA_fon2.webp",
+   "INF5_U2_CALMA_fon3.webp",
+   "INF5_U2_CALMA_fon4.webp",
+   "INF5_U2_CALMA_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "CAL",
    "MA"
   ],
+  "contexto": "CUANDO EL NIÑO RESPIRA DESPACIO Y CIERRA LOS OJOS, EMPIEZA A SENTIR CALMA. MIRAR EL AGUA TRANQUILA DEL LAGO TAMBIÉN NOS HACE SENTIR CALMA. 🌊",
   "definicion": "CALMA 🌈 SIGNIFICA ESTAR TRANQUILO, SIN NERVIOS NI MIEDO.",
   "sinonimos": [
    {
@@ -217,6 +254,7 @@
   "curso": "INF5",
   "unidad": "U2",
   "archivo": "U2_PREOCUPAR_INFANTIL5.pptx",
+  "slides": 11,
   "palabra": "PREOCUPAR",
   "img_dibujo": "INF5_U2_PREOCUPAR_dibujo.webp",
   "fonemas": [
@@ -230,6 +268,17 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U2_PREOCUPAR_fon1.webp",
+   "INF5_U2_PREOCUPAR_fon2.webp",
+   "INF5_U2_PREOCUPAR_fon3.webp",
+   "INF5_U2_PREOCUPAR_fon4.webp",
+   "INF5_U2_PREOCUPAR_fon5.webp",
+   "INF5_U2_PREOCUPAR_fon6.webp",
+   "INF5_U2_PREOCUPAR_fon7.webp",
+   "INF5_U2_PREOCUPAR_fon8.webp",
+   "INF5_U2_PREOCUPAR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -238,6 +287,7 @@
    "CU",
    "PAR"
   ],
+  "contexto": "MAMÁ SE PREOCUPA CUANDO VE QUE LLUEVE MUCHO Y HAY TORMENTA. EL PERRO TAMBIÉN SE PREOCUPA CUANDO OYE UN TRUENO MUY FUERTE. ⛈",
   "definicion": "PREOCUPAR ❤ SIGNIFICA SENTIR MIEDO O NERVIOS POR ALGO QUE PUEDE PASAR.",
   "sinonimos": [
    {
@@ -276,6 +326,7 @@
   "curso": "INF5",
   "unidad": "U2",
   "archivo": "U2_TRANQUILIDAD_INFANTIL5.pptx",
+  "slides": 11,
   "palabra": "TRANQUILIDAD",
   "img_dibujo": "INF5_U2_TRANQUILIDAD_dibujo.webp",
   "fonemas": [
@@ -291,6 +342,19 @@
    "A",
    "D"
   ],
+  "fonemas_img": [
+   "INF5_U2_TRANQUILIDAD_fon1.webp",
+   "INF5_U2_TRANQUILIDAD_fon2.webp",
+   "INF5_U2_TRANQUILIDAD_fon3.webp",
+   "INF5_U2_TRANQUILIDAD_fon4.webp",
+   "INF5_U2_TRANQUILIDAD_fon5.webp",
+   "INF5_U2_TRANQUILIDAD_fon6.webp",
+   "INF5_U2_TRANQUILIDAD_fon7.webp",
+   "INF5_U2_TRANQUILIDAD_fon8.webp",
+   "INF5_U2_TRANQUILIDAD_fon9.webp",
+   "INF5_U2_TRANQUILIDAD_fon10.webp",
+   "INF5_U2_TRANQUILIDAD_fon11.webp"
+  ],
   "fonemas_pptx": 11,
   "fonemas_ok": true,
   "silabas": [
@@ -299,6 +363,7 @@
    "LI",
    "DAD"
   ],
+  "contexto": "POR LA MAÑANA TEMPRANO, EL JARDÍN ESTÁ EN SILENCIO Y TRANSMITE MUCHA TRANQUILIDAD. VER DORMIR AL GATO ACURRUCADO TAMBIÉN NOS LLENA DE TRANQUILIDAD. 🐱",
   "definicion": "TRANQUILIDAD 💤 SIGNIFICA QUE ALGO O ALGUIEN ESTÁ EN CALMA, SIN RUIDO NI AGITACIÓN.",
   "sinonimos": [
    {
@@ -337,6 +402,7 @@
   "curso": "INF5",
   "unidad": "U3",
   "archivo": "U3_ACTUAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ACTUAR",
   "img_dibujo": "INF5_U3_ACTUAR_dibujo.webp",
   "fonemas": [
@@ -347,12 +413,21 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U3_ACTUAR_fon1.webp",
+   "INF5_U3_ACTUAR_fon2.webp",
+   "INF5_U3_ACTUAR_fon3.webp",
+   "INF5_U3_ACTUAR_fon4.webp",
+   "INF5_U3_ACTUAR_fon5.webp",
+   "INF5_U3_ACTUAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "AC",
    "TUAR"
   ],
+  "contexto": "LOS NIÑOS VAN A ACTUAR EN LA FIESTA DEL COLEGIO DISFRAZADOS DE ANIMALES. MI HERMANO TAMBIÉN SABE ACTUAR MUY BIEN CUANDO HACE DE PRÍNCIPE EN EL TEATRO. 🎭",
   "definicion": "ACTUAR 🎭 SIGNIFICA INTERPRETAR UN PAPEL, REPRESENTAR ALGO DELANTE DEL PÚBLICO.",
   "sinonimos": [
    {
@@ -391,6 +466,7 @@
   "curso": "INF5",
   "unidad": "U3",
   "archivo": "U3_COMPONER_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "COMPONER",
   "img_dibujo": "INF5_U3_COMPONER_dibujo.webp",
   "fonemas": [
@@ -403,6 +479,16 @@
    "E",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U3_COMPONER_fon1.webp",
+   "INF5_U3_COMPONER_fon2.webp",
+   "INF5_U3_COMPONER_fon3.webp",
+   "INF5_U3_COMPONER_fon4.webp",
+   "INF5_U3_COMPONER_fon5.webp",
+   "INF5_U3_COMPONER_fon6.webp",
+   "INF5_U3_COMPONER_fon7.webp",
+   "INF5_U3_COMPONER_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -410,6 +496,7 @@
    "PO",
    "NER"
   ],
+  "contexto": "EL PIANISTA COMPONE UNA MÚSICA MUY BONITA PARA LA PELÍCULA. LOS NIÑOS TAMBIÉN COMPONEN UNA CANCIÓN JUNTOS EN CLASE DE MÚSICA. 🎹",
   "definicion": "COMPONER 🎶 SIGNIFICA CREAR O HACER ALGO NUEVO, COMO UNA CANCIÓN, UN POEMA O UN DIBUJO.",
   "sinonimos": [
    {
@@ -448,6 +535,7 @@
   "curso": "INF5",
   "unidad": "U3",
   "archivo": "U3_ESCULPIR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ESCULPIR",
   "img_dibujo": "INF5_U3_ESCULPIR_dibujo.webp",
   "fonemas": [
@@ -460,6 +548,16 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U3_ESCULPIR_fon1.webp",
+   "INF5_U3_ESCULPIR_fon2.webp",
+   "INF5_U3_ESCULPIR_fon3.webp",
+   "INF5_U3_ESCULPIR_fon4.webp",
+   "INF5_U3_ESCULPIR_fon5.webp",
+   "INF5_U3_ESCULPIR_fon6.webp",
+   "INF5_U3_ESCULPIR_fon7.webp",
+   "INF5_U3_ESCULPIR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -467,6 +565,7 @@
    "CUL",
    "PIR"
   ],
+  "contexto": "EL ARTISTA ESCULPE UNA FIGURA DE PIEDRA CON MUCHO CUIDADO. EL NIÑO TAMBIÉN ESCULPE UN LEÓN PEQUEÑITO CON PLASTILINA. 🦁",
   "definicion": "ESCULPIR 🔨 SIGNIFICA DAR FORMA A LA PIEDRA, LA MADERA O LA ARCILLA CON HERRAMIENTAS.",
   "sinonimos": [
    {
@@ -505,6 +604,7 @@
   "curso": "INF5",
   "unidad": "U4",
   "archivo": "U4_PRESIONAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "PRESIONAR",
   "img_dibujo": "INF5_U4_PRESIONAR_dibujo.webp",
   "fonemas": [
@@ -518,6 +618,17 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U4_PRESIONAR_fon1.webp",
+   "INF5_U4_PRESIONAR_fon2.webp",
+   "INF5_U4_PRESIONAR_fon3.webp",
+   "INF5_U4_PRESIONAR_fon4.webp",
+   "INF5_U4_PRESIONAR_fon5.webp",
+   "INF5_U4_PRESIONAR_fon6.webp",
+   "INF5_U4_PRESIONAR_fon7.webp",
+   "INF5_U4_PRESIONAR_fon8.webp",
+   "INF5_U4_PRESIONAR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -525,6 +636,7 @@
    "SIO",
    "NAR"
   ],
+  "contexto": "EL NIÑO PRESIONA EL BOTÓN DEL ASCENSOR PARA QUE SE ABRAN LAS PUERTAS. EL PANADERO TAMBIÉN PRESIONA LA MASA CON LAS MANOS PARA DARLE FORMA. 🍞",
   "definicion": "PRESIONAR 👇 SIGNIFICA HACER FUERZA SOBRE ALGO CON LAS MANOS O LOS DEDOS.",
   "sinonimos": [
    {
@@ -563,6 +675,7 @@
   "curso": "INF5",
   "unidad": "U4",
   "archivo": "U4_PULSAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "PULSAR",
   "img_dibujo": "INF5_U4_PULSAR_dibujo.webp",
   "fonemas": [
@@ -573,12 +686,21 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U4_PULSAR_fon1.webp",
+   "INF5_U4_PULSAR_fon2.webp",
+   "INF5_U4_PULSAR_fon3.webp",
+   "INF5_U4_PULSAR_fon4.webp",
+   "INF5_U4_PULSAR_fon5.webp",
+   "INF5_U4_PULSAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "PUL",
    "SAR"
   ],
+  "contexto": "EL NIÑO PULSA EL TIMBRE DE CASA PARA AVISAR QUE HA LLEGADO. ANA TAMBIÉN PULSA EL BOTÓN DEL ASCENSOR PARA SUBIR A SU PISO. 🔔",
   "definicion": "PULSAR 👇 SIGNIFICA APRETAR UN BOTÓN O UNA TECLA CON EL DEDO.",
   "sinonimos": [
    {
@@ -617,6 +739,7 @@
   "curso": "INF5",
   "unidad": "U4",
   "archivo": "U4_RASGAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "RASGAR",
   "img_dibujo": "INF5_U4_RASGAR_dibujo.webp",
   "fonemas": [
@@ -627,12 +750,21 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U4_RASGAR_fon1.webp",
+   "INF5_U4_RASGAR_fon2.webp",
+   "INF5_U4_RASGAR_fon3.webp",
+   "INF5_U4_RASGAR_fon4.webp",
+   "INF5_U4_RASGAR_fon5.webp",
+   "INF5_U4_RASGAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "RAS",
    "GAR"
   ],
+  "contexto": "EL NIÑO RASGA UN TROZO DE PAPEL PARA HACER UN COLLAGE EN CLASE. ANA TAMBIÉN RASGA CON CUIDADO LA HOJA DE SU CUADERNO VIEJO. 📄",
   "definicion": "RASGAR 📄 SIGNIFICA ROMPER ALGO CON LAS MANOS, SIN USAR TIJERAS.",
   "sinonimos": [
    {
@@ -671,6 +803,7 @@
   "curso": "INF5",
   "unidad": "U5",
   "archivo": "U5_ATENDER_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ATENDER",
   "img_dibujo": "INF5_U5_ATENDER_dibujo.webp",
   "fonemas": [
@@ -682,6 +815,15 @@
    "E",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U5_ATENDER_fon1.webp",
+   "INF5_U5_ATENDER_fon2.webp",
+   "INF5_U5_ATENDER_fon3.webp",
+   "INF5_U5_ATENDER_fon4.webp",
+   "INF5_U5_ATENDER_fon5.webp",
+   "INF5_U5_ATENDER_fon6.webp",
+   "INF5_U5_ATENDER_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -689,6 +831,7 @@
    "TEN",
    "DER"
   ],
+  "contexto": "LA MAESTRA ATIENDE A LOS NIÑOS CUANDO TIENEN ALGUNA DUDA EN CLASE. EL MÉDICO TAMBIÉN ATIENDE AL PACIENTE PARA VER CÓMO SE ENCUENTRA. 🩺",
   "definicion": "ATENDER 👇 SIGNIFICA PRESTAR ATENCIÓN A ALGUIEN O ALGO.",
   "sinonimos": [
    {
@@ -727,6 +870,7 @@
   "curso": "INF5",
   "unidad": "U5",
   "archivo": "U5_COMPRENDER_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "COMPRENDER",
   "img_dibujo": "INF5_U5_COMPRENDER_dibujo.webp",
   "fonemas": [
@@ -741,6 +885,18 @@
    "E",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U5_COMPRENDER_fon1.webp",
+   "INF5_U5_COMPRENDER_fon2.webp",
+   "INF5_U5_COMPRENDER_fon3.webp",
+   "INF5_U5_COMPRENDER_fon4.webp",
+   "INF5_U5_COMPRENDER_fon5.webp",
+   "INF5_U5_COMPRENDER_fon6.webp",
+   "INF5_U5_COMPRENDER_fon7.webp",
+   "INF5_U5_COMPRENDER_fon8.webp",
+   "INF5_U5_COMPRENDER_fon9.webp",
+   "INF5_U5_COMPRENDER_fon10.webp"
+  ],
   "fonemas_pptx": 10,
   "fonemas_ok": true,
   "silabas": [
@@ -748,6 +904,7 @@
    "PREN",
    "DER"
   ],
+  "contexto": "EL ALUMNO COMPRENDE LA LECCIÓN DESPUÉS DE ESCUCHAR LA EXPLICACIÓN DE LA MAESTRA. LA NIÑA TAMBIÉN COMPRENDE EL CUENTO PORQUE HA MIRADO BIEN LOS DIBUJOS. 📖",
   "definicion": "COMPRENDER 👇 SIGNIFICA ENTENDER EL SIGNIFICADO DE ALGO.",
   "sinonimos": [
    {
@@ -786,6 +943,7 @@
   "curso": "INF5",
   "unidad": "U5",
   "archivo": "U5_RECIBIR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "RECIBIR",
   "img_dibujo": "INF5_U5_RECIBIR_dibujo.webp",
   "fonemas": [
@@ -797,6 +955,15 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U5_RECIBIR_fon1.webp",
+   "INF5_U5_RECIBIR_fon2.webp",
+   "INF5_U5_RECIBIR_fon3.webp",
+   "INF5_U5_RECIBIR_fon4.webp",
+   "INF5_U5_RECIBIR_fon5.webp",
+   "INF5_U5_RECIBIR_fon6.webp",
+   "INF5_U5_RECIBIR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -804,6 +971,7 @@
    "CI",
    "BIR"
   ],
+  "contexto": "LA NIÑA RECIBE UN REGALO MUY BONITO EL DÍA DE SU CUMPLEAÑOS. EL EQUIPO TAMBIÉN RECIBE UN TROFEO POR GANAR EL PARTIDO. 🏆",
   "definicion": "RECIBIR 👇 SIGNIFICA TOMAR ALGO QUE ALGUIEN TE DA.",
   "sinonimos": [
    {
@@ -842,6 +1010,7 @@
   "curso": "INF5",
   "unidad": "U6",
   "archivo": "U6_AMUEBLAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "AMUEBLAR",
   "img_dibujo": "INF5_U6_AMUEBLAR_dibujo.webp",
   "fonemas": [
@@ -854,6 +1023,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U6_AMUEBLAR_fon1.webp",
+   "INF5_U6_AMUEBLAR_fon2.webp",
+   "INF5_U6_AMUEBLAR_fon3.webp",
+   "INF5_U6_AMUEBLAR_fon4.webp",
+   "INF5_U6_AMUEBLAR_fon5.webp",
+   "INF5_U6_AMUEBLAR_fon6.webp",
+   "INF5_U6_AMUEBLAR_fon7.webp",
+   "INF5_U6_AMUEBLAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -861,6 +1040,7 @@
    "MUE",
    "BLAR"
   ],
+  "contexto": "LA FAMILIA AMUEBLA LA CASA NUEVA CON UN SOFÁ Y UNA MESA. EL DECORADOR TAMBIÉN AMUEBLA LA OFICINA CON SILLAS Y ESTANTERÍAS. 🛋",
   "definicion": "AMUEBLAR 👇 SIGNIFICA PONER MUEBLES EN UN LUGAR.",
   "sinonimos": [
    {
@@ -899,6 +1079,7 @@
   "curso": "INF5",
   "unidad": "U6",
   "archivo": "U6_ILUMINAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ILUMINAR",
   "img_dibujo": "INF5_U6_ILUMINAR_dibujo.webp",
   "fonemas": [
@@ -911,6 +1092,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U6_ILUMINAR_fon1.webp",
+   "INF5_U6_ILUMINAR_fon2.webp",
+   "INF5_U6_ILUMINAR_fon3.webp",
+   "INF5_U6_ILUMINAR_fon4.webp",
+   "INF5_U6_ILUMINAR_fon5.webp",
+   "INF5_U6_ILUMINAR_fon6.webp",
+   "INF5_U6_ILUMINAR_fon7.webp",
+   "INF5_U6_ILUMINAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -919,6 +1110,7 @@
    "MI",
    "NAR"
   ],
+  "contexto": "EL SOL ILUMINA EL JARDÍN CADA MAÑANA CON SU LUZ CALENTITA. LA LÁMPARA TAMBIÉN ILUMINA LA MESA PARA QUE PODAMOS LEER POR LA NOCHE. 💡",
   "definicion": "ILUMINAR 👇 SIGNIFICA DAR LUZ A UN LUGAR.",
   "sinonimos": [
    {
@@ -957,6 +1149,7 @@
   "curso": "INF5",
   "unidad": "U6",
   "archivo": "U6_ORDENAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ORDENAR",
   "img_dibujo": "INF5_U6_ORDENAR_dibujo.webp",
   "fonemas": [
@@ -968,6 +1161,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U6_ORDENAR_fon1.webp",
+   "INF5_U6_ORDENAR_fon2.webp",
+   "INF5_U6_ORDENAR_fon3.webp",
+   "INF5_U6_ORDENAR_fon4.webp",
+   "INF5_U6_ORDENAR_fon5.webp",
+   "INF5_U6_ORDENAR_fon6.webp",
+   "INF5_U6_ORDENAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -975,6 +1177,7 @@
    "DE",
    "NAR"
   ],
+  "contexto": "LA NIÑA ORDENA SU HABITACIÓN GUARDANDO CADA JUGUETE EN SU SITIO. EL ABUELO TAMBIÉN ORDENA EL GARAJE COLOCANDO LAS HERRAMIENTAS EN SU LUGAR. 🧸",
   "definicion": "ORDENAR 👇 SIGNIFICA PONER CADA COSA EN SU SITIO.",
   "sinonimos": [
    {
@@ -1013,6 +1216,7 @@
   "curso": "INF5",
   "unidad": "U7",
   "archivo": "U7_DESLIZARSE_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "DESLIZARSE",
   "img_dibujo": "INF5_U7_DESLIZARSE_dibujo.webp",
   "fonemas": [
@@ -1027,6 +1231,18 @@
    "S",
    "E"
   ],
+  "fonemas_img": [
+   "INF5_U7_DESLIZARSE_fon1.webp",
+   "INF5_U7_DESLIZARSE_fon2.webp",
+   "INF5_U7_DESLIZARSE_fon3.webp",
+   "INF5_U7_DESLIZARSE_fon4.webp",
+   "INF5_U7_DESLIZARSE_fon5.webp",
+   "INF5_U7_DESLIZARSE_fon6.webp",
+   "INF5_U7_DESLIZARSE_fon7.webp",
+   "INF5_U7_DESLIZARSE_fon8.webp",
+   "INF5_U7_DESLIZARSE_fon9.webp",
+   "INF5_U7_DESLIZARSE_fon10.webp"
+  ],
   "fonemas_pptx": 10,
   "fonemas_ok": true,
   "silabas": [
@@ -1035,6 +1251,7 @@
    "ZAR",
    "SE"
   ],
+  "contexto": "EL NIÑO SE DESLIZA POR EL TOBOGÁN DEL PARQUE ENTRE RISAS. EL OSO TAMBIÉN SE DESLIZA SOBRE EL HIELO CON MUCHO CUIDADO. 🛝",
   "definicion": "DESLIZARSE 👇 SIGNIFICA MOVERSE SUAVE SOBRE UNA SUPERFICIE LISA.",
   "sinonimos": [
    {
@@ -1073,6 +1290,7 @@
   "curso": "INF5",
   "unidad": "U7",
   "archivo": "U7_ESCALAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ESCALAR",
   "img_dibujo": "INF5_U7_ESCALAR_dibujo.webp",
   "fonemas": [
@@ -1084,6 +1302,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U7_ESCALAR_fon1.webp",
+   "INF5_U7_ESCALAR_fon2.webp",
+   "INF5_U7_ESCALAR_fon3.webp",
+   "INF5_U7_ESCALAR_fon4.webp",
+   "INF5_U7_ESCALAR_fon5.webp",
+   "INF5_U7_ESCALAR_fon6.webp",
+   "INF5_U7_ESCALAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1091,6 +1318,7 @@
    "CA",
    "LAR"
   ],
+  "contexto": "EL MONO ESCALA EL ÁRBOL MÁS ALTO DE LA SELVA SIN NINGÚN MIEDO. EL NIÑO TAMBIÉN ESCALA LA PARED DE ROCÓDROMO AGARRÁNDOSE FUERTE. 🧗",
   "definicion": "ESCALAR 👇 SIGNIFICA SUBIR POR ALGO USANDO MANOS Y PIES.",
   "sinonimos": [
    {
@@ -1129,6 +1357,7 @@
   "curso": "INF5",
   "unidad": "U7",
   "archivo": "U7_GATEAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "GATEAR",
   "img_dibujo": "INF5_U7_GATEAR_dibujo.webp",
   "fonemas": [
@@ -1139,6 +1368,14 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U7_GATEAR_fon1.webp",
+   "INF5_U7_GATEAR_fon2.webp",
+   "INF5_U7_GATEAR_fon3.webp",
+   "INF5_U7_GATEAR_fon4.webp",
+   "INF5_U7_GATEAR_fon5.webp",
+   "INF5_U7_GATEAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -1146,6 +1383,7 @@
    "TE",
    "AR"
   ],
+  "contexto": "EL BEBÉ GATEA POR LA ALFOMBRA DEL SALÓN PARA LLEGAR HASTA SU JUGUETE. EL PERRITO TAMBIÉN GATEA BAJO LA MESA PARA ESCONDERSE. 🐶",
   "definicion": "GATEAR 👇 SIGNIFICA MOVERSE APOYANDO LAS MANOS Y LAS RODILLAS.",
   "sinonimos": [
    {
@@ -1184,6 +1422,7 @@
   "curso": "INF5",
   "unidad": "U8",
   "archivo": "U8_ACOMPAÑAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "ACOMPAÑAR",
   "img_dibujo": "INF5_U8_ACOMPANAR_dibujo.webp",
   "fonemas": [
@@ -1197,6 +1436,17 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U8_ACOMPANAR_fon1.webp",
+   "INF5_U8_ACOMPANAR_fon2.webp",
+   "INF5_U8_ACOMPANAR_fon3.webp",
+   "INF5_U8_ACOMPANAR_fon4.webp",
+   "INF5_U8_ACOMPANAR_fon5.webp",
+   "INF5_U8_ACOMPANAR_fon6.webp",
+   "INF5_U8_ACOMPANAR_fon7.webp",
+   "INF5_U8_ACOMPANAR_fon8.webp",
+   "INF5_U8_ACOMPANAR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -1205,6 +1455,7 @@
    "PA",
    "ÑAR"
   ],
+  "contexto": "LA MAMÁ ACOMPAÑA AL NIÑO HASTA LA PUERTA DEL COLEGIO CADA MAÑANA. EL PERRO TAMBIÉN ACOMPAÑA A SU DUEÑO EN CADA PASEO. 🎒",
   "definicion": "ACOMPAÑAR 👇 SIGNIFICA IR CON ALGUIEN A ALGÚN LUGAR.",
   "sinonimos": [
    {
@@ -1243,6 +1494,7 @@
   "curso": "INF5",
   "unidad": "U8",
   "archivo": "U8_AGRADECER_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "AGRADECER",
   "img_dibujo": "INF5_U8_AGRADECER_dibujo.webp",
   "fonemas": [
@@ -1256,6 +1508,17 @@
    "E",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U8_AGRADECER_fon1.webp",
+   "INF5_U8_AGRADECER_fon2.webp",
+   "INF5_U8_AGRADECER_fon3.webp",
+   "INF5_U8_AGRADECER_fon4.webp",
+   "INF5_U8_AGRADECER_fon5.webp",
+   "INF5_U8_AGRADECER_fon6.webp",
+   "INF5_U8_AGRADECER_fon7.webp",
+   "INF5_U8_AGRADECER_fon8.webp",
+   "INF5_U8_AGRADECER_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -1264,6 +1527,7 @@
    "DE",
    "CER"
   ],
+  "contexto": "EL NIÑO AGRADECE EL REGALO QUE LE HA HECHO SU ABUELA CON UN GRAN ABRAZO. LOS VECINOS TAMBIÉN AGRADECEN LA AYUDA QUE LES DIERON DURANTE LA MUDANZA. 🤝",
   "definicion": "AGRADECER 👇 SIGNIFICA DAR LAS GRACIAS POR ALGO BUENO.",
   "sinonimos": [
    {
@@ -1302,6 +1566,7 @@
   "curso": "INF5",
   "unidad": "U8",
   "archivo": "U8_COOPERAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "COOPERAR",
   "img_dibujo": "INF5_U8_COOPERAR_dibujo.webp",
   "fonemas": [
@@ -1314,6 +1579,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U8_COOPERAR_fon1.webp",
+   "INF5_U8_COOPERAR_fon2.webp",
+   "INF5_U8_COOPERAR_fon3.webp",
+   "INF5_U8_COOPERAR_fon4.webp",
+   "INF5_U8_COOPERAR_fon5.webp",
+   "INF5_U8_COOPERAR_fon6.webp",
+   "INF5_U8_COOPERAR_fon7.webp",
+   "INF5_U8_COOPERAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1322,6 +1597,7 @@
    "PE",
    "RAR"
   ],
+  "contexto": "EL EQUIPO COOPERA DURANTE EL PARTIDO PARA CONSEGUIR MARCAR UN GOL. LA CLASE TAMBIÉN COOPERA PARA TERMINAR EL MURAL A TIEMPO. ⚽",
   "definicion": "COOPERAR 👇 SIGNIFICA TRABAJAR JUNTOS PARA UN MISMO OBJETIVO.",
   "sinonimos": [
    {
@@ -1360,6 +1636,7 @@
   "curso": "INF5",
   "unidad": "U9",
   "archivo": "U9_CONSTRUIR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "CONSTRUIR",
   "img_dibujo": "INF5_U9_CONSTRUIR_dibujo.webp",
   "fonemas": [
@@ -1373,12 +1650,24 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U9_CONSTRUIR_fon1.webp",
+   "INF5_U9_CONSTRUIR_fon2.webp",
+   "INF5_U9_CONSTRUIR_fon3.webp",
+   "INF5_U9_CONSTRUIR_fon4.webp",
+   "INF5_U9_CONSTRUIR_fon5.webp",
+   "INF5_U9_CONSTRUIR_fon6.webp",
+   "INF5_U9_CONSTRUIR_fon7.webp",
+   "INF5_U9_CONSTRUIR_fon8.webp",
+   "INF5_U9_CONSTRUIR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
    "CONS",
    "TRUIR"
   ],
+  "contexto": "EL OBRERO CONSTRUYE UNA CASA NUEVA CON LADRILLOS Y CEMENTO. LOS NIÑOS TAMBIÉN CONSTRUYEN UNA TORRE MUY ALTA CON SUS BLOQUES DE MADERA. 🧱",
   "definicion": "CONSTRUIR 👇 SIGNIFICA HACER ALGO UNIENDO PIEZAS.",
   "sinonimos": [
    {
@@ -1417,6 +1706,7 @@
   "curso": "INF5",
   "unidad": "U9",
   "archivo": "U9_DIRIGIR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "DIRIGIR",
   "img_dibujo": "INF5_U9_DIRIGIR_dibujo.webp",
   "fonemas": [
@@ -1428,6 +1718,15 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U9_DIRIGIR_fon1.webp",
+   "INF5_U9_DIRIGIR_fon2.webp",
+   "INF5_U9_DIRIGIR_fon3.webp",
+   "INF5_U9_DIRIGIR_fon4.webp",
+   "INF5_U9_DIRIGIR_fon5.webp",
+   "INF5_U9_DIRIGIR_fon6.webp",
+   "INF5_U9_DIRIGIR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1435,6 +1734,7 @@
    "RI",
    "GIR"
   ],
+  "contexto": "EL CAPITÁN DIRIGE EL BARCO POR EL MAR HASTA LLEGAR A PUERTO. LA DIRECTORA TAMBIÉN DIRIGE EL COLEGIO Y CUIDA DE QUE TODO FUNCIONE BIEN. ⛵",
   "definicion": "DIRIGIR 👇 SIGNIFICA GUIAR A UN GRUPO HACIA UN OBJETIVO.",
   "sinonimos": [
    {
@@ -1473,6 +1773,7 @@
   "curso": "INF5",
   "unidad": "U9",
   "archivo": "U9_EXPLORAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "EXPLORAR",
   "img_dibujo": "INF5_U9_EXPLORAR_dibujo.webp",
   "fonemas": [
@@ -1485,6 +1786,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U9_EXPLORAR_fon1.webp",
+   "INF5_U9_EXPLORAR_fon2.webp",
+   "INF5_U9_EXPLORAR_fon3.webp",
+   "INF5_U9_EXPLORAR_fon4.webp",
+   "INF5_U9_EXPLORAR_fon5.webp",
+   "INF5_U9_EXPLORAR_fon6.webp",
+   "INF5_U9_EXPLORAR_fon7.webp",
+   "INF5_U9_EXPLORAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1492,6 +1803,7 @@
    "PLO",
    "RAR"
   ],
+  "contexto": "EL EXPLORADOR EXPLORA UNA CUEVA OSCURA CON SU LINTERNA. LOS NIÑOS TAMBIÉN EXPLORAN EL BOSQUE BUSCANDO HOJAS Y PIEDRAS BONITAS. 🔦",
   "definicion": "EXPLORAR 👇 SIGNIFICA DESCUBRIR LUGARES NUEVOS.",
   "sinonimos": [
    {
@@ -1530,6 +1842,7 @@
   "curso": "INF5",
   "unidad": "U10",
   "archivo": "U10_FILETEAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "FILETEAR",
   "img_dibujo": "INF5_U10_FILETEAR_dibujo.webp",
   "fonemas": [
@@ -1542,6 +1855,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U10_FILETEAR_fon1.webp",
+   "INF5_U10_FILETEAR_fon2.webp",
+   "INF5_U10_FILETEAR_fon3.webp",
+   "INF5_U10_FILETEAR_fon4.webp",
+   "INF5_U10_FILETEAR_fon5.webp",
+   "INF5_U10_FILETEAR_fon6.webp",
+   "INF5_U10_FILETEAR_fon7.webp",
+   "INF5_U10_FILETEAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1550,6 +1873,7 @@
    "TE",
    "AR"
   ],
+  "contexto": "EL COCINERO FILETEA EL PESCADO EN TROZOS FINOS PARA COCINARLO. EL CARNICERO TAMBIÉN FILETEA LA CARNE CON UN CUCHILLO MUY AFILADO. 🐟",
   "definicion": "FILETEAR 👇 SIGNIFICA CORTAR UN ALIMENTO EN LÁMINAS.",
   "sinonimos": [
    {
@@ -1588,6 +1912,7 @@
   "curso": "INF5",
   "unidad": "U10",
   "archivo": "U10_PICAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "PICAR",
   "img_dibujo": "INF5_U10_PICAR_dibujo.webp",
   "fonemas": [
@@ -1597,12 +1922,20 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U10_PICAR_fon1.webp",
+   "INF5_U10_PICAR_fon2.webp",
+   "INF5_U10_PICAR_fon3.webp",
+   "INF5_U10_PICAR_fon4.webp",
+   "INF5_U10_PICAR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "PI",
    "CAR"
   ],
+  "contexto": "EL COCINERO PICA LA CEBOLLA EN TROCITOS MUY PEQUEÑOS PARA EL GUISO. LA ABUELA TAMBIÉN PICA EL AJO ANTES DE ECHARLO A LA SARTÉN. 🧅",
   "definicion": "PICAR 🔪 SIGNIFICA CORTAR UN ALIMENTO EN TROZOS MUY PEQUEÑOS.",
   "sinonimos": [
    {
@@ -1641,6 +1974,7 @@
   "curso": "INF5",
   "unidad": "U10",
   "archivo": "U10_RALLAR_INFANTIL5.pptx",
+  "slides": 9,
   "palabra": "RALLAR",
   "img_dibujo": "INF5_U10_RALLAR_dibujo.webp",
   "fonemas": [
@@ -1650,12 +1984,20 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF5_U10_RALLAR_fon1.webp",
+   "INF5_U10_RALLAR_fon2.webp",
+   "INF5_U10_RALLAR_fon3.webp",
+   "INF5_U10_RALLAR_fon4.webp",
+   "INF5_U10_RALLAR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "RA",
    "LLAR"
   ],
+  "contexto": "MI MAMÁ RALLA EL QUESO PARA PONERLO ENCIMA DE LA PASTA. EL PANADERO TAMBIÉN RALLA EL PAN DURO PARA HACER MIGAS. 🧀",
   "definicion": "RALLAR 🧀 SIGNIFICA DESHACER UN ALIMENTO, CONVERTIRLO EN TROCITOS PEQUEÑOS.",
   "sinonimos": [
    {

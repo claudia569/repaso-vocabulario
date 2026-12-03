@@ -10,3 +10,4 @@ _chrome_tmp/
 _*.png
 __pycache__/
 *.pyc
+.DS_Store

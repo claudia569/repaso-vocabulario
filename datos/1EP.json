@@ -3,6 +3,7 @@
   "curso": "1EP",
   "unidad": "U1",
   "archivo": "U1_INFERIOR_1EP.pptx",
+  "slides": 11,
   "palabra": "INFERIOR",
   "img_dibujo": "1EP_U1_INFERIOR_dibujo.webp",
   "fonemas": [
@@ -15,6 +16,16 @@
    "O",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U1_INFERIOR_fon1.webp",
+   "1EP_U1_INFERIOR_fon2.webp",
+   "1EP_U1_INFERIOR_fon3.webp",
+   "1EP_U1_INFERIOR_fon4.webp",
+   "1EP_U1_INFERIOR_fon5.webp",
+   "1EP_U1_INFERIOR_fon6.webp",
+   "1EP_U1_INFERIOR_fon7.webp",
+   "1EP_U1_INFERIOR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -22,6 +33,7 @@
    "FE",
    "RIOR"
   ],
+  "contexto": "EL CAJÓN INFERIOR DEL ARMARIO GUARDA LOS CALCETINES, PORQUE ESTÁ EN LA PARTE DE ABAJO. LA BALDA INFERIOR DE LA ESTANTERÍA TAMBIÉN GUARDA LOS JUGUETES MÁS PESADOS. 🧦",
   "definicion": "INFERIOR 👇 SIGNIFICA QUE ALGO ESTÁ EN LA PARTE DE ABAJO.",
   "sinonimos": [
    {
@@ -51,7 +63,7 @@
     "img": "1EP_U1_INFERIOR_ant3.webp"
    }
   ],
-  "frase": "LA CAJA INFERIOR GUARDA ROPA 👕",
+  "frase": "LA PARTE INFERIOR DE LA CAJA GUARDA ROPA 👕",
   "img_frase": "1EP_U1_INFERIOR_frase.webp",
   "etapa": "primaria",
   "curso_nombre": "1º Primaria"
@@ -60,6 +72,7 @@
   "curso": "1EP",
   "unidad": "U1",
   "archivo": "U1_PROXIMO_1EP.pptx",
+  "slides": 11,
   "palabra": "PRÓXIMO",
   "img_dibujo": "1EP_U1_PROXIMO_dibujo.webp",
   "fonemas": [
@@ -71,6 +84,15 @@
    "M",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U1_PROXIMO_fon1.webp",
+   "1EP_U1_PROXIMO_fon2.webp",
+   "1EP_U1_PROXIMO_fon3.webp",
+   "1EP_U1_PROXIMO_fon4.webp",
+   "1EP_U1_PROXIMO_fon5.webp",
+   "1EP_U1_PROXIMO_fon6.webp",
+   "1EP_U1_PROXIMO_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -78,6 +100,7 @@
    "XI",
    "MO"
   ],
+  "contexto": "EL PARQUE ESTÁ MUY PRÓXIMO A MI CASA: VAMOS ANDANDO EN CINCO MINUTOS. PARAREMOS EN LA PRÓXIMA PARADA DEL AUTOBÚS, QUE ESTÁ JUSTO AL LADO DEL COLEGIO. 🚏",
   "definicion": "PRÓXIMO 👇 SIGNIFICA QUE ALGO ESTÁ MUY CERCA DE OTRA COSA.",
   "sinonimos": [
    {
@@ -107,7 +130,7 @@
     "img": "1EP_U1_PROXIMO_ant3.webp"
    }
   ],
-  "frase": "EL AUTOBÚS ESTÁ PRÓXIMO 🚌",
+  "frase": "PARAREMOS EN LA PRÓXIMA PARADA DEL AUTOBÚS 🚌",
   "img_frase": "1EP_U1_PROXIMO_frase.webp",
   "etapa": "primaria",
   "curso_nombre": "1º Primaria"
@@ -116,6 +139,7 @@
   "curso": "1EP",
   "unidad": "U1",
   "archivo": "U1_SUPERIOR_1EP.pptx",
+  "slides": 11,
   "palabra": "SUPERIOR",
   "img_dibujo": "1EP_U1_SUPERIOR_dibujo.webp",
   "fonemas": [
@@ -128,6 +152,16 @@
    "O",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U1_SUPERIOR_fon1.webp",
+   "1EP_U1_SUPERIOR_fon2.webp",
+   "1EP_U1_SUPERIOR_fon3.webp",
+   "1EP_U1_SUPERIOR_fon4.webp",
+   "1EP_U1_SUPERIOR_fon5.webp",
+   "1EP_U1_SUPERIOR_fon6.webp",
+   "1EP_U1_SUPERIOR_fon7.webp",
+   "1EP_U1_SUPERIOR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -135,6 +169,7 @@
    "PE",
    "RIOR"
   ],
+  "contexto": "EL ESTANTE SUPERIOR DE LA LIBRERÍA GUARDA LOS LIBROS QUE CASI NO USAMOS, PORQUE CUESTA LLEGAR HASTA ARRIBA. LA BALDA SUPERIOR DEL ARMARIO TAMBIÉN GUARDA LA ROPA DE INVIERNO. 📚",
   "definicion": "SUPERIOR 👇 SIGNIFICA QUE ALGO ESTÁ EN LA PARTE DE ARRIBA.",
   "sinonimos": [
    {
@@ -164,7 +199,7 @@
     "img": "1EP_U1_SUPERIOR_ant3.webp"
    }
   ],
-  "frase": "LA ANTENA SUPERIOR CAPTA LA SEÑAL 📡",
+  "frase": "LA ANTENA ESTÁ EN LA PARTE SUPERIOR DEL EDIFICIO 📡",
   "img_frase": "1EP_U1_SUPERIOR_frase.webp",
   "etapa": "primaria",
   "curso_nombre": "1º Primaria"
@@ -173,6 +208,7 @@
   "curso": "1EP",
   "unidad": "U2",
   "archivo": "U2_FUTURO_1EP.pptx",
+  "slides": 11,
   "palabra": "FUTURO",
   "img_dibujo": "1EP_U2_FUTURO_dibujo.webp",
   "fonemas": [
@@ -183,6 +219,14 @@
    "R",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U2_FUTURO_fon1.webp",
+   "1EP_U2_FUTURO_fon2.webp",
+   "1EP_U2_FUTURO_fon3.webp",
+   "1EP_U2_FUTURO_fon4.webp",
+   "1EP_U2_FUTURO_fon5.webp",
+   "1EP_U2_FUTURO_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -190,6 +234,7 @@
    "TU",
    "RO"
   ],
+  "contexto": "EN LAS PELÍCULAS DE ROBOTS Y NAVES ESPACIALES SE IMAGINA CÓMO SERÁ EL FUTURO. UNA CIUDAD LLENA DE COCHES VOLADORES TAMBIÉN NOS HACE PENSAR EN EL FUTURO. 🚀",
   "definicion": "FUTURO 👇 SIGNIFICA UN TIEMPO QUE TODAVÍA NO HA LLEGADO.",
   "sinonimos": [
    {
@@ -228,6 +273,7 @@
   "curso": "1EP",
   "unidad": "U2",
   "archivo": "U2_PASADO_1EP.pptx",
+  "slides": 11,
   "palabra": "PASADO",
   "img_dibujo": "1EP_U2_PASADO_dibujo.webp",
   "fonemas": [
@@ -238,6 +284,14 @@
    "D",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U2_PASADO_fon1.webp",
+   "1EP_U2_PASADO_fon2.webp",
+   "1EP_U2_PASADO_fon3.webp",
+   "1EP_U2_PASADO_fon4.webp",
+   "1EP_U2_PASADO_fon5.webp",
+   "1EP_U2_PASADO_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -245,6 +299,7 @@
    "SA",
    "DO"
   ],
+  "contexto": "UNA FOTO ANTIGUA DE LOS ABUELOS NOS ENSEÑA CÓMO ERA EL PASADO. UN CASTILLO MUY VIEJO TAMBIÉN NOS CUENTA HISTORIAS DEL PASADO. 🏰",
   "definicion": "PASADO 👇 SIGNIFICA UN TIEMPO QUE YA PASÓ Y TERMINÓ.",
   "sinonimos": [
    {
@@ -283,6 +338,7 @@
   "curso": "1EP",
   "unidad": "U2",
   "archivo": "U2_PRESENTE_1EP.pptx",
+  "slides": 11,
   "palabra": "PRESENTE",
   "img_dibujo": "1EP_U2_PRESENTE_dibujo.webp",
   "fonemas": [
@@ -295,6 +351,16 @@
    "T",
    "E"
   ],
+  "fonemas_img": [
+   "1EP_U2_PRESENTE_fon1.webp",
+   "1EP_U2_PRESENTE_fon2.webp",
+   "1EP_U2_PRESENTE_fon3.webp",
+   "1EP_U2_PRESENTE_fon4.webp",
+   "1EP_U2_PRESENTE_fon5.webp",
+   "1EP_U2_PRESENTE_fon6.webp",
+   "1EP_U2_PRESENTE_fon7.webp",
+   "1EP_U2_PRESENTE_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -302,6 +368,7 @@
    "SEN",
    "TE"
   ],
+  "contexto": "LA CLASE QUE ESTAMOS VIVIENDO AHORA MISMO ES EL PRESENTE. EL RECREO DE HOY TAMBIÉN FORMA PARTE DEL PRESENTE, PORQUE ESTÁ PASANDO AHORA. ⏰",
   "definicion": "PRESENTE 👇 SIGNIFICA EL MOMENTO QUE VIVES AHORA MISMO.",
   "sinonimos": [
    {
@@ -331,7 +398,7 @@
     "img": "1EP_U2_PRESENTE_ant3.webp"
    }
   ],
-  "frase": "LA SEMANA PRESENTE TIENE CINCO CLASES 🏫.",
+  "frase": "LA SEMANA PRESENTE TIENE CINCO DÍAS DE CLASE 🏫.",
   "img_frase": "1EP_U2_PRESENTE_frase.webp",
   "etapa": "primaria",
   "curso_nombre": "1º Primaria"
@@ -340,6 +407,7 @@
   "curso": "1EP",
   "unidad": "U3",
   "archivo": "U3_AÑADIR_1EP.pptx",
+  "slides": 11,
   "palabra": "AÑADIR",
   "img_dibujo": "1EP_U3_ANADIR_dibujo.webp",
   "fonemas": [
@@ -350,6 +418,14 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U3_ANADIR_fon1.webp",
+   "1EP_U3_ANADIR_fon2.webp",
+   "1EP_U3_ANADIR_fon3.webp",
+   "1EP_U3_ANADIR_fon4.webp",
+   "1EP_U3_ANADIR_fon5.webp",
+   "1EP_U3_ANADIR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -357,6 +433,7 @@
    "ÑA",
    "DIR"
   ],
+  "contexto": "LA COCINERA AÑADE SAL A LA SOPA PARA QUE ESTÉ MÁS SABROSA. DESPUÉS TAMBIÉN AÑADE UN POCO DE PEREJIL POR ENCIMA. 🍲",
   "definicion": "AÑADIR ➕ SIGNIFICA PONER ALGO MÁS A LO QUE YA HAY.",
   "sinonimos": [
    {
@@ -395,6 +472,7 @@
   "curso": "1EP",
   "unidad": "U3",
   "archivo": "U3_DEMASIADO_1EP.pptx",
+  "slides": 11,
   "palabra": "DEMASIADO",
   "img_dibujo": "1EP_U3_DEMASIADO_dibujo.webp",
   "fonemas": [
@@ -408,6 +486,17 @@
    "D",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U3_DEMASIADO_fon1.webp",
+   "1EP_U3_DEMASIADO_fon2.webp",
+   "1EP_U3_DEMASIADO_fon3.webp",
+   "1EP_U3_DEMASIADO_fon4.webp",
+   "1EP_U3_DEMASIADO_fon5.webp",
+   "1EP_U3_DEMASIADO_fon6.webp",
+   "1EP_U3_DEMASIADO_fon7.webp",
+   "1EP_U3_DEMASIADO_fon8.webp",
+   "1EP_U3_DEMASIADO_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -416,6 +505,7 @@
    "SIA",
    "DO"
   ],
+  "contexto": "PABLO COMIÓ DEMASIADO PASTEL EN LA FIESTA Y LE DOLÍA LA TRIPA. TAMBIÉN BEBIÓ DEMASIADO ZUMO DE UNA VEZ. 🎂",
   "definicion": "DEMASIADO ⚠ SIGNIFICA MÁS DE LO QUE HACE FALTA O SE PUEDE.",
   "sinonimos": [
    {
@@ -454,6 +544,7 @@
   "curso": "1EP",
   "unidad": "U3",
   "archivo": "U3_QUITAR_1EP.pptx",
+  "slides": 11,
   "palabra": "QUITAR",
   "img_dibujo": "1EP_U3_QUITAR_dibujo.webp",
   "fonemas": [
@@ -463,12 +554,20 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U3_QUITAR_fon1.webp",
+   "1EP_U3_QUITAR_fon2.webp",
+   "1EP_U3_QUITAR_fon3.webp",
+   "1EP_U3_QUITAR_fon4.webp",
+   "1EP_U3_QUITAR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "QUI",
    "TAR"
   ],
+  "contexto": "EL NIÑO QUITA LOS ZAPATOS ANTES DE ENTRAR EN CASA. TAMBIÉN QUITA EL ABRIGO Y LO CUELGA EN LA PERCHA. 🧥",
   "definicion": "QUITAR ➖ SIGNIFICA SACAR ALGO DE UN LUGAR O UNA COSA.",
   "sinonimos": [
    {
@@ -507,6 +606,7 @@
   "curso": "1EP",
   "unidad": "U4",
   "archivo": "U4_EXPRESAR_1EP.pptx",
+  "slides": 11,
   "palabra": "EXPRESAR",
   "img_dibujo": "1EP_U4_EXPRESAR_dibujo.webp",
   "fonemas": [
@@ -519,6 +619,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U4_EXPRESAR_fon1.webp",
+   "1EP_U4_EXPRESAR_fon2.webp",
+   "1EP_U4_EXPRESAR_fon3.webp",
+   "1EP_U4_EXPRESAR_fon4.webp",
+   "1EP_U4_EXPRESAR_fon5.webp",
+   "1EP_U4_EXPRESAR_fon6.webp",
+   "1EP_U4_EXPRESAR_fon7.webp",
+   "1EP_U4_EXPRESAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -526,6 +636,7 @@
    "PRE",
    "SAR"
   ],
+  "contexto": "EL NIÑO EXPRESA SU ALEGRÍA CON UNA GRAN SONRISA. TAMBIÉN EXPRESA SUS IDEAS LEVANTANDO LA MANO EN CLASE. 😊",
   "definicion": "EXPRESAR 👉 SIGNIFICA DECIR O MOSTRAR LO QUE PIENSAS O SIENTES.",
   "sinonimos": [
    {
@@ -564,6 +675,7 @@
   "curso": "1EP",
   "unidad": "U4",
   "archivo": "U4_NEGAR_1EP.pptx",
+  "slides": 11,
   "palabra": "NEGAR",
   "img_dibujo": "1EP_U4_NEGAR_dibujo.webp",
   "fonemas": [
@@ -573,12 +685,20 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U4_NEGAR_fon1.webp",
+   "1EP_U4_NEGAR_fon2.webp",
+   "1EP_U4_NEGAR_fon3.webp",
+   "1EP_U4_NEGAR_fon4.webp",
+   "1EP_U4_NEGAR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "NE",
    "GAR"
   ],
+  "contexto": "EL NIÑO NIEGA HABER ROTO EL JARRÓN, PERO TODOS LO VIERON. AUN ASÍ, SIGUE NEGANDO LA VERDAD. 🙅",
   "definicion": "NEGAR 👉 SIGNIFICA DECIR QUE NO A ALGO QUE TE PIDEN.",
   "sinonimos": [
    {
@@ -617,6 +737,7 @@
   "curso": "1EP",
   "unidad": "U4",
   "archivo": "U4_OPINAR_1EP.pptx",
+  "slides": 11,
   "palabra": "OPINAR",
   "img_dibujo": "1EP_U4_OPINAR_dibujo.webp",
   "fonemas": [
@@ -627,6 +748,14 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U4_OPINAR_fon1.webp",
+   "1EP_U4_OPINAR_fon2.webp",
+   "1EP_U4_OPINAR_fon3.webp",
+   "1EP_U4_OPINAR_fon4.webp",
+   "1EP_U4_OPINAR_fon5.webp",
+   "1EP_U4_OPINAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -634,6 +763,7 @@
    "PI",
    "NAR"
   ],
+  "contexto": "EN CLASE, LA MAESTRA PREGUNTA Y CADA NIÑO OPINA SOBRE EL CUENTO. A MARTA LE GUSTA OPINAR SOBRE LAS HISTORIAS DE AVENTURAS. 💭",
   "definicion": "OPINAR 👉 SIGNIFICA DECIR LO QUE PIENSAS SOBRE ALGO.",
   "sinonimos": [
    {
@@ -672,6 +802,7 @@
   "curso": "1EP",
   "unidad": "U5",
   "archivo": "U5_NOMBRAR_1EP.pptx",
+  "slides": 11,
   "palabra": "NOMBRAR",
   "img_dibujo": "1EP_U5_NOMBRAR_dibujo.webp",
   "fonemas": [
@@ -683,12 +814,22 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U5_NOMBRAR_fon1.webp",
+   "1EP_U5_NOMBRAR_fon2.webp",
+   "1EP_U5_NOMBRAR_fon3.webp",
+   "1EP_U5_NOMBRAR_fon4.webp",
+   "1EP_U5_NOMBRAR_fon5.webp",
+   "1EP_U5_NOMBRAR_fon6.webp",
+   "1EP_U5_NOMBRAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
    "NOM",
    "BRAR"
   ],
+  "contexto": "LA MAESTRA NOMBRA A CADA NIÑO PARA PASAR LISTA POR LA MAÑANA. TAMBIÉN NOMBRA LOS COLORES QUE VE EN LA CLASE. 📋",
   "definicion": "NOMBRAR 👉 SIGNIFICA DECIR EL NOMBRE DE UNA PERSONA O COSA.",
   "sinonimos": [
    {
@@ -727,6 +868,7 @@
   "curso": "1EP",
   "unidad": "U5",
   "archivo": "U5_RELACIONAR_1EP.pptx",
+  "slides": 11,
   "palabra": "RELACIONAR",
   "img_dibujo": "1EP_U5_RELACIONAR_dibujo.webp",
   "fonemas": [
@@ -741,6 +883,18 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U5_RELACIONAR_fon1.webp",
+   "1EP_U5_RELACIONAR_fon2.webp",
+   "1EP_U5_RELACIONAR_fon3.webp",
+   "1EP_U5_RELACIONAR_fon4.webp",
+   "1EP_U5_RELACIONAR_fon5.webp",
+   "1EP_U5_RELACIONAR_fon6.webp",
+   "1EP_U5_RELACIONAR_fon7.webp",
+   "1EP_U5_RELACIONAR_fon8.webp",
+   "1EP_U5_RELACIONAR_fon9.webp",
+   "1EP_U5_RELACIONAR_fon10.webp"
+  ],
   "fonemas_pptx": 10,
   "fonemas_ok": true,
   "silabas": [
@@ -749,6 +903,7 @@
    "CIO",
    "NAR"
   ],
+  "contexto": "EN CLASE DE CIENCIAS, APRENDEMOS A RELACIONAR LAS PLANTAS CON EL AGUA QUE NECESITAN. TAMBIÉN PODEMOS RELACIONAR LOS ANIMALES CON SU HÁBITAT. 🔗",
   "definicion": "RELACIONAR 👉 SIGNIFICA ENCONTRAR LA UNIÓN ENTRE DOS COSAS O IDEAS.",
   "sinonimos": [
    {
@@ -787,6 +942,7 @@
   "curso": "1EP",
   "unidad": "U5",
   "archivo": "U5_SEÑALAR_1EP.pptx",
+  "slides": 11,
   "palabra": "SEÑALAR",
   "img_dibujo": "1EP_U5_SENALAR_dibujo.webp",
   "fonemas": [
@@ -798,6 +954,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U5_SENALAR_fon1.webp",
+   "1EP_U5_SENALAR_fon2.webp",
+   "1EP_U5_SENALAR_fon3.webp",
+   "1EP_U5_SENALAR_fon4.webp",
+   "1EP_U5_SENALAR_fon5.webp",
+   "1EP_U5_SENALAR_fon6.webp",
+   "1EP_U5_SENALAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -805,6 +970,7 @@
    "ÑA",
    "LAR"
   ],
+  "contexto": "EL GUÍA SEÑALA EL CAMINO A LOS TURISTAS EN LA MONTAÑA. TAMBIÉN SEÑALA EL CARTEL CON EL NOMBRE DEL PUEBLO. 👉",
   "definicion": "SEÑALAR 👉 SIGNIFICA INDICAR CON EL DEDO DÓNDE ESTÁ ALGO.",
   "sinonimos": [
    {
@@ -843,6 +1009,7 @@
   "curso": "1EP",
   "unidad": "U6",
   "archivo": "U6_DIMINUTO_1EP.pptx",
+  "slides": 11,
   "palabra": "DIMINUTO",
   "img_dibujo": "1EP_U6_DIMINUTO_dibujo.webp",
   "fonemas": [
@@ -855,6 +1022,16 @@
    "T",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U6_DIMINUTO_fon1.webp",
+   "1EP_U6_DIMINUTO_fon2.webp",
+   "1EP_U6_DIMINUTO_fon3.webp",
+   "1EP_U6_DIMINUTO_fon4.webp",
+   "1EP_U6_DIMINUTO_fon5.webp",
+   "1EP_U6_DIMINUTO_fon6.webp",
+   "1EP_U6_DIMINUTO_fon7.webp",
+   "1EP_U6_DIMINUTO_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -863,6 +1040,7 @@
    "NU",
    "TO"
   ],
+  "contexto": "LA HORMIGA ES UN INSECTO DIMINUTO QUE CAMINA POR EL JARDÍN. TAMBIÉN LA SEMILLA QUE PLANTAMOS ES DIMINUTA. 🐜",
   "definicion": "DIMINUTO 👉 SIGNIFICA MUY MUY PEQUEÑO, CASI NO SE PUEDE VER.",
   "sinonimos": [
    {
@@ -901,6 +1079,7 @@
   "curso": "1EP",
   "unidad": "U6",
   "archivo": "U6_GIGANTESCO_1EP.pptx",
+  "slides": 11,
   "palabra": "GIGANTESCO",
   "img_dibujo": "1EP_U6_GIGANTESCO_dibujo.webp",
   "fonemas": [
@@ -915,6 +1094,18 @@
    "K",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U6_GIGANTESCO_fon1.webp",
+   "1EP_U6_GIGANTESCO_fon2.webp",
+   "1EP_U6_GIGANTESCO_fon3.webp",
+   "1EP_U6_GIGANTESCO_fon4.webp",
+   "1EP_U6_GIGANTESCO_fon5.webp",
+   "1EP_U6_GIGANTESCO_fon6.webp",
+   "1EP_U6_GIGANTESCO_fon7.webp",
+   "1EP_U6_GIGANTESCO_fon8.webp",
+   "1EP_U6_GIGANTESCO_fon9.webp",
+   "1EP_U6_GIGANTESCO_fon10.webp"
+  ],
   "fonemas_pptx": 10,
   "fonemas_ok": true,
   "silabas": [
@@ -923,6 +1114,7 @@
    "TES",
    "CO"
   ],
+  "contexto": "EL ELEFANTE ES UN ANIMAL GIGANTESCO QUE VIVE EN LA SABANA. TAMBIÉN LA MONTAÑA QUE VEMOS DESDE CASA ES GIGANTESCA. 🐘",
   "definicion": "GIGANTESCO 👉 SIGNIFICA MUY MUY GRANDE, MUCHO MÁS GRANDE DE LO NORMAL.",
   "sinonimos": [
    {
@@ -961,6 +1153,7 @@
   "curso": "1EP",
   "unidad": "U6",
   "archivo": "U6_LIGERO_1EP.pptx",
+  "slides": 11,
   "palabra": "LIGERO",
   "img_dibujo": "1EP_U6_LIGERO_dibujo.webp",
   "fonemas": [
@@ -971,6 +1164,14 @@
    "R",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U6_LIGERO_fon1.webp",
+   "1EP_U6_LIGERO_fon2.webp",
+   "1EP_U6_LIGERO_fon3.webp",
+   "1EP_U6_LIGERO_fon4.webp",
+   "1EP_U6_LIGERO_fon5.webp",
+   "1EP_U6_LIGERO_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -978,6 +1179,7 @@
    "GE",
    "RO"
   ],
+  "contexto": "LA PLUMA DEL PÁJARO ES MUY LIGERA Y VUELA CON EL VIENTO. TAMBIÉN EL GLOBO QUE INFLAMOS ES LIGERO. 🪶",
   "definicion": "LIGERO 👉 SIGNIFICA QUE PESA MUY POCO, FÁCIL DE LEVANTAR.",
   "sinonimos": [
    {
@@ -1016,6 +1218,7 @@
   "curso": "1EP",
   "unidad": "U7",
   "archivo": "U7_ILUSIÓN_1EP.pptx",
+  "slides": 11,
   "palabra": "ILUSIÓN",
   "img_dibujo": "1EP_U7_ILUSION_dibujo.webp",
   "fonemas": [
@@ -1027,6 +1230,15 @@
    "O",
    "N"
   ],
+  "fonemas_img": [
+   "1EP_U7_ILUSION_fon1.webp",
+   "1EP_U7_ILUSION_fon2.webp",
+   "1EP_U7_ILUSION_fon3.webp",
+   "1EP_U7_ILUSION_fon4.webp",
+   "1EP_U7_ILUSION_fon5.webp",
+   "1EP_U7_ILUSION_fon6.webp",
+   "1EP_U7_ILUSION_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1034,6 +1246,7 @@
    "LU",
    "SIÓN"
   ],
+  "contexto": "LA NIÑA SIENTE ILUSIÓN PORQUE MAÑANA ES SU CUMPLEAÑOS. TAMBIÉN SIENTE ILUSIÓN POR ABRIR SUS REGALOS. 🎉",
   "definicion": "ILUSIÓN 👉 SIGNIFICA TENER MUCHAS GANAS DE QUE ALGO BONITO PASE.",
   "sinonimos": [
    {
@@ -1072,6 +1285,7 @@
   "curso": "1EP",
   "unidad": "U7",
   "archivo": "U7_INQUIETO_1EP.pptx",
+  "slides": 11,
   "palabra": "INQUIETO",
   "img_dibujo": "1EP_U7_INQUIETO_dibujo.webp",
   "fonemas": [
@@ -1083,6 +1297,15 @@
    "T",
    "O"
   ],
+  "fonemas_img": [
+   "1EP_U7_INQUIETO_fon1.webp",
+   "1EP_U7_INQUIETO_fon2.webp",
+   "1EP_U7_INQUIETO_fon3.webp",
+   "1EP_U7_INQUIETO_fon4.webp",
+   "1EP_U7_INQUIETO_fon5.webp",
+   "1EP_U7_INQUIETO_fon6.webp",
+   "1EP_U7_INQUIETO_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1090,6 +1313,7 @@
    "QUIE",
    "TO"
   ],
+  "contexto": "EL NIÑO ESTÁ INQUIETO ANTES DEL EXAMEN DE MATEMÁTICAS. TAMBIÉN ESTÁ INQUIETO CUANDO ESPERA SU TURNO EN LA FILA. 😬",
   "definicion": "INQUIETO 👉 SIGNIFICA QUE NO PUEDE ESTAR QUIETO NI TRANQUILO.",
   "sinonimos": [
    {
@@ -1128,6 +1352,7 @@
   "curso": "1EP",
   "unidad": "U7",
   "archivo": "U7_TEMOR_1EP.pptx",
+  "slides": 12,
   "palabra": "TEMOR",
   "img_dibujo": "1EP_U7_TEMOR_dibujo.webp",
   "fonemas": [
@@ -1137,12 +1362,20 @@
    "O",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U7_TEMOR_fon1.webp",
+   "1EP_U7_TEMOR_fon2.webp",
+   "1EP_U7_TEMOR_fon3.webp",
+   "1EP_U7_TEMOR_fon4.webp",
+   "1EP_U7_TEMOR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "TE",
    "MOR"
   ],
+  "contexto": "EL NIÑO SIENTE TEMOR CUANDO SE APAGA LA LUZ POR LA NOCHE. TAMBIÉN SIENTE TEMOR AL VER UNA ARAÑA GRANDE. 😨",
   "definicion": "TEMOR 👉 SIGNIFICA SENTIR MIEDO DE ALGO QUE PUEDE PASAR.",
   "sinonimos": [
    {
@@ -1181,6 +1414,7 @@
   "curso": "1EP",
   "unidad": "U8",
   "archivo": "U8_DISEÑAR_1EP.pptx",
+  "slides": 11,
   "palabra": "DISEÑAR",
   "img_dibujo": "1EP_U8_DISENAR_dibujo.webp",
   "fonemas": [
@@ -1192,6 +1426,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U8_DISENAR_fon1.webp",
+   "1EP_U8_DISENAR_fon2.webp",
+   "1EP_U8_DISENAR_fon3.webp",
+   "1EP_U8_DISENAR_fon4.webp",
+   "1EP_U8_DISENAR_fon5.webp",
+   "1EP_U8_DISENAR_fon6.webp",
+   "1EP_U8_DISENAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1199,6 +1442,7 @@
    "SE",
    "ÑAR"
   ],
+  "contexto": "LA DISEÑADORA DISEÑA UN VESTIDO PARA EL DESFILE DE MODA. TAMBIÉN DISEÑA UN CARTEL PARA LA FIESTA DEL COLEGIO. ✏",
   "definicion": "DISEÑAR 👉 SIGNIFICA CREAR ALGO NUEVO CON UN DIBUJO O UN PLAN.",
   "sinonimos": [
    {
@@ -1237,6 +1481,7 @@
   "curso": "1EP",
   "unidad": "U8",
   "archivo": "U8_EMOCIONAR_1EP.pptx",
+  "slides": 11,
   "palabra": "EMOCIONAR",
   "img_dibujo": "1EP_U8_EMOCIONAR_dibujo.webp",
   "fonemas": [
@@ -1250,6 +1495,17 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U8_EMOCIONAR_fon1.webp",
+   "1EP_U8_EMOCIONAR_fon2.webp",
+   "1EP_U8_EMOCIONAR_fon3.webp",
+   "1EP_U8_EMOCIONAR_fon4.webp",
+   "1EP_U8_EMOCIONAR_fon5.webp",
+   "1EP_U8_EMOCIONAR_fon6.webp",
+   "1EP_U8_EMOCIONAR_fon7.webp",
+   "1EP_U8_EMOCIONAR_fon8.webp",
+   "1EP_U8_EMOCIONAR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -1258,6 +1514,7 @@
    "CIO",
    "NAR"
   ],
+  "contexto": "LA PELÍCULA EMOCIONA A TODA LA FAMILIA CON SU FINAL FELIZ. TAMBIÉN LA CANCIÓN DEL COLE EMOCIONA A LOS NIÑOS. 🥹",
   "definicion": "EMOCIONAR 👉 SIGNIFICA HACER SENTIR ALEGRÍA O TERNURA A ALGUIEN.",
   "sinonimos": [
    {
@@ -1296,6 +1553,7 @@
   "curso": "1EP",
   "unidad": "U8",
   "archivo": "U8_REDACTAR_1EP.pptx",
+  "slides": 11,
   "palabra": "REDACTAR",
   "img_dibujo": "1EP_U8_REDACTAR_dibujo.webp",
   "fonemas": [
@@ -1308,6 +1566,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U8_REDACTAR_fon1.webp",
+   "1EP_U8_REDACTAR_fon2.webp",
+   "1EP_U8_REDACTAR_fon3.webp",
+   "1EP_U8_REDACTAR_fon4.webp",
+   "1EP_U8_REDACTAR_fon5.webp",
+   "1EP_U8_REDACTAR_fon6.webp",
+   "1EP_U8_REDACTAR_fon7.webp",
+   "1EP_U8_REDACTAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1315,6 +1583,7 @@
    "DAC",
    "TAR"
   ],
+  "contexto": "EL ESCRITOR REDACTA UN CUENTO PARA LOS NIÑOS DEL COLEGIO. TAMBIÉN REDACTA UNA CARTA PARA SU AMIGO. ✍",
   "definicion": "REDACTAR 👉 SIGNIFICA ESCRIBIR UN TEXTO CON ORDEN Y SENTIDO.",
   "sinonimos": [
    {
@@ -1353,6 +1622,7 @@
   "curso": "1EP",
   "unidad": "U9",
   "archivo": "U9_ARRANCAR_1EP.pptx",
+  "slides": 11,
   "palabra": "ARRANCAR",
   "img_dibujo": "1EP_U9_ARRANCAR_dibujo.webp",
   "fonemas": [
@@ -1364,6 +1634,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U9_ARRANCAR_fon1.webp",
+   "1EP_U9_ARRANCAR_fon2.webp",
+   "1EP_U9_ARRANCAR_fon3.webp",
+   "1EP_U9_ARRANCAR_fon4.webp",
+   "1EP_U9_ARRANCAR_fon5.webp",
+   "1EP_U9_ARRANCAR_fon6.webp",
+   "1EP_U9_ARRANCAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1371,6 +1650,7 @@
    "RRAN",
    "CAR"
   ],
+  "contexto": "EL JARDINERO ARRANCA LAS MALAS HIERBAS DEL JARDÍN. TAMBIÉN ARRANCA LAS HOJAS SECAS DE LAS PLANTAS. 🌿",
   "definicion": "ARRANCAR 👉 SIGNIFICA SACAR ALGO DE RAÍZ TIRANDO CON FUERZA.",
   "sinonimos": [
    {
@@ -1409,6 +1689,7 @@
   "curso": "1EP",
   "unidad": "U9",
   "archivo": "U9_ARROJAR_1EP.pptx",
+  "slides": 11,
   "palabra": "ARROJAR",
   "img_dibujo": "1EP_U9_ARROJAR_dibujo.webp",
   "fonemas": [
@@ -1419,6 +1700,14 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U9_ARROJAR_fon1.webp",
+   "1EP_U9_ARROJAR_fon2.webp",
+   "1EP_U9_ARROJAR_fon3.webp",
+   "1EP_U9_ARROJAR_fon4.webp",
+   "1EP_U9_ARROJAR_fon5.webp",
+   "1EP_U9_ARROJAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -1426,6 +1715,7 @@
    "RRO",
    "JAR"
   ],
+  "contexto": "EL NIÑO ARROJA LA PELOTA CONTRA LA PARED. TAMBIÉN ARROJA UN PAPEL A LA PAPELERA. 🏀",
   "definicion": "ARROJAR 👉 SIGNIFICA LANZAR ALGO CON FUERZA HACIA UN LUGAR.",
   "sinonimos": [
    {
@@ -1464,6 +1754,7 @@
   "curso": "1EP",
   "unidad": "U9",
   "archivo": "U9_DESPLAZAR_1EP.pptx",
+  "slides": 11,
   "palabra": "DESPLAZAR",
   "img_dibujo": "1EP_U9_DESPLAZAR_dibujo.webp",
   "fonemas": [
@@ -1477,6 +1768,17 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U9_DESPLAZAR_fon1.webp",
+   "1EP_U9_DESPLAZAR_fon2.webp",
+   "1EP_U9_DESPLAZAR_fon3.webp",
+   "1EP_U9_DESPLAZAR_fon4.webp",
+   "1EP_U9_DESPLAZAR_fon5.webp",
+   "1EP_U9_DESPLAZAR_fon6.webp",
+   "1EP_U9_DESPLAZAR_fon7.webp",
+   "1EP_U9_DESPLAZAR_fon8.webp",
+   "1EP_U9_DESPLAZAR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -1484,6 +1786,7 @@
    "PLA",
    "ZAR"
   ],
+  "contexto": "EL CONSERJE DESPLAZA LAS MESAS PARA LIMPIAR LA CLASE. TAMBIÉN DESPLAZA LAS SILLAS HASTA EL PASILLO. 🪑",
   "definicion": "DESPLAZAR 👉 SIGNIFICA MOVER ALGO DE UN SITIO A OTRO.",
   "sinonimos": [
    {
@@ -1522,6 +1825,7 @@
   "curso": "1EP",
   "unidad": "U10",
   "archivo": "U10_ALQUILAR_1EP.pptx",
+  "slides": 11,
   "palabra": "ALQUILAR",
   "img_dibujo": "1EP_U10_ALQUILAR_dibujo.webp",
   "fonemas": [
@@ -1533,6 +1837,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U10_ALQUILAR_fon1.webp",
+   "1EP_U10_ALQUILAR_fon2.webp",
+   "1EP_U10_ALQUILAR_fon3.webp",
+   "1EP_U10_ALQUILAR_fon4.webp",
+   "1EP_U10_ALQUILAR_fon5.webp",
+   "1EP_U10_ALQUILAR_fon6.webp",
+   "1EP_U10_ALQUILAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -1540,6 +1853,7 @@
    "QUI",
    "LAR"
   ],
+  "contexto": "LA FAMILIA ALQUILA UNA CASA CADA VERANO. TAMBIÉN ALQUILA BICICLETAS PARA PASEAR. 🚲",
   "definicion": "ALQUILAR 👉 SIGNIFICA USAR ALGO PAGANDO POR UN TIEMPO.",
   "sinonimos": [
    {
@@ -1578,6 +1892,7 @@
   "curso": "1EP",
   "unidad": "U10",
   "archivo": "U10_ENVIAR_1EP.pptx",
+  "slides": 11,
   "palabra": "ENVIAR",
   "img_dibujo": "1EP_U10_ENVIAR_dibujo.webp",
   "fonemas": [
@@ -1588,12 +1903,21 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U10_ENVIAR_fon1.webp",
+   "1EP_U10_ENVIAR_fon2.webp",
+   "1EP_U10_ENVIAR_fon3.webp",
+   "1EP_U10_ENVIAR_fon4.webp",
+   "1EP_U10_ENVIAR_fon5.webp",
+   "1EP_U10_ENVIAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "EN",
    "VIAR"
   ],
+  "contexto": "EL CARTERO ENVÍA LAS CARTAS DEL BARRIO. TAMBIÉN ENVÍA LOS PAQUETES A TIEMPO. 📬",
   "definicion": "ENVIAR 👉 SIGNIFICA MANDAR ALGO A OTRA PERSONA O LUGAR.",
   "sinonimos": [
    {
@@ -1632,6 +1956,7 @@
   "curso": "1EP",
   "unidad": "U10",
   "archivo": "U10_SUSTITUIR_1EP.pptx",
+  "slides": 11,
   "palabra": "SUSTITUIR",
   "img_dibujo": "1EP_U10_SUSTITUIR_dibujo.webp",
   "fonemas": [
@@ -1645,6 +1970,17 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "1EP_U10_SUSTITUIR_fon1.webp",
+   "1EP_U10_SUSTITUIR_fon2.webp",
+   "1EP_U10_SUSTITUIR_fon3.webp",
+   "1EP_U10_SUSTITUIR_fon4.webp",
+   "1EP_U10_SUSTITUIR_fon5.webp",
+   "1EP_U10_SUSTITUIR_fon6.webp",
+   "1EP_U10_SUSTITUIR_fon7.webp",
+   "1EP_U10_SUSTITUIR_fon8.webp",
+   "1EP_U10_SUSTITUIR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -1653,6 +1989,7 @@
    "TU",
    "IR"
   ],
+  "contexto": "EL ELECTRICISTA SUSTITUYE LA BOMBILLA DE LA LÁMPARA. TAMBIÉN SUSTITUYE EL ENCHUFE ROTO. 💡",
   "definicion": "SUSTITUIR 👉 SIGNIFICA PONER UNA COSA EN EL LUGAR DE OTRA.",
   "sinonimos": [
    {

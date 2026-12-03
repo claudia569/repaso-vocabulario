@@ -3,6 +3,7 @@
   "curso": "INF4",
   "unidad": "U1",
   "archivo": "U1_DESCANSAR_INFANTIL4.pptx",
+  "slides": 11,
   "palabra": "DESCANSAR",
   "img_dibujo": "INF4_U1_DESCANSAR_dibujo.webp",
   "fonemas": [
@@ -16,6 +17,17 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U1_DESCANSAR_fon1.webp",
+   "INF4_U1_DESCANSAR_fon2.webp",
+   "INF4_U1_DESCANSAR_fon3.webp",
+   "INF4_U1_DESCANSAR_fon4.webp",
+   "INF4_U1_DESCANSAR_fon5.webp",
+   "INF4_U1_DESCANSAR_fon6.webp",
+   "INF4_U1_DESCANSAR_fon7.webp",
+   "INF4_U1_DESCANSAR_fon8.webp",
+   "INF4_U1_DESCANSAR_fon9.webp"
+  ],
   "fonemas_pptx": 9,
   "fonemas_ok": true,
   "silabas": [
@@ -23,6 +35,7 @@
    "CAN",
    "SAR"
   ],
+  "contexto": "EL GATO JUEGA TODA LA MAÑANA Y LUEGO SE TUMBA A DESCANSAR EN EL SOFÁ. CUANDO DESCANSA, CIERRA LOS OJOS Y DUERME TRANQUILO. 😴",
   "definicion": "DESCANSAR 😴 SIGNIFICA PARAR PARA RECUPERAR FUERZAS.",
   "sinonimos": [
    {
@@ -61,6 +74,7 @@
   "curso": "INF4",
   "unidad": "U1",
   "archivo": "U1_ENSUCIAR_INFANTIL4.pptx",
+  "slides": 11,
   "palabra": "ENSUCIAR",
   "img_dibujo": "INF4_U1_ENSUCIAR_dibujo.webp",
   "fonemas": [
@@ -73,6 +87,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U1_ENSUCIAR_fon1.webp",
+   "INF4_U1_ENSUCIAR_fon2.webp",
+   "INF4_U1_ENSUCIAR_fon3.webp",
+   "INF4_U1_ENSUCIAR_fon4.webp",
+   "INF4_U1_ENSUCIAR_fon5.webp",
+   "INF4_U1_ENSUCIAR_fon6.webp",
+   "INF4_U1_ENSUCIAR_fon7.webp",
+   "INF4_U1_ENSUCIAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -80,6 +104,7 @@
    "SU",
    "CIAR"
   ],
+  "contexto": "EL NIÑO PINTA CON LAS MANOS Y SE ENSUCIA LOS DEDOS DE COLORES. TAMBIÉN ENSUCIA UN POQUITO LA MESA MIENTRAS PINTA. 🎨",
   "definicion": "ENSUCIAR 🟤 SIGNIFICA MANCHAR ALGO O PONERLO SUCIO.",
   "sinonimos": [
    {
@@ -118,6 +143,7 @@
   "curso": "INF4",
   "unidad": "U1",
   "archivo": "U1_LIMPIAR_INFANTIL4.pptx",
+  "slides": 11,
   "palabra": "LIMPIAR",
   "img_dibujo": "INF4_U1_LIMPIAR_dibujo.webp",
   "fonemas": [
@@ -129,12 +155,22 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U1_LIMPIAR_fon1.webp",
+   "INF4_U1_LIMPIAR_fon2.webp",
+   "INF4_U1_LIMPIAR_fon3.webp",
+   "INF4_U1_LIMPIAR_fon4.webp",
+   "INF4_U1_LIMPIAR_fon5.webp",
+   "INF4_U1_LIMPIAR_fon6.webp",
+   "INF4_U1_LIMPIAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
    "LIM",
    "PIAR"
   ],
+  "contexto": "LA MAESTRA LIMPIA LA PIZARRA CON UN TRAPO DESPUÉS DE CADA CLASE. TAMBIÉN LIMPIA LAS MESAS ANTES DE MERENDAR. 🧽",
   "definicion": "LIMPIAR 🧽 SIGNIFICA QUITAR LA SUCIEDAD DE ALGO.",
   "sinonimos": [
    {
@@ -173,6 +209,7 @@
   "curso": "INF4",
   "unidad": "U2",
   "archivo": "U2_AGACHARSE_INFANTIL4.pptx",
+  "slides": 11,
   "palabra": "AGACHARSE",
   "img_dibujo": "INF4_U2_AGACHARSE_dibujo.webp",
   "fonemas": [
@@ -185,6 +222,16 @@
    "S",
    "E"
   ],
+  "fonemas_img": [
+   "INF4_U2_AGACHARSE_fon1.webp",
+   "INF4_U2_AGACHARSE_fon2.webp",
+   "INF4_U2_AGACHARSE_fon3.webp",
+   "INF4_U2_AGACHARSE_fon4.webp",
+   "INF4_U2_AGACHARSE_fon5.webp",
+   "INF4_U2_AGACHARSE_fon6.webp",
+   "INF4_U2_AGACHARSE_fon7.webp",
+   "INF4_U2_AGACHARSE_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -193,6 +240,7 @@
    "CHAR",
    "SE"
   ],
+  "contexto": "EL NIÑO SE AGACHA DESPACIO PARA RECOGER UNA PIEDRA DEL SUELO. LA ABUELA TAMBIÉN SE AGACHA CON CUIDADO PARA OLER LAS FLORES. 🌼",
   "definicion": "AGACHARSE 🙇 SIGNIFICA DOBLAR EL CUERPO HACIA ABAJO.",
   "sinonimos": [
    {
@@ -231,6 +279,7 @@
   "curso": "INF4",
   "unidad": "U2",
   "archivo": "U2_CORRER_INFANTIL4.pptx",
+  "slides": 11,
   "palabra": "CORRER",
   "img_dibujo": "INF4_U2_CORRER_dibujo.webp",
   "fonemas": [
@@ -240,12 +289,20 @@
    "E",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U2_CORRER_fon1.webp",
+   "INF4_U2_CORRER_fon2.webp",
+   "INF4_U2_CORRER_fon3.webp",
+   "INF4_U2_CORRER_fon4.webp",
+   "INF4_U2_CORRER_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "CO",
    "RRER"
   ],
+  "contexto": "EL GUEPARDO CORRE MUY RÁPIDO POR LA SABANA PARA CAZAR. EN EL RECREO, LOS NIÑOS TAMBIÉN CORREN SIN PARAR DE UN LADO A OTRO. 🏃",
   "definicion": "CORRER 🏃 SIGNIFICA MOVERSE MUY DEPRISA CON LAS PIERNAS.",
   "sinonimos": [
    {
@@ -284,6 +341,7 @@
   "curso": "INF4",
   "unidad": "U2",
   "archivo": "U2_SALTAR_INFANTIL4.pptx",
+  "slides": 11,
   "palabra": "SALTAR",
   "img_dibujo": "INF4_U2_SALTAR_dibujo.webp",
   "fonemas": [
@@ -294,12 +352,21 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U2_SALTAR_fon1.webp",
+   "INF4_U2_SALTAR_fon2.webp",
+   "INF4_U2_SALTAR_fon3.webp",
+   "INF4_U2_SALTAR_fon4.webp",
+   "INF4_U2_SALTAR_fon5.webp",
+   "INF4_U2_SALTAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "SAL",
    "TAR"
   ],
+  "contexto": "EL CONEJO SALTA MUY ALTO ENTRE LA HIERBA DEL JARDÍN. LA NIÑA TAMBIÉN SALTA SOBRE LOS CHARCOS DESPUÉS DE LLOVER. 🐇",
   "definicion": "SALTAR 🤸 SIGNIFICA IMPULSARSE Y ELEVARSE EN EL AIRE.",
   "sinonimos": [
    {
@@ -338,6 +405,7 @@
   "curso": "INF4",
   "unidad": "U3",
   "archivo": "U3_ABRAZAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "ABRAZAR",
   "img_dibujo": "INF4_U3_ABRAZAR_dibujo.webp",
   "fonemas": [
@@ -349,6 +417,15 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U3_ABRAZAR_fon1.webp",
+   "INF4_U3_ABRAZAR_fon2.webp",
+   "INF4_U3_ABRAZAR_fon3.webp",
+   "INF4_U3_ABRAZAR_fon4.webp",
+   "INF4_U3_ABRAZAR_fon5.webp",
+   "INF4_U3_ABRAZAR_fon6.webp",
+   "INF4_U3_ABRAZAR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -356,6 +433,7 @@
    "BRA",
    "ZAR"
   ],
+  "contexto": "EL NIÑO ABRAZA A SU OSO DE PELUCHE ANTES DE DORMIR. LOS AMIGOS TAMBIÉN SE ABRAZAN FUERTE CUANDO SE ENCUENTRAN EN EL PARQUE. 🤗",
   "definicion": "ABRAZAR 🤗 SIGNIFICA RODEAR CON LOS BRAZOS A ALGUIEN CON CARIÑO.",
   "sinonimos": [
    {
@@ -394,6 +472,7 @@
   "curso": "INF4",
   "unidad": "U3",
   "archivo": "U3_AYUDAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "AYUDAR",
   "img_dibujo": "INF4_U3_AYUDAR_dibujo.webp",
   "fonemas": [
@@ -404,6 +483,14 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U3_AYUDAR_fon1.webp",
+   "INF4_U3_AYUDAR_fon2.webp",
+   "INF4_U3_AYUDAR_fon3.webp",
+   "INF4_U3_AYUDAR_fon4.webp",
+   "INF4_U3_AYUDAR_fon5.webp",
+   "INF4_U3_AYUDAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -411,6 +498,7 @@
    "YU",
    "DAR"
   ],
+  "contexto": "EL BOMBERO AYUDA AL GATITO A BAJAR DEL ÁRBOL CON CUIDADO. LA ENFERMERA TAMBIÉN AYUDA A CURAR LAS HERIDAS DE LOS NIÑOS. 🚒",
   "definicion": "AYUDAR 🤝 SIGNIFICA ECHAR UNA MANO A QUIEN LO NECESITA.",
   "sinonimos": [
    {
@@ -449,6 +537,7 @@
   "curso": "INF4",
   "unidad": "U3",
   "archivo": "U3_SONREÍR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "SONREÍR",
   "img_dibujo": "INF4_U3_SONREIR_dibujo.webp",
   "fonemas": [
@@ -460,6 +549,15 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U3_SONREIR_fon1.webp",
+   "INF4_U3_SONREIR_fon2.webp",
+   "INF4_U3_SONREIR_fon3.webp",
+   "INF4_U3_SONREIR_fon4.webp",
+   "INF4_U3_SONREIR_fon5.webp",
+   "INF4_U3_SONREIR_fon6.webp",
+   "INF4_U3_SONREIR_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -467,6 +565,7 @@
    "RE",
    "ÍR"
   ],
+  "contexto": "LA NIÑA SONRÍE FELIZ CUANDO ABRE SU REGALO DE CUMPLEAÑOS. EL BEBÉ TAMBIÉN SONRÍE AL VER A SU MAMÁ. 😊",
   "definicion": "SONREÍR 😊 SIGNIFICA MOVER LA BOCA PARA MOSTRAR ALEGRÍA.",
   "sinonimos": [
    {
@@ -505,6 +604,7 @@
   "curso": "INF4",
   "unidad": "U4",
   "archivo": "U4_CONDUCIR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "CONDUCIR",
   "img_dibujo": "INF4_U4_CONDUCIR_dibujo.webp",
   "fonemas": [
@@ -517,6 +617,16 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U4_CONDUCIR_fon1.webp",
+   "INF4_U4_CONDUCIR_fon2.webp",
+   "INF4_U4_CONDUCIR_fon3.webp",
+   "INF4_U4_CONDUCIR_fon4.webp",
+   "INF4_U4_CONDUCIR_fon5.webp",
+   "INF4_U4_CONDUCIR_fon6.webp",
+   "INF4_U4_CONDUCIR_fon7.webp",
+   "INF4_U4_CONDUCIR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -524,6 +634,7 @@
    "DU",
    "CIR"
   ],
+  "contexto": "EL TAXISTA CONDUCE EL COCHE POR LA CIUDAD CON MUCHO CUIDADO. LA PILOTO TAMBIÉN CONDUCE UN AVIÓN MUY GRANDE POR EL CIELO. ✈",
   "definicion": "CONDUCIR 🚗 SIGNIFICA MANEJAR UN VEHÍCULO PARA MOVERLO.",
   "sinonimos": [
    {
@@ -562,6 +673,7 @@
   "curso": "INF4",
   "unidad": "U4",
   "archivo": "U4_CURAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "CURAR",
   "img_dibujo": "INF4_U4_CURAR_dibujo.webp",
   "fonemas": [
@@ -571,12 +683,20 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U4_CURAR_fon1.webp",
+   "INF4_U4_CURAR_fon2.webp",
+   "INF4_U4_CURAR_fon3.webp",
+   "INF4_U4_CURAR_fon4.webp",
+   "INF4_U4_CURAR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "CU",
    "RAR"
   ],
+  "contexto": "LA ENFERMERA CURA LA HERIDA DEL NIÑO CON UNA TIRITA. EL VETERINARIO TAMBIÉN CURA AL PERRITO QUE SE HIZO DAÑO EN LA PATA. 🩹",
   "definicion": "CURAR 🩹 SIGNIFICA HACER QUE ALGUIEN SE PONGA BIEN.",
   "sinonimos": [
    {
@@ -615,6 +735,7 @@
   "curso": "INF4",
   "unidad": "U4",
   "archivo": "U4_DETENER_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "DETENER",
   "img_dibujo": "INF4_U4_DETENER_dibujo.webp",
   "fonemas": [
@@ -626,6 +747,15 @@
    "E",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U4_DETENER_fon1.webp",
+   "INF4_U4_DETENER_fon2.webp",
+   "INF4_U4_DETENER_fon3.webp",
+   "INF4_U4_DETENER_fon4.webp",
+   "INF4_U4_DETENER_fon5.webp",
+   "INF4_U4_DETENER_fon6.webp",
+   "INF4_U4_DETENER_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -633,6 +763,7 @@
    "TE",
    "NER"
   ],
+  "contexto": "EL POLICÍA DETIENE LOS COCHES EN EL SEMÁFORO PARA QUE LOS NIÑOS CRUCEN. EL PORTERO TAMBIÉN DETIENE EL BALÓN ANTES DE QUE ENTRE EN LA PORTERÍA. 🚦",
   "definicion": "DETENER 🛑 SIGNIFICA HACER QUE ALGO O ALGUIEN PARE.",
   "sinonimos": [
    {
@@ -671,6 +802,7 @@
   "curso": "INF4",
   "unidad": "U5",
   "archivo": "U5_ASAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "ASAR",
   "img_dibujo": "INF4_U5_ASAR_dibujo.webp",
   "fonemas": [
@@ -679,12 +811,19 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U5_ASAR_fon1.webp",
+   "INF4_U5_ASAR_fon2.webp",
+   "INF4_U5_ASAR_fon3.webp",
+   "INF4_U5_ASAR_fon4.webp"
+  ],
   "fonemas_pptx": 4,
   "fonemas_ok": true,
   "silabas": [
    "A",
    "SAR"
   ],
+  "contexto": "LA COCINERA ASA EL POLLO EN EL HORNO PARA LA COMIDA. EL ABUELO TAMBIÉN ASA CASTAÑAS EN LA CHIMENEA CUANDO HACE FRÍO. 🔥",
   "definicion": "ASAR 🔥 SIGNIFICA COCINAR LA COMIDA CON FUEGO O EN EL HORNO.",
   "sinonimos": [
    {
@@ -723,6 +862,7 @@
   "curso": "INF4",
   "unidad": "U5",
   "archivo": "U5_FREÍR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "FREÍR",
   "img_dibujo": "INF4_U5_FREIR_dibujo.webp",
   "fonemas": [
@@ -732,12 +872,20 @@
    "I",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U5_FREIR_fon1.webp",
+   "INF4_U5_FREIR_fon2.webp",
+   "INF4_U5_FREIR_fon3.webp",
+   "INF4_U5_FREIR_fon4.webp",
+   "INF4_U5_FREIR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "FRE",
    "ÍR"
   ],
+  "contexto": "LA COCINERA FRÍE LOS HUEVOS EN LA SARTÉN PARA EL DESAYUNO. PAPÁ TAMBIÉN FRÍE PATATAS PARA COMER TODOS JUNTOS. 🍳",
   "definicion": "FREÍR 🍳 SIGNIFICA COCINAR ALGO EN ACEITE CALIENTE.",
   "sinonimos": [
    {
@@ -776,6 +924,7 @@
   "curso": "INF4",
   "unidad": "U5",
   "archivo": "U5_PELAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "PELAR",
   "img_dibujo": "INF4_U5_PELAR_dibujo.webp",
   "fonemas": [
@@ -785,12 +934,20 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U5_PELAR_fon1.webp",
+   "INF4_U5_PELAR_fon2.webp",
+   "INF4_U5_PELAR_fon3.webp",
+   "INF4_U5_PELAR_fon4.webp",
+   "INF4_U5_PELAR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "PE",
    "LAR"
   ],
+  "contexto": "MAMÁ PELA LA MANZANA CON UN CUCHILLO PEQUEÑO ANTES DE DARLA AL NIÑO. LA ABUELA TAMBIÉN PELA NARANJAS PARA HACER ZUMO. 🍎",
   "definicion": "PELAR 🥔 SIGNIFICA QUITAR LA PIEL DE UNA FRUTA O VERDURA.",
   "sinonimos": [
    {
@@ -829,6 +986,7 @@
   "curso": "INF4",
   "unidad": "U6",
   "archivo": "U6_CERCANO_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "CERCANO",
   "img_dibujo": "INF4_U6_CERCANO_dibujo.webp",
   "fonemas": [
@@ -840,6 +998,15 @@
    "N",
    "O"
   ],
+  "fonemas_img": [
+   "INF4_U6_CERCANO_fon1.webp",
+   "INF4_U6_CERCANO_fon2.webp",
+   "INF4_U6_CERCANO_fon3.webp",
+   "INF4_U6_CERCANO_fon4.webp",
+   "INF4_U6_CERCANO_fon5.webp",
+   "INF4_U6_CERCANO_fon6.webp",
+   "INF4_U6_CERCANO_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -847,6 +1014,7 @@
    "CA",
    "NO"
   ],
+  "contexto": "EL PARQUE ESTÁ MUY CERCANO A MI CASA, ASÍ QUE VAMOS ANDANDO. LA TIENDA TAMBIÉN ESTÁ CERCANA, JUSTO AL LADO DEL COLEGIO. 🏡",
   "definicion": "CERCANO 📍 SIGNIFICA QUE ESTÁ MUY CERCA.",
   "sinonimos": [
    {
@@ -885,6 +1053,7 @@
   "curso": "INF4",
   "unidad": "U6",
   "archivo": "U6_DELANTE_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "DELANTE",
   "img_dibujo": "INF4_U6_DELANTE_dibujo.webp",
   "fonemas": [
@@ -896,6 +1065,15 @@
    "T",
    "E"
   ],
+  "fonemas_img": [
+   "INF4_U6_DELANTE_fon1.webp",
+   "INF4_U6_DELANTE_fon2.webp",
+   "INF4_U6_DELANTE_fon3.webp",
+   "INF4_U6_DELANTE_fon4.webp",
+   "INF4_U6_DELANTE_fon5.webp",
+   "INF4_U6_DELANTE_fon6.webp",
+   "INF4_U6_DELANTE_fon7.webp"
+  ],
   "fonemas_pptx": 7,
   "fonemas_ok": true,
   "silabas": [
@@ -903,6 +1081,7 @@
    "LAN",
    "TE"
   ],
+  "contexto": "EL PERRO CORRE DELANTE DE SU DUEÑO PARA ENSEÑARLE EL CAMINO. EN LA FOTO DE CLASE, LOS NIÑOS MÁS PEQUEÑOS SE PONEN DELANTE. 🐕",
   "definicion": "DELANTE 👉 SIGNIFICA ESTAR EN LA PARTE DE ADELANTE.",
   "sinonimos": [
    {
@@ -941,6 +1120,7 @@
   "curso": "INF4",
   "unidad": "U6",
   "archivo": "U6_DETRÁS_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "DETRÁS",
   "img_dibujo": "INF4_U6_DETRAS_dibujo.webp",
   "fonemas": [
@@ -951,12 +1131,21 @@
    "A",
    "S"
   ],
+  "fonemas_img": [
+   "INF4_U6_DETRAS_fon1.webp",
+   "INF4_U6_DETRAS_fon2.webp",
+   "INF4_U6_DETRAS_fon3.webp",
+   "INF4_U6_DETRAS_fon4.webp",
+   "INF4_U6_DETRAS_fon5.webp",
+   "INF4_U6_DETRAS_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "DE",
    "TRÁS"
   ],
+  "contexto": "EL GATO SE ESCONDE DETRÁS DE LA CORTINA PARA JUGAR AL ESCONDITE. MI HERMANO CAMINA DETRÁS DE MÍ CUANDO VAMOS AL COLEGIO. 🙈",
   "definicion": "DETRÁS 👇 SIGNIFICA ESTAR EN LA PARTE DE ATRÁS.",
   "sinonimos": [
    {
@@ -995,6 +1184,7 @@
   "curso": "INF4",
   "unidad": "U7",
   "archivo": "U7_PRONTO_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "PRONTO",
   "img_dibujo": "INF4_U7_PRONTO_dibujo.webp",
   "fonemas": [
@@ -1005,12 +1195,21 @@
    "T",
    "O"
   ],
+  "fonemas_img": [
+   "INF4_U7_PRONTO_fon1.webp",
+   "INF4_U7_PRONTO_fon2.webp",
+   "INF4_U7_PRONTO_fon3.webp",
+   "INF4_U7_PRONTO_fon4.webp",
+   "INF4_U7_PRONTO_fon5.webp",
+   "INF4_U7_PRONTO_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "PRON",
    "TO"
   ],
+  "contexto": "EL TREN LLEGA PRONTO A LA ESTACIÓN, ASÍ QUE HAY QUE DARSE PRISA. LA FIESTA TAMBIÉN EMPIEZA PRONTO, DENTRO DE MUY POCO RATO. 🚆",
   "definicion": "PRONTO ⏳ SIGNIFICA DENTRO DE POCO TIEMPO.",
   "sinonimos": [
    {
@@ -1049,6 +1248,7 @@
   "curso": "INF4",
   "unidad": "U7",
   "archivo": "U7_TARDE_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "TARDE",
   "img_dibujo": "INF4_U7_TARDE_dibujo.webp",
   "fonemas": [
@@ -1058,12 +1258,20 @@
    "D",
    "E"
   ],
+  "fonemas_img": [
+   "INF4_U7_TARDE_fon1.webp",
+   "INF4_U7_TARDE_fon2.webp",
+   "INF4_U7_TARDE_fon3.webp",
+   "INF4_U7_TARDE_fon4.webp",
+   "INF4_U7_TARDE_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "TAR",
    "DE"
   ],
+  "contexto": "EL PERRO LLEGA TARDE A CASA PORQUE SE HA ENTRETENIDO OLIENDO FLORES. EL NIÑO TAMBIÉN SE DUERME TARDE ESA NOCHE POR LOS NERVIOS DEL VIAJE. 🕗",
   "definicion": "TARDE ⏰ SIGNIFICA DESPUÉS DE LA HORA HABITUAL.",
   "sinonimos": [
    {
@@ -1102,6 +1310,7 @@
   "curso": "INF4",
   "unidad": "U7",
   "archivo": "U7_TEMPRANO_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "TEMPRANO",
   "img_dibujo": "INF4_U7_TEMPRANO_dibujo.webp",
   "fonemas": [
@@ -1114,6 +1323,16 @@
    "N",
    "O"
   ],
+  "fonemas_img": [
+   "INF4_U7_TEMPRANO_fon1.webp",
+   "INF4_U7_TEMPRANO_fon2.webp",
+   "INF4_U7_TEMPRANO_fon3.webp",
+   "INF4_U7_TEMPRANO_fon4.webp",
+   "INF4_U7_TEMPRANO_fon5.webp",
+   "INF4_U7_TEMPRANO_fon6.webp",
+   "INF4_U7_TEMPRANO_fon7.webp",
+   "INF4_U7_TEMPRANO_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1121,6 +1340,7 @@
    "PRA",
    "NO"
   ],
+  "contexto": "EL GALLO CANTA TEMPRANO CADA MAÑANA PARA DESPERTAR A TODOS. LA MAESTRA TAMBIÉN ENTRA TEMPRANO A CLASE PARA PREPARAR LOS MATERIALES. 🐓",
   "definicion": "TEMPRANO ⏰ SIGNIFICA ANTES DE LA HORA HABITUAL.",
   "sinonimos": [
    {
@@ -1159,6 +1379,7 @@
   "curso": "INF4",
   "unidad": "U8",
   "archivo": "U8_IGUAL_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "IGUAL",
   "img_dibujo": "INF4_U8_IGUAL_dibujo.webp",
   "fonemas": [
@@ -1168,12 +1389,20 @@
    "A",
    "L"
   ],
+  "fonemas_img": [
+   "INF4_U8_IGUAL_fon1.webp",
+   "INF4_U8_IGUAL_fon2.webp",
+   "INF4_U8_IGUAL_fon3.webp",
+   "INF4_U8_IGUAL_fon4.webp",
+   "INF4_U8_IGUAL_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "I",
    "GUAL"
   ],
+  "contexto": "EL LÁPIZ DE ANA ES IGUAL QUE EL DE SU AMIGO, DEL MISMO COLOR Y TAMAÑO. LOS DOS ZAPATOS DE UN PAR TAMBIÉN SON IGUALES ENTRE SÍ. ✏",
   "definicion": "IGUAL SIGNIFICA QUE DOS COSAS TIENEN EL MISMO TAMAÑO O LA MISMA CANTIDAD.",
   "sinonimos": [
    {
@@ -1212,6 +1441,7 @@
   "curso": "INF4",
   "unidad": "U8",
   "archivo": "U8_MAYOR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "MAYOR",
   "img_dibujo": "INF4_U8_MAYOR_dibujo.webp",
   "fonemas": [
@@ -1221,12 +1451,20 @@
    "O",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U8_MAYOR_fon1.webp",
+   "INF4_U8_MAYOR_fon2.webp",
+   "INF4_U8_MAYOR_fon3.webp",
+   "INF4_U8_MAYOR_fon4.webp",
+   "INF4_U8_MAYOR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "MA",
    "YOR"
   ],
+  "contexto": "EL ELEFANTE ES MAYOR QUE EL RATÓN, PORQUE PESA MUCHO MÁS. LA MONTAÑA TAMBIÉN ES MAYOR QUE UNA PEQUEÑA PIEDRA. 🐘",
   "definicion": "MAYOR SIGNIFICA QUE ALGO ES MÁS GRANDE QUE OTRA COSA.",
   "sinonimos": [
    {
@@ -1265,6 +1503,7 @@
   "curso": "INF4",
   "unidad": "U8",
   "archivo": "U8_MENOR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "MENOR",
   "img_dibujo": "INF4_U8_MENOR_dibujo.webp",
   "fonemas": [
@@ -1274,12 +1513,20 @@
    "O",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U8_MENOR_fon1.webp",
+   "INF4_U8_MENOR_fon2.webp",
+   "INF4_U8_MENOR_fon3.webp",
+   "INF4_U8_MENOR_fon4.webp",
+   "INF4_U8_MENOR_fon5.webp"
+  ],
   "fonemas_pptx": 5,
   "fonemas_ok": true,
   "silabas": [
    "ME",
    "NOR"
   ],
+  "contexto": "LA HORMIGA ES MENOR QUE EL PERRO, PORQUE OCUPA MUCHO MENOS ESPACIO. UNA SEMILLA TAMBIÉN ES MENOR QUE EL ÁRBOL QUE CRECERÁ DE ELLA. 🐜",
   "definicion": "MENOR SIGNIFICA QUE ALGO ES MÁS PEQUEÑO QUE OTRA COSA.",
   "sinonimos": [
    {
@@ -1318,6 +1565,7 @@
   "curso": "INF4",
   "unidad": "U9",
   "archivo": "U9_DESEAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "DESEAR",
   "img_dibujo": "INF4_U9_DESEAR_dibujo.webp",
   "fonemas": [
@@ -1328,6 +1576,14 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U9_DESEAR_fon1.webp",
+   "INF4_U9_DESEAR_fon2.webp",
+   "INF4_U9_DESEAR_fon3.webp",
+   "INF4_U9_DESEAR_fon4.webp",
+   "INF4_U9_DESEAR_fon5.webp",
+   "INF4_U9_DESEAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
@@ -1335,6 +1591,7 @@
    "SE",
    "AR"
   ],
+  "contexto": "LA NIÑA DESEA UNA BICICLETA NUEVA PARA SU CUMPLEAÑOS. EL ABUELO TAMBIÉN DESEA DAR UN PASEO TRANQUILO POR EL PARQUE. 🎁",
   "definicion": "DESEAR 👇 SIGNIFICA QUERER ALGO CON MUCHAS GANAS.",
   "sinonimos": [
    {
@@ -1373,6 +1630,7 @@
   "curso": "INF4",
   "unidad": "U9",
   "archivo": "U9_IMAGINAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "IMAGINAR",
   "img_dibujo": "INF4_U9_IMAGINAR_dibujo.webp",
   "fonemas": [
@@ -1385,6 +1643,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U9_IMAGINAR_fon1.webp",
+   "INF4_U9_IMAGINAR_fon2.webp",
+   "INF4_U9_IMAGINAR_fon3.webp",
+   "INF4_U9_IMAGINAR_fon4.webp",
+   "INF4_U9_IMAGINAR_fon5.webp",
+   "INF4_U9_IMAGINAR_fon6.webp",
+   "INF4_U9_IMAGINAR_fon7.webp",
+   "INF4_U9_IMAGINAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1393,6 +1661,7 @@
    "GI",
    "NAR"
   ],
+  "contexto": "EL NIÑO IMAGINA QUE ES UN VALIENTE CABALLERO QUE MONTA UN DRAGÓN. LA NIÑA TAMBIÉN IMAGINA UN CASTILLO LLENO DE TORRES DE COLORES. 🐉",
   "definicion": "IMAGINAR 👇 SIGNIFICA PENSAR EN COSAS QUE NO SON REALES.",
   "sinonimos": [
    {
@@ -1431,6 +1700,7 @@
   "curso": "INF4",
   "unidad": "U9",
   "archivo": "U9_RECORDAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "RECORDAR",
   "img_dibujo": "INF4_U9_RECORDAR_dibujo.webp",
   "fonemas": [
@@ -1443,6 +1713,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U9_RECORDAR_fon1.webp",
+   "INF4_U9_RECORDAR_fon2.webp",
+   "INF4_U9_RECORDAR_fon3.webp",
+   "INF4_U9_RECORDAR_fon4.webp",
+   "INF4_U9_RECORDAR_fon5.webp",
+   "INF4_U9_RECORDAR_fon6.webp",
+   "INF4_U9_RECORDAR_fon7.webp",
+   "INF4_U9_RECORDAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1450,6 +1730,7 @@
    "COR",
    "DAR"
   ],
+  "contexto": "LA ABUELA RECUERDA CANCIONES ANTIGUAS QUE CANTABA DE PEQUEÑA. EL ABUELO TAMBIÉN RECUERDA UN VIAJE MUY BONITO QUE HIZO HACE AÑOS. 🎵",
   "definicion": "RECORDAR 👇 SIGNIFICA VOLVER A PENSAR EN ALGO QUE PASÓ.",
   "sinonimos": [
    {
@@ -1488,6 +1769,7 @@
   "curso": "INF4",
   "unidad": "U10",
   "archivo": "U10_COLOREAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "COLOREAR",
   "img_dibujo": "INF4_U10_COLOREAR_dibujo.webp",
   "fonemas": [
@@ -1500,6 +1782,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U10_COLOREAR_fon1.webp",
+   "INF4_U10_COLOREAR_fon2.webp",
+   "INF4_U10_COLOREAR_fon3.webp",
+   "INF4_U10_COLOREAR_fon4.webp",
+   "INF4_U10_COLOREAR_fon5.webp",
+   "INF4_U10_COLOREAR_fon6.webp",
+   "INF4_U10_COLOREAR_fon7.webp",
+   "INF4_U10_COLOREAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1508,6 +1800,7 @@
    "RE",
    "AR"
   ],
+  "contexto": "LA NIÑA COLOREA UN ARCOÍRIS CON SUS LÁPICES DE COLORES. EL NIÑO TAMBIÉN COLOREA UN SOL BIEN AMARILLO EN SU DIBUJO. 🌈",
   "definicion": "COLOREAR 👇 SIGNIFICA PINTAR UN DIBUJO CON COLORES.",
   "sinonimos": [
    {
@@ -1546,6 +1839,7 @@
   "curso": "INF4",
   "unidad": "U10",
   "archivo": "U10_GRAPAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "GRAPAR",
   "img_dibujo": "INF4_U10_GRAPAR_dibujo.webp",
   "fonemas": [
@@ -1556,12 +1850,21 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U10_GRAPAR_fon1.webp",
+   "INF4_U10_GRAPAR_fon2.webp",
+   "INF4_U10_GRAPAR_fon3.webp",
+   "INF4_U10_GRAPAR_fon4.webp",
+   "INF4_U10_GRAPAR_fon5.webp",
+   "INF4_U10_GRAPAR_fon6.webp"
+  ],
   "fonemas_pptx": 6,
   "fonemas_ok": true,
   "silabas": [
    "GRA",
    "PAR"
   ],
+  "contexto": "LA MAESTRA GRAPA LAS HOJAS DEL CUENTO PARA QUE NO SE PIERDAN. EL NIÑO TAMBIÉN GRAPA SU DIBUJO JUNTO A LA FICHA DE CLASE. 📎",
   "definicion": "GRAPAR 👇 SIGNIFICA UNIR HOJAS CON UNA GRAPADORA.",
   "sinonimos": [
    {
@@ -1600,6 +1903,7 @@
   "curso": "INF4",
   "unidad": "U10",
   "archivo": "U10_RECORTAR_INFANTIL4.pptx",
+  "slides": 9,
   "palabra": "RECORTAR",
   "img_dibujo": "INF4_U10_RECORTAR_dibujo.webp",
   "fonemas": [
@@ -1612,6 +1916,16 @@
    "A",
    "R"
   ],
+  "fonemas_img": [
+   "INF4_U10_RECORTAR_fon1.webp",
+   "INF4_U10_RECORTAR_fon2.webp",
+   "INF4_U10_RECORTAR_fon3.webp",
+   "INF4_U10_RECORTAR_fon4.webp",
+   "INF4_U10_RECORTAR_fon5.webp",
+   "INF4_U10_RECORTAR_fon6.webp",
+   "INF4_U10_RECORTAR_fon7.webp",
+   "INF4_U10_RECORTAR_fon8.webp"
+  ],
   "fonemas_pptx": 8,
   "fonemas_ok": true,
   "silabas": [
@@ -1619,6 +1933,7 @@
    "COR",
    "TAR"
   ],
+  "contexto": "LA NIÑA RECORTA UN CORAZÓN DE PAPEL CON LAS TIJERAS. EL NIÑO TAMBIÉN RECORTA UNA ESTRELLA PARA DECORAR LA CLASE. ✂",
   "definicion": "RECORTAR 👇 SIGNIFICA CORTAR ALGO CON UNAS TIJERAS.",
   "sinonimos": [
    {
