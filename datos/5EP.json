@@ -1,1 +1,1682 @@
-[]
+[
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "AIREAR",
+  "tipo": "B",
+  "contexto": "Aquel lunes, la clase de 5º B olía a lápices recién afilados y a las cuarenta mochilas que se habían amontonado durante el fin de semana junto a la puerta. La maestra, nada más entrar, arrugó la nariz y dejó su carpeta sobre la mesa sin decir una palabra. —Antes de empezar la clase de Ciencias —anunció—, vamos a airear el aula: necesitamos renovar el aire para que nuestro cerebro trabaje mejor.",
+  "img_contexto": "5EP_U1_AIREAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Llevo dos horas estudiando encerrado; voy a dar un paseo para airearme un poco",
+    "img": "5EP_U1_AIREAR_tr1.webp"
+   },
+   {
+    "texto": "No me gusta que vayas aireando el secreto que te conté.",
+    "img": "5EP_U1_AIREAR_tr2.webp"
+   }
+  ],
+  "definicion": "Airear significa abrir ventanas o puertas para que entre aire fresco y limpio en un lugar, un sitio o una prenda, y así se vaya el aire viejo o el mal olor.",
+  "sinonimos": [
+   {
+    "texto": "Ventilar",
+    "img": null
+   },
+   {
+    "texto": "Orear",
+    "img": null
+   },
+   {
+    "texto": "Refrescar el aire",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Cerrar",
+    "img": null
+   },
+   {
+    "texto": "Encerrar",
+    "img": null
+   },
+   {
+    "texto": "Enrarecer",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Cada mañana aireamos el salón abriendo las ventanas cinco minutos.",
+   "Después de hacer deporte, hay que airear las zapatillas para que no huelan mal.",
+   "Aireamos la clase en el recreo para que entre aire fresco."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "ORNAMENTAR",
+  "tipo": "B",
+  "contexto": "En la clase de Plástica, la profesora repartió cartulinas de colores, purpurina y cintas para preparar el mural de primavera. —Vamos a ornamentar el pasillo del colegio —explicó—, para que quede precioso cuando lleguen las familias el día de puertas abiertas. Los alumnos de 5º se pusieron manos a la obra: recortaron flores, pegaron lazos y añadieron destellos dorados a cada rincón del papel.",
+  "img_contexto": "5EP_U1_ORNAMENTAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U1_ORNAMENTAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U1_ORNAMENTAR_tr2.webp"
+   }
+  ],
+  "definicion": "Ornamentar significa adornar o decorar algo —un lugar, un objeto o un texto—, añadiéndole detalles que lo hacen más bonito y llamativo.",
+  "sinonimos": [
+   {
+    "texto": "Adornar",
+    "img": null
+   },
+   {
+    "texto": "Decorar",
+    "img": null
+   },
+   {
+    "texto": "Embellecer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Afear",
+    "img": null
+   },
+   {
+    "texto": "Deslucir",
+    "img": null
+   },
+   {
+    "texto": "Simplificar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Ornamentamos la clase con dibujos y guirnaldas para la fiesta de primavera.",
+   "Mi madre ornamentó la tarta de cumpleaños con fresas y chocolate.",
+   "El escritor ornamentó su cuento con descripciones muy bonitas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "REMODELAR",
+  "tipo": "B",
+  "contexto": "Durante las vacaciones de verano, el colegio decidió remodelar la vieja biblioteca: cambiaron las estanterías de madera gastada por otras nuevas, pintaron las paredes de un azul muy alegre y colocaron pufs de colores en el rincón de lectura. Cuando los alumnos de 5º regresaron en septiembre, apenas reconocieron la sala: —¡Parece otra biblioteca! —exclamó Marta al ver cómo habían remodelado cada rincón.",
+  "img_contexto": "5EP_U1_REMODELAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U1_REMODELAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U1_REMODELAR_tr2.webp"
+   }
+  ],
+  "definicion": "Remodelar significa cambiar la forma o el aspecto de algo para mejorarlo, renovando o reorganizando sus partes.",
+  "sinonimos": [
+   {
+    "texto": "Renovar",
+    "img": null
+   },
+   {
+    "texto": "Reformar",
+    "img": null
+   },
+   {
+    "texto": "Transformar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Deteriorar",
+    "img": null
+   },
+   {
+    "texto": "Estropear",
+    "img": null
+   },
+   {
+    "texto": "Descuidar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Este verano vamos a remodelar el patio del colegio para poner una zona verde.",
+   "Mis padres remodelaron el salón de casa y pintaron las paredes de blanco.",
+   "El arquitecto remodeló el museo añadiendo salas más luminosas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "DECLINAR",
+  "tipo": "B",
+  "contexto": "A veces recibimos una invitación a la que no podemos o no queremos asistir. Lo correcto no es dejar de contestar, sino declinar la invitación con un mensaje amable: agradecer el detalle, explicar el motivo con sinceridad y desear que lo pasen genial. Así la otra persona no se siente ignorada, y seguro que la próxima vez te apetece aceptar.",
+  "img_contexto": "5EP_U2_DECLINAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En la fiesta, decidió declinar un trozo de tarta porque ya había merendado.",
+    "img": "5EP_U2_DECLINAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando el sol empieza a declinar, el cielo se tiñe de naranja.",
+    "img": "5EP_U2_DECLINAR_tr2.webp"
+   }
+  ],
+  "definicion": "Declinar significa rechazar con cortesía una invitación, una oferta o un encargo, explicando el motivo con amabilidad. También puede significar decaer o perder fuerza poco a poco.",
+  "sinonimos": [
+   {
+    "texto": "Rechazar",
+    "img": null
+   },
+   {
+    "texto": "Rehusar",
+    "img": null
+   },
+   {
+    "texto": "Renunciar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Aceptar",
+    "img": null
+   },
+   {
+    "texto": "Admitir",
+    "img": null
+   },
+   {
+    "texto": "Acoger",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi prima decidió declinar la invitación a la fiesta porque estaba resfriada.",
+   "El actor declinó el papel principal porque no tenía tiempo libre.",
+   "Decidí declinar el segundo plato porque ya no tenía hambre."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "ELEVAR",
+  "tipo": "B",
+  "contexto": "Ven al Taller de Globos Aerostáticos del colegio. Los monitores explican paso a paso cómo el aire caliente hace elevar el globo poco a poco, hasta que se separa del suelo y flota sobre todo el patio del recreo. Después, cada grupo construye su propio modelo a pequeña escala para comprobar el mismo efecto con un secador de aire caliente.",
+  "img_contexto": "5EP_U2_ELEVAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U2_ELEVAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U2_ELEVAR_tr2.webp"
+   }
+  ],
+  "definicion": "Elevar significa levantar algo o subirlo a una posición más alta de la que tenía.",
+  "sinonimos": [
+   {
+    "texto": "Levantar",
+    "img": null
+   },
+   {
+    "texto": "Alzar",
+    "img": null
+   },
+   {
+    "texto": "Subir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Bajar",
+    "img": null
+   },
+   {
+    "texto": "Descender",
+    "img": null
+   },
+   {
+    "texto": "Hundir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La grúa elevó el contenedor hasta el tercer piso del edificio en construcción.",
+   "El atleta elevó los brazos al cruzar la línea de meta.",
+   "El globo aerostático se elevó lentamente sobre el valle al amanecer."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "ADELANTAR",
+  "tipo": "B",
+  "contexto": "Participa en la Carrera Solidaria de este curso. Al llegar a la última cuesta, muchos corredores deciden adelantar a sus compañeros para intentar llegar antes a la meta, mientras el público anima con fuerza desde las gradas. Lo más importante no es ganar, sino terminar el recorrido y colaborar con la causa solidaria.",
+  "img_contexto": "5EP_U2_ADELANTAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U2_ADELANTAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U2_ADELANTAR_tr2.webp"
+   }
+  ],
+  "definicion": "Adelantar significa avanzar hacia delante, pasando por delante de alguien o de algo, o hacer que ocurra antes de lo previsto.",
+  "sinonimos": [
+   {
+    "texto": "Avanzar",
+    "img": null
+   },
+   {
+    "texto": "Sobrepasar",
+    "img": null
+   },
+   {
+    "texto": "Rebasar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Retrasar",
+    "img": null
+   },
+   {
+    "texto": "Atrasar",
+    "img": null
+   },
+   {
+    "texto": "Rezagarse",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El ciclista adelantó a tres corredores en la última curva de la carrera.",
+   "Decidimos adelantar la salida del autobús para no llegar tarde al museo.",
+   "El corredor de fondo adelantó al líder justo antes de la línea de meta."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "ENERGÉTICO",
+  "tipo": "B",
+  "contexto": "Los alimentos aportan la energía que el cuerpo necesita para moverse, crecer y mantener el calor. Los científicos miden esa energía en kilocalorías: cuantas más contiene un alimento, más energético es. Los frutos secos y el aceite de oliva son muy energéticos, mientras que el pepino o la lechuga aportan muy poca energía. Por eso una dieta equilibrada combina alimentos energéticos con otros ricos en agua, vitaminas y minerales.",
+  "img_contexto": "5EP_U3_ENERGETICO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Mi abuela es tan energética que hace ejercicio en el parque cada mañana.",
+    "img": "5EP_U3_ENERGETICO_tr1.webp"
+   },
+   {
+    "texto": "El pueblo cubre casi todo su consumo energético con paneles solares.",
+    "img": "5EP_U3_ENERGETICO_tr2.webp"
+   }
+  ],
+  "definicion": "Energético significa que aporta mucha energía o que está lleno de fuerza y vitalidad. También se dice de todo lo relacionado con la energía, como el consumo energético de una casa.",
+  "sinonimos": [
+   {
+    "texto": "Nutritivo",
+    "img": null
+   },
+   {
+    "texto": "Vigoroso",
+    "img": null
+   },
+   {
+    "texto": "Estimulante",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ligero",
+    "img": null
+   },
+   {
+    "texto": "Débil",
+    "img": null
+   },
+   {
+    "texto": "Apático",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El plátano es un alimento muy energético, perfecto antes de un partido.",
+   "El entrenador tiene un carácter energético que anima a todo el equipo.",
+   "Después de dormir bien me levanté energético y con ganas de estudiar."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "QUEBRADIZO",
+  "tipo": "B",
+  "contexto": "Los huesos contienen minerales, sobre todo calcio, que les dan dureza y resistencia. Cuando el cuerpo pierde calcio, el hueso se vuelve poroso y quebradizo, de modo que puede fracturarse con un golpe leve. Los estudios demuestran que el ejercicio diario y una alimentación rica en calcio y vitamina D mantienen el esqueleto fuerte. El pelo y las uñas también se vuelven quebradizos cuando falta hierro en la dieta.",
+  "img_contexto": "5EP_U3_QUEBRADIZO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U3_QUEBRADIZO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U3_QUEBRADIZO_tr2.webp"
+   }
+  ],
+  "definicion": "Quebradizo significa que se rompe o se parte con mucha facilidad, porque ha perdido flexibilidad, agua o resistencia.",
+  "sinonimos": [
+   {
+    "texto": "Frágil",
+    "img": null
+   },
+   {
+    "texto": "Delicado",
+    "img": null
+   },
+   {
+    "texto": "Endeble",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Resistente",
+    "img": null
+   },
+   {
+    "texto": "Flexible",
+    "img": null
+   },
+   {
+    "texto": "Irrompible",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La galleta estaba tan quebradiza que se deshizo entre mis dedos.",
+   "El plástico viejo se vuelve quebradizo después de años al sol.",
+   "Los tallos de la planta seca quedaron quebradizos por la falta de riego."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "BENEFICIOSO",
+  "tipo": "B",
+  "contexto": "Dormir no es tiempo perdido: mientras descansamos, el cuerpo repara los tejidos y el cerebro ordena todo lo aprendido durante el día. Por eso los especialistas afirman que dormir entre nueve y once horas es muy beneficioso para los niños de tu edad. También resulta beneficioso moverse a diario, beber suficiente agua y pasar tiempo al aire libre, porque estos hábitos refuerzan las defensas del organismo.",
+  "img_contexto": "5EP_U3_BENEFICIOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U3_BENEFICIOSO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U3_BENEFICIOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Beneficioso significa que produce un bien o una mejora, es decir, que resulta provechoso para la salud, para el aprendizaje o para una situación.",
+  "sinonimos": [
+   {
+    "texto": "Provechoso",
+    "img": null
+   },
+   {
+    "texto": "Saludable",
+    "img": null
+   },
+   {
+    "texto": "Favorable",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Perjudicial",
+    "img": null
+   },
+   {
+    "texto": "Dañino",
+    "img": null
+   },
+   {
+    "texto": "Nocivo",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Pasear después de comer es beneficioso para la digestión.",
+   "La lluvia de abril fue beneficiosa para los campos de trigo.",
+   "Escuchar a los demás resulta beneficioso para resolver un conflicto."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "ÁRIDO",
+  "tipo": "B",
+  "contexto": "Hemos viajado hasta Tabernas, en Almería, para ver de cerca el único desierto de Europa. Aquí caen menos de doscientos litros de lluvia al año y el suelo árido se agrieta bajo el sol de agosto. «En un terreno tan árido las plantas guardan el agua en hojas gruesas y en raíces larguísimas», nos explica Rosa, bióloga del paraje natural. Aun así, en estas lomas peladas viven lagartos, búhos y más de mil especies de insectos.",
+  "img_contexto": "5EP_U4_ARIDO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Tras el verano sin lluvia, el bancal quedó árido y agrietado.",
+    "img": "5EP_U4_ARIDO_tr1.webp"
+   },
+   {
+    "texto": "El manual era tan árido que nadie pasó de la segunda página.",
+    "img": "5EP_U4_ARIDO_tr2.webp"
+   }
+  ],
+  "definicion": "Árido significa que es muy seco y que casi no tiene agua ni vegetación. También se dice de algo que resulta aburrido y difícil de seguir, porque no tiene nada que lo haga ameno.",
+  "sinonimos": [
+   {
+    "texto": "Seco",
+    "img": null
+   },
+   {
+    "texto": "Estéril",
+    "img": null
+   },
+   {
+    "texto": "Desértico",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Fértil",
+    "img": null
+   },
+   {
+    "texto": "Húmedo",
+    "img": null
+   },
+   {
+    "texto": "Frondoso",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El sureste de la península tiene veranos largos y paisajes áridos.",
+   "Sin riego, aquel bancal árido no daría ni una tomatera.",
+   "La charla fue tan árida que el público empezó a bostezar."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "PRODUCTIVO",
+  "tipo": "B",
+  "contexto": "Salimos de madrugada hacia la huerta de València, un campo que lleva más de mil años dando cosechas. El limo que el río ha ido dejando aquí es tan productivo que una misma parcela da chufas en verano y coliflores en invierno. «Lo que hace productivo un bancal no es solo la tierra: es la acequia que lo riega y el trabajo de cada día», nos cuenta Vicent, labrador, mientras abre la compuerta de madera de la acequia.",
+  "img_contexto": "5EP_U4_PRODUCTIVO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U4_PRODUCTIVO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U4_PRODUCTIVO_tr2.webp"
+   }
+  ],
+  "definicion": "Productivo significa que produce mucho o que da buenos resultados. Se dice de una tierra que da cosechas abundantes, de un taller que fabrica mucho y también del tiempo que se aprovecha bien.",
+  "sinonimos": [
+   {
+    "texto": "Fértil",
+    "img": null
+   },
+   {
+    "texto": "Fructífero",
+    "img": null
+   },
+   {
+    "texto": "Rentable",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Estéril",
+    "img": null
+   },
+   {
+    "texto": "Improductivo",
+    "img": null
+   },
+   {
+    "texto": "Baldío",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El invernadero resultó muy productivo y llenamos dos cajas de tomates.",
+   "Si repartimos el trabajo antes de empezar, el ensayo será más productivo.",
+   "Los olivos viejos siguen siendo productivos si se podan cada año."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "SALVAJE",
+  "tipo": "B",
+  "contexto": "Subimos antes del amanecer con los guardas del parque natural, que cada otoño cuentan las cabras montesas. A las siete aparece la primera: un macho salvaje nos observa desde una cresta y desaparece en tres saltos. «Un animal salvaje no es un animal peligroso: es un animal que vive sin depender de las personas», aclara el guarda mientras anota la hora en su cuaderno.",
+  "img_contexto": "5EP_U4_SALVAJE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U4_SALVAJE_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U4_SALVAJE_tr2.webp"
+   }
+  ],
+  "definicion": "Salvaje significa que vive o crece en la naturaleza, sin que las personas lo cuiden ni lo dominen. También se dice de algo que ocurre con mucha fuerza y sin control.",
+  "sinonimos": [
+   {
+    "texto": "Silvestre",
+    "img": null
+   },
+   {
+    "texto": "Indómito",
+    "img": null
+   },
+   {
+    "texto": "Agreste",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Doméstico",
+    "img": null
+   },
+   {
+    "texto": "Domesticado",
+    "img": null
+   },
+   {
+    "texto": "Cultivado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "En el humedal anidan aves salvajes que recorren miles de kilómetros.",
+   "Aquella cala salvaje no tenía ni chiringuitos ni sombrillas.",
+   "Un temporal salvaje dejó el paseo lleno de cañas y algas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "VOCALIZAR",
+  "tipo": "B",
+  "contexto": "AGENDA DEL CLUB DE TEATRO · Semana del 10 al 14Lunes, 17:00 — Calentamiento de voz en el salón de actos. Diez minutos delante del espejo para vocalizar: boca abierta y cada sílaba marcada.Miércoles, 17:00 — Lectura del primer acto. Quien no consiga vocalizar hasta la última fila, repite la prueba el jueves.Viernes, 18:00 — Ensayo general con público. Traed agua: una garganta seca no vocaliza, raspa.",
+  "img_contexto": "5EP_U5_VOCALIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En música aprendemos a vocalizar las vocales antes de cantar.",
+    "img": "5EP_U5_VOCALIZAR_tr1.webp"
+   },
+   {
+    "texto": "El locutor vocaliza tanto que se le entiende con el volumen bajo.",
+    "img": "5EP_U5_VOCALIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Vocalizar significa pronunciar con claridad, abriendo bien la boca y marcando cada sonido, para que quien escucha entienda todas las palabras.",
+  "sinonimos": [
+   {
+    "texto": "Pronunciar",
+    "img": null
+   },
+   {
+    "texto": "Articular",
+    "img": null
+   },
+   {
+    "texto": "Modular",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Mascullar",
+    "img": null
+   },
+   {
+    "texto": "Balbucear",
+    "img": null
+   },
+   {
+    "texto": "Farfullar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Si vocalizas más, los de la última fila te oirán sin esfuerzo.",
+   "Los actores vocalizan mucho para que el público entienda cada palabra.",
+   "Al principio me costaba vocalizar con el aparato de los dientes."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "PRECISAR",
+  "tipo": "B",
+  "contexto": "AGENDA DE LA COMISIÓN DEL VIAJE · Semana del 17 al 21Martes, 13:30 — Reunión en la biblioteca con el presupuesto. No vale «unos cuarenta euros»: hay que precisar la cantidad exacta por alumno.Jueves, 13:30 — Llamada a la empresa del autobús. Antes de colgar, precisar la hora de salida, la de vuelta y el lugar de recogida.Viernes — Entrega de la hoja en jefatura. Lo que no se precise hoy habrá que preguntarlo dos veces la semana que viene.",
+  "img_contexto": "5EP_U5_PRECISAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U5_PRECISAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U5_PRECISAR_tr2.webp"
+   }
+  ],
+  "definicion": "Precisar significa decir algo con exactitud, sin dejar dudas: dar el dato justo, la hora justa o la palabra justa. También significa necesitar algo para poder hacerlo.",
+  "sinonimos": [
+   {
+    "texto": "Concretar",
+    "img": null
+   },
+   {
+    "texto": "Detallar",
+    "img": null
+   },
+   {
+    "texto": "Especificar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Generalizar",
+    "img": null
+   },
+   {
+    "texto": "Divagar",
+    "img": null
+   },
+   {
+    "texto": "Confundir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "¿Puedes precisar a qué hora quedamos en la puerta?",
+   "El mapa precisa en kilómetros la distancia entre cada pueblo.",
+   "Este trabajo precisa de dos personas: solo no podrás."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "DEBATIR",
+  "tipo": "B",
+  "contexto": "AGENDA DEL CONSEJO DE DELEGADOS · Tercer trimestreLunes, 12:00 — Recogida de propuestas del buzón del pasillo.Miércoles, 12:00 — Sesión para debatir las tres propuestas más votadas. Normas para debatir: pedir turno, no interrumpir y decir por qué, no solo qué.Viernes, 12:00 — Votación. Lo que no se haya debatido el miércoles no entra.",
+  "img_contexto": "5EP_U5_DEBATIR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U5_DEBATIR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U5_DEBATIR_tr2.webp"
+   }
+  ],
+  "definicion": "Debatir significa discutir un asunto entre varias personas, dando cada una sus razones y escuchando las de los demás antes de decidir.",
+  "sinonimos": [
+   {
+    "texto": "Discutir",
+    "img": null
+   },
+   {
+    "texto": "Deliberar",
+    "img": null
+   },
+   {
+    "texto": "Argumentar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Imponer",
+    "img": null
+   },
+   {
+    "texto": "Acatar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los delegados debatieron el horario del patio durante media hora.",
+   "Antes de votar conviene debatir las dos opciones con calma.",
+   "En clase debatimos si los deberes deberían ser voluntarios."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "LONGITUDINAL",
+  "tipo": "B",
+  "contexto": "EL DIARIO DEL BARRIO · Sección Ciudad«El carril bici recorrerá la avenida de punta a punta»Las obras empezaron el lunes. El trazado es longitudinal: va a lo largo de la avenida, pegado al borde, desde el puerto hasta el parque, sin cortarla en ningún punto.Los técnicos explican que un carril longitudinal obliga a cruzar menos veces.",
+  "img_contexto": "5EP_U6_LONGITUDINAL_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Partimos la sandía con un corte longitudinal, de punta a punta.",
+    "img": "5EP_U6_LONGITUDINAL_tr1.webp"
+   },
+   {
+    "texto": "Las vigas longitudinales sostienen el puente a lo largo.",
+    "img": "5EP_U6_LONGITUDINAL_tr2.webp"
+   }
+  ],
+  "definicion": "Longitudinal significa que va en el sentido de lo más largo de algo: a lo largo, de un extremo al otro. Un corte longitudinal sigue la dirección larga de la pieza y no la parte por el medio.",
+  "sinonimos": [
+   {
+    "texto": "Lineal",
+    "img": null
+   },
+   {
+    "texto": "Axial",
+    "img": null
+   },
+   {
+    "texto": "Alargado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Transversal",
+    "img": null
+   },
+   {
+    "texto": "Perpendicular",
+    "img": null
+   },
+   {
+    "texto": "Cruzado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El autobús recorre la playa en sentido longitudinal, de sur a norte.",
+   "Dibuja una línea longitudinal en la hoja, del rabillo a la punta.",
+   "El túnel del metro es longitudinal a la avenida de arriba."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "TRANSVERSAL",
+  "tipo": "B",
+  "contexto": "EL DIARIO DEL BARRIO · Sección Barrios«Seis calles transversales se cerrarán el sábado por la fiesta»El Ayuntamiento cortará las calles transversales, las que cruzan la avenida de un lado al otro, para poder montar los puestos.Las largas quedarán abiertas: solo se cierra lo que atraviesa.",
+  "img_contexto": "5EP_U6_TRANSVERSAL_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U6_TRANSVERSAL_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U6_TRANSVERSAL_tr2.webp"
+   }
+  ],
+  "definicion": "Transversal significa que cruza algo de un lado a otro, atravesándolo. Una calle transversal corta a otra, y un corte transversal parte la pieza por el medio, no a lo largo.",
+  "sinonimos": [
+   {
+    "texto": "Cruzado",
+    "img": null
+   },
+   {
+    "texto": "Perpendicular",
+    "img": null
+   },
+   {
+    "texto": "Atravesado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Longitudinal",
+    "img": null
+   },
+   {
+    "texto": "Paralelo",
+    "img": null
+   },
+   {
+    "texto": "Lineal",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La calle transversal nos lleva del mercado a la playa en un minuto.",
+   "En el mapa, la línea roja es transversal a la carretera.",
+   "El pasillo transversal une las dos alas del colegio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "ORTOGONAL",
+  "tipo": "B",
+  "contexto": "EL DIARIO DEL BARRIO · Sección Historia«El barrio se dibujó con un plano ortogonal hace cien años»Aquí las calles se cruzan siempre en ángulo recto: es un trazado ortogonal, en cuadrícula, como un tablero de ajedrez visto desde arriba.El arquitecto lo eligió para que el aire del mar entrase por todas las calles.",
+  "img_contexto": "5EP_U6_ORTOGONAL_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U6_ORTOGONAL_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U6_ORTOGONAL_tr2.webp"
+   }
+  ],
+  "definicion": "Ortogonal significa que forma un ángulo recto, de noventa grados, con otra línea o con otra superficie. Dos calles ortogonales se cruzan rectas, como los lados de un cuadrado.",
+  "sinonimos": [
+   {
+    "texto": "Perpendicular",
+    "img": null
+   },
+   {
+    "texto": "Recto",
+    "img": null
+   },
+   {
+    "texto": "Cuadriculado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Paralelo",
+    "img": null
+   },
+   {
+    "texto": "Oblicuo",
+    "img": null
+   },
+   {
+    "texto": "Inclinado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El plano de Nueva York es ortogonal: avenidas y calles en cuadrícula.",
+   "Dobla el papel dos veces para que los pliegues queden ortogonales.",
+   "Las vigas del techo son ortogonales a las paredes largas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "PROLONGADO",
+  "tipo": "B",
+  "contexto": "CÓMIC «EL ENSAYO DE LA BANDA» · Viñeta 1MARINA: —¿Otra vez el mismo compás? Llevamos ya cuarenta minutos.Viñeta 2 — LA PROFESORA, señalando la partitura:—El ensayo de hoy será prolongado: no paramos hasta que las tres flautas entren a la vez.Viñeta 3 — HUGO, pensando con cara de susto:—«Prolongado»... o sea, que me pierdo la merienda otra vez.",
+  "img_contexto": "5EP_U7_PROLONGADO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "La sequía prolongada dejó el pantano por debajo de la mitad.",
+    "img": "5EP_U7_PROLONGADO_tr1.webp"
+   },
+   {
+    "texto": "Tras una espera prolongada, el tren por fin entró en la estación.",
+    "img": "5EP_U7_PROLONGADO_tr2.webp"
+   }
+  ],
+  "definicion": "Prolongado significa que dura más tiempo del normal o del previsto, porque se ha alargado. Un aplauso prolongado no se acaba enseguida: sigue y sigue.",
+  "sinonimos": [
+   {
+    "texto": "Largo",
+    "img": null
+   },
+   {
+    "texto": "Extenso",
+    "img": null
+   },
+   {
+    "texto": "Dilatado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Breve",
+    "img": null
+   },
+   {
+    "texto": "Corto",
+    "img": null
+   },
+   {
+    "texto": "Fugaz",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El concierto terminó con un aplauso prolongado de tres minutos.",
+   "La ausencia prolongada de Lucía fue por una operación.",
+   "Un silencio prolongado se hizo en la sala antes de la última nota."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "PERIÓDICO",
+  "tipo": "B",
+  "contexto": "CÓMIC «LA AFINACIÓN» · Viñeta 1NOA, con el violín en la mano: —¿Otra vez afinando? ¡Si lo hicimos el lunes!Viñeta 2 — EL LUTIER, con la llave entre los dedos:—La revisión es periódica: toca cada quince días, llueva o truene.Viñeta 3 — NOA, apuntándolo en la agenda:—Periódica... entonces ya sé qué martes tengo ocupado.",
+  "img_contexto": "5EP_U7_PERIODICO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U7_PERIODICO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U7_PERIODICO_tr2.webp"
+   }
+  ],
+  "definicion": "Periódico significa que se repite cada cierto tiempo, siempre con el mismo intervalo. Una revisión periódica no se hace cuando apetece, sino en la fecha fijada.",
+  "sinonimos": [
+   {
+    "texto": "Regular",
+    "img": null
+   },
+   {
+    "texto": "Repetido",
+    "img": null
+   },
+   {
+    "texto": "Cíclico",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Esporádico",
+    "img": null
+   },
+   {
+    "texto": "Irregular",
+    "img": null
+   },
+   {
+    "texto": "Ocasional",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Las erupciones de ese géiser son periódicas: una cada hora.",
+   "Hacemos un control periódico de la temperatura del acuario.",
+   "La tabla periódica ordena los elementos por sus parecidos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "RUTINARIO",
+  "tipo": "B",
+  "contexto": "CÓMIC «ANTES DEL CONCIERTO» · Viñeta 1EL DIRECTOR: —Calentamiento, escalas y repaso del final. Como siempre.Viñeta 2 — IKER, bostezando detrás del atril:—Esto es rutinario... ¡me lo sé de memoria!Viñeta 3 — EL DIRECTOR, sonriendo:—Por eso funciona: lo rutinario sale bien aunque tiembles de nervios.",
+  "img_contexto": "5EP_U7_RUTINARIO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U7_RUTINARIO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U7_RUTINARIO_tr2.webp"
+   }
+  ],
+  "definicion": "Rutinario significa que se hace siempre del mismo modo, por costumbre y sin tener que pensarlo. Una tarea rutinaria se repite tantas veces que acaba saliendo sola.",
+  "sinonimos": [
+   {
+    "texto": "Habitual",
+    "img": null
+   },
+   {
+    "texto": "Mecánico",
+    "img": null
+   },
+   {
+    "texto": "Cotidiano",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Novedoso",
+    "img": null
+   },
+   {
+    "texto": "Imprevisto",
+    "img": null
+   },
+   {
+    "texto": "Excepcional",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El portero hace un recorrido rutinario por las aulas al cerrar.",
+   "Para él, madrugar ya es rutinario: ni mira el despertador.",
+   "Un trabajo rutinario cansa menos la cabeza, pero aburre más."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "NUMEROSO",
+  "tipo": "B",
+  "contexto": "De: secretaria@colegio.es · Para: familias de 5ºAsunto: Plazas para la visita al observatorioBuenos días. La respuesta ha sido tan numerosa que las treinta plazas se cubrieron en dos horas. Abrimos una segunda salida en abril.Un grupo numeroso necesita dos monitores, así que buscamos cuatro acompañantes más. Gracias.",
+  "img_contexto": "5EP_U8_NUMEROSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Una familia numerosa es la que tiene tres hijos o más.",
+    "img": "5EP_U8_NUMEROSO_tr1.webp"
+   },
+   {
+    "texto": "El público fue tan numeroso que no cabía en el pabellón.",
+    "img": "5EP_U8_NUMEROSO_tr2.webp"
+   }
+  ],
+  "definicion": "Numeroso significa que está formado por muchos elementos o que son muchos en cantidad. Un grupo numeroso tiene mucha gente; una colección numerosa, muchas piezas.",
+  "sinonimos": [
+   {
+    "texto": "Nutrido",
+    "img": null
+   },
+   {
+    "texto": "Abundante",
+    "img": null
+   },
+   {
+    "texto": "Multitudinario",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Reducido",
+    "img": null
+   },
+   {
+    "texto": "Exiguo",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Una bandada numerosa de estorninos cruzó el cielo al atardecer.",
+   "El jurado recibió una cantidad numerosa de dibujos este año.",
+   "La clase de 5º B es la más numerosa del colegio: veintiocho."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "COPIOSO",
+  "tipo": "B",
+  "contexto": "De: direccion@colegio.es · Para: el claustroAsunto: Se aplaza la jornada de puertas abiertasBuenos días. La lluvia de esta noche ha sido copiosa y el patio está encharcado. Pasamos la jornada al sábado 14.En la cocina hay un desayuno copioso ya preparado: lo repartimos hoy entre las clases para que no se pierda.",
+  "img_contexto": "5EP_U8_COPIOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U8_COPIOSO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U8_COPIOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Copioso significa que hay mucha cantidad de algo, más de lo normal. Se dice sobre todo de la lluvia, la nieve, la comida y las cosechas: una lluvia copiosa cae con fuerza y durante un buen rato.",
+  "sinonimos": [
+   {
+    "texto": "Cuantioso",
+    "img": null
+   },
+   {
+    "texto": "Profuso",
+    "img": null
+   },
+   {
+    "texto": "Generoso",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Parco",
+    "img": null
+   },
+   {
+    "texto": "Insuficiente",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Un desayuno copioso te deja sin hambre hasta la hora de comer.",
+   "El informe venía con una copiosa lista de datos y de tablas.",
+   "Las lluvias copiosas de octubre llenaron todos los barrancos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "PROLÍFICO",
+  "tipo": "B",
+  "contexto": "De: biblioteca@colegio.es · Para: alumnado de 5ºAsunto: El autor del mesHola. En noviembre leemos a un escritor muy prolífico: publicó más de setenta libros infantiles en cuarenta años.Como es tan prolífico, hemos puesto en la entrada una mesa solo con sus títulos. Elegid uno y traedlo el viernes.",
+  "img_contexto": "5EP_U8_PROLIFICO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U8_PROLIFICO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U8_PROLIFICO_tr2.webp"
+   }
+  ],
+  "definicion": "Prolífico significa que produce mucho: muchas obras, muchos frutos o muchas crías. Un autor prolífico publica libro tras libro; una especie prolífica se reproduce muy deprisa.",
+  "sinonimos": [
+   {
+    "texto": "Fecundo",
+    "img": null
+   },
+   {
+    "texto": "Productivo",
+    "img": null
+   },
+   {
+    "texto": "Fértil",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Estéril",
+    "img": null
+   },
+   {
+    "texto": "Improductivo",
+    "img": null
+   },
+   {
+    "texto": "Infecundo",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El compositor más prolífico del grupo escribió veinte canciones.",
+   "Esta variedad de tomate es prolífica incluso en una maceta.",
+   "Fue un curso prolífico: salieron tres revistas y un cortometraje."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "DIFERENCIAR",
+  "tipo": "B",
+  "contexto": "GUÍA DE LA ALBUFERA · Ruta de las avesQUÉ VER: desde el mirador se ven garzas, flamencos y cormoranes a la vez.CÓMO DIFERENCIARLOS: la garza espera quieta en la orilla; el flamenco mete la cabeza en el agua; el cormorán se zambulle y sale lejos.CONSEJO: llevad prismáticos. Al atardecer cuesta diferenciar una silueta de otra.",
+  "img_contexto": "5EP_U9_DIFERENCIAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Un catador sabe diferenciar dos aceites solo por el olor.",
+    "img": "5EP_U9_DIFERENCIAR_tr1.webp"
+   },
+   {
+    "texto": "Aprende a diferenciar la seta buena de la venenosa.",
+    "img": "5EP_U9_DIFERENCIAR_tr2.webp"
+   }
+  ],
+  "definicion": "Diferenciar significa distinguir una cosa de otra al darse cuenta de en qué no se parecen. Quien diferencia bien ve los detalles que los demás pasan por alto.",
+  "sinonimos": [
+   {
+    "texto": "Distinguir",
+    "img": null
+   },
+   {
+    "texto": "Discernir",
+    "img": null
+   },
+   {
+    "texto": "Separar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Confundir",
+    "img": null
+   },
+   {
+    "texto": "Igualar",
+    "img": null
+   },
+   {
+    "texto": "Mezclar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El faro ayuda a diferenciar un puerto de otro durante la noche.",
+   "Al principio no diferenciaba el acento de cada pueblo del valle.",
+   "Para diferenciar las dos monedas hay que fijarse en el canto."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "CONJETURAR",
+  "tipo": "B",
+  "contexto": "GUÍA DE LAS MÉDULAS · Ruta de los miradoresQUÉ VER: un paisaje de puntas rojas que parece natural y no lo es.ANTES DE LEER EL CARTEL: conviene conjeturar de dónde salieron esas formas. ¿El viento? ¿El agua? ¿Las personas?DATO: los romanos derribaron la montaña con agua. Quien conjetura primero y lee después, recuerda mejor.",
+  "img_contexto": "5EP_U9_CONJETURAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U9_CONJETURAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U9_CONJETURAR_tr2.webp"
+   }
+  ],
+  "definicion": "Conjeturar significa suponer algo a partir de pistas, sin tener todavía la prueba. Una conjetura no es un invento: se apoya en indicios, pero aún hay que comprobarla.",
+  "sinonimos": [
+   {
+    "texto": "Suponer",
+    "img": null
+   },
+   {
+    "texto": "Presumir",
+    "img": null
+   },
+   {
+    "texto": "Sospechar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Comprobar",
+    "img": null
+   },
+   {
+    "texto": "Verificar",
+    "img": null
+   },
+   {
+    "texto": "Constatar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los arqueólogos conjeturan que aquí hubo un puerto romano.",
+   "Conjeturé que el museo estaría cerrado y acerté por poco.",
+   "Antes de abrir la caja, conjeturamos qué habría dentro."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "ABSTRAER",
+  "tipo": "B",
+  "contexto": "GUÍA DEL ROMÁNICO · Doce iglesias en tres díasQUÉ VER: doce iglesias que parecen distintas y no lo son tanto.AL ACABAR LA RUTA: conviene abstraer lo que se repite en todas — el arco de medio punto, los muros gruesos y las ventanas pequeñas.CONSEJO: anotad solo lo que se repita. Abstraer es quedarse con lo esencial.",
+  "img_contexto": "5EP_U9_ABSTRAER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U9_ABSTRAER_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U9_ABSTRAER_tr2.webp"
+   }
+  ],
+  "definicion": "Abstraer significa separar lo esencial de lo concreto: quedarse con lo que se repite y dejar fuera los detalles. Un plano abstrae el terreno; una regla abstrae muchos ejemplos.",
+  "sinonimos": [
+   {
+    "texto": "Generalizar",
+    "img": null
+   },
+   {
+    "texto": "Esquematizar",
+    "img": null
+   },
+   {
+    "texto": "Resumir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Concretar",
+    "img": null
+   },
+   {
+    "texto": "Detallar",
+    "img": null
+   },
+   {
+    "texto": "Particularizar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La maqueta abstrae el pueblo en cuatro calles y una plaza.",
+   "De los diez cuentos abstrajimos una sola idea: el valor.",
+   "Para abstraer una regla hace falta ver muchos ejemplos antes."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "INDAGAR",
+  "tipo": "B",
+  "contexto": "LA LUZ DE LAS LUCIÉRNAGAS · Texto científicoDurante años nadie supo por qué la luciérnaga se enciende y se apaga a intervalos. Para indagarlo, un equipo grabó cuatrocientas noches de verano en un bosque y contó los destellos uno a uno.Al indagar en esas grabaciones descubrieron que cada especie tiene su propio ritmo y que las hembras solo responden al suyo.",
+  "img_contexto": "5EP_U10_INDAGAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "La policía científica indaga en el laboratorio, no en la calle.",
+    "img": "5EP_U10_INDAGAR_tr1.webp"
+   },
+   {
+    "texto": "Los biólogos indagan en el fondo del mar con robots.",
+    "img": "5EP_U10_INDAGAR_tr2.webp"
+   }
+  ],
+  "definicion": "Indagar significa buscar información para averiguar algo que todavía no se sabe. Quien indaga no se queda con la primera respuesta: pregunta, mide y comprueba.",
+  "sinonimos": [
+   {
+    "texto": "Investigar",
+    "img": null
+   },
+   {
+    "texto": "Averiguar",
+    "img": null
+   },
+   {
+    "texto": "Rastrear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ignorar",
+    "img": null
+   },
+   {
+    "texto": "Desentenderse",
+    "img": null
+   },
+   {
+    "texto": "Suponer",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El equipo indagó durante dos años la causa de la plaga.",
+   "Si indagas en la hemeroteca, encontrarás la noticia original.",
+   "Indagar lleva tiempo: no hay atajos para una buena respuesta."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "PROFUNDIZAR",
+  "tipo": "B",
+  "contexto": "EL HIELO QUE GUARDA EL CLIMA · Texto científicoEn la Antártida, los científicos perforan el hielo para sacar cilindros llamados testigos. Cuanto más profundizan, más antiguo es el aire atrapado en las burbujas.A tres kilómetros de profundidad han llegado a aire de hace ochocientos mil años. Profundizar en el hielo es profundizar en la historia del clima.",
+  "img_contexto": "5EP_U10_PROFUNDIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U10_PROFUNDIZAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U10_PROFUNDIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Profundizar significa ir más al fondo: cavar más hondo o estudiar algo con más detalle del que se vio la primera vez. Se profundiza en un pozo y también en un tema.",
+  "sinonimos": [
+   {
+    "texto": "Ahondar",
+    "img": null
+   },
+   {
+    "texto": "Excavar",
+    "img": null
+   },
+   {
+    "texto": "Analizar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ojear",
+    "img": null
+   },
+   {
+    "texto": "Rozar",
+    "img": null
+   },
+   {
+    "texto": "Simplificar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Si profundizas en la lectura, encontrarás lo que no se dice.",
+   "El río ha profundizado su cauce tras las lluvias de marzo.",
+   "Conviene profundizar en una idea antes de pasar a la siguiente."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "5EP",
+  "curso_nombre": "5º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "PLANTEAR",
+  "tipo": "B",
+  "contexto": "LA PREGUNTA DE LAS PALOMAS · Texto científicoToda investigación empieza por plantear bien la pregunta. En 1960 alguien planteó esta: ¿cómo encuentra el camino una paloma mensajera a seiscientos kilómetros de casa?Plantear la pregunta costó poco; contestarla, sesenta años y tres hipótesis: el sol, el campo magnético y el olfato.",
+  "img_contexto": "5EP_U10_PLANTEAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "5EP_U10_PLANTEAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "5EP_U10_PLANTEAR_tr2.webp"
+   }
+  ],
+  "definicion": "Plantear significa exponer una pregunta, un problema o una propuesta para que se estudie o se resuelva. Lo difícil no siempre es contestar: muchas veces es plantear bien.",
+  "sinonimos": [
+   {
+    "texto": "Proponer",
+    "img": null
+   },
+   {
+    "texto": "Exponer",
+    "img": null
+   },
+   {
+    "texto": "Formular",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Resolver",
+    "img": null
+   },
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Zanjar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Plantea tu duda en voz alta: seguro que no eres el único.",
+   "El profesor planteó el reto una semana antes del examen.",
+   "Antes de discutir, conviene plantear de qué estamos hablando."
+  ],
+  "fonemas": [],
+  "silabas": []
+ }
+]

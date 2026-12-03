@@ -137,13 +137,20 @@ def preparar(fichas):
                         if f.get("fonemas_img") and len(f["fonemas_img"]) == len(f["fonemas"])
                         else []),
             "silabas": f.get("silabas", []),
+            # --- ficha de 4º-6º EP (tipo B): texto de contexto, transferencias, frases ---
+            "tipo": f.get("tipo", "A"),
+            "contexto": f.get("contexto", ""),
+            "imgContexto": src_img(c, f.get("img_contexto")) if f.get("img_contexto") else None,
+            "transferencias": [{"texto": t["texto"], "src": src_img(c, t["img"]) if t.get("img") else None}
+                               for t in f.get("transferencias", [])],
+            "frases": f.get("frases", []),
             "definicion": f["definicion"],
             "dibujo": src_img(c, f.get("img_dibujo")),
-            "frase": f["frase"],
+            "frase": f.get("frase", ""),
             "fraseImg": src_img(c, f.get("img_frase")),
-            "sinonimos": [{"texto": s["texto"], "src": src_img(c, s["img"])}
+            "sinonimos": [{"texto": s["texto"], "src": src_img(c, s.get("img"))}
                           for s in f["sinonimos"]],
-            "antonimos": [{"texto": s["texto"], "src": src_img(c, s["img"])}
+            "antonimos": [{"texto": s["texto"], "src": src_img(c, s.get("img"))}
                           for s in f["antonimos"]],
         })
     return out
@@ -345,6 +352,30 @@ body.menu-abierto #velo{display:block}
 #btn-menu:hover{filter:brightness(1.08)}
 #cerrar-menu{position:absolute;top:10px;right:12px;border:none;background:#f1f5f9;
              border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;color:#475569}
+/* ===== Ficha de 4º-6º EP: texto de contexto, transferencias y frases ===== */
+.ficha.tipoB{grid-template-areas:"esc ctx ctx" "def def tra" "sin ant fra"}
+.b-ctx{grid-area:ctx}.b-tra{grid-area:tra}
+.b-ctx>h2{background:var(--azul)}.b-tra>h2{background:var(--verdeclaro);color:#14341f}
+.ctx-texto{font-size:18px;line-height:1.5;text-align:left;max-width:70ch}
+.ctx-texto.largo{font-size:16px}
+.ejemplos{display:flex;flex-direction:column;gap:12px;width:100%}
+.ejemplo{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--borde);
+         border-radius:10px;padding:8px 10px}
+.ejemplo img{width:86px;height:86px;object-fit:contain;border-radius:8px;flex:0 0 86px}
+.ejemplo p{margin:0;font-size:16px;line-height:1.4;text-align:left}
+.frases-lista{margin:0;padding-left:20px;font-size:17px;line-height:1.45;text-align:left;
+              display:flex;flex-direction:column;gap:8px}
+.tipoB .b-fra .ilustra{max-height:none}
+@media (max-width:1100px){
+  .ficha.tipoB{grid-template-areas:"esc esc" "ctx ctx" "def tra" "sin ant" "fra fra"}
+}
+@media (max-width:760px){
+  .ficha.tipoB{grid-template-areas:"esc" "ctx" "def" "tra" "sin" "ant" "fra"}
+}
+#btn-inicio{font-family:inherit;font-weight:800;font-size:15px;text-decoration:none;
+            border:2px solid var(--azul);border-radius:999px;padding:6px 14px;color:var(--azul);
+            background:#fff;display:inline-flex;align-items:center;white-space:nowrap}
+#btn-inicio:hover{background:var(--azul);color:#fff}
 #sel-curso{font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;
           border:2px solid var(--azul);border-radius:999px;padding:6px 12px;color:var(--azul);
           background:#fff}
@@ -425,6 +456,29 @@ function bloque(clase, titulo, htmlContenido){
   </section>`;
 }
 
+/* Pone en negrita la palabra de la ficha dentro de un texto, con sus formas
+   (airear -> aireamos, airearme; elevado -> elevada, elevados), sin distinguir tildes */
+const PLANO = "áàâäéèêëíìîïóòôöúùûüñ", BASE = "aaaaeeeeiiiioooouuuun";
+function plano(s){ return s.toLowerCase().replace(/[áàâäéèêëíìîïóòôöúùûüñ]/g, c => BASE[PLANO.indexOf(c)]); }
+function raiz(palabra){
+  let p = plano(palabra).replace(/se$/, "");          // agacharse -> agachar
+  const r = /(ar|er|ir)$/.test(p) ? p.slice(0, -2) : /[aeo]$/.test(p) ? p.slice(0, -1) : p;
+  return r.length >= 4 ? r : p;                        // raíces cortas: palabra entera
+}
+function resaltar(texto, palabra){
+  if (!texto) return texto;
+  const tp = plano(texto);
+  const re = new RegExp("(^|[^a-z0-9])(" + raiz(palabra).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+                        + "[a-z]{0,8})(?![a-z])", "g");
+  let out = "", ultimo = 0, m;
+  while ((m = re.exec(tp))){
+    const ini = m.index + m[1].length, fin = ini + m[2].length;
+    out += texto.slice(ultimo, ini) + "<b>" + texto.slice(ini, fin) + "</b>";
+    ultimo = fin;
+  }
+  return out + texto.slice(ultimo);
+}
+
 function listaSA(items){
   if (!items.length) return '<span class="vacio">Sin datos</span>';
   return '<div class="lista-sa">' + items.map(x =>
@@ -435,6 +489,7 @@ function listaSA(items){
 function mostrar(i){
   actual = i;
   const f = FICHAS[i];
+  const R = t => resaltar(t, f.palabra);               // negrita de la palabra en los textos
 
   $("#titulo").textContent = f.palabra;
   $("#meta").textContent = `${f.cursoNombre} · Unidad ${f.unidad.replace("U","")}`;
@@ -451,16 +506,38 @@ function mostrar(i){
     <button class="altavoz" title="Escuchar la palabra"
       onclick="event.stopPropagation();decir('${f.palabra.replace(/'/g,"\\'")}')">🔊</button>`;
 
-  $("#ficha").innerHTML =
+  const ficha = $("#ficha");
+  ficha.classList.toggle("tipoB", f.tipo === "B");
+
+  if (f.tipo === "B"){
+    const ctx = (f.contexto ? `<div class="ctx-texto${f.contexto.length > 380 ? " largo" : ""}">${R(f.contexto)}</div>` : "")
+              + (f.imgContexto ? `<img class="ilustra" src="${f.imgContexto}" alt="">` : "");
+    const tra = f.transferencias.length
+      ? '<div class="ejemplos">' + f.transferencias.map(t =>
+          `<div class="ejemplo">${t.src ? `<img src="${t.src}" alt="">` : ""}<p>${R(t.texto)}</p></div>`).join("") + "</div>"
+      : '<span class="vacio">Sin ejemplos en el power</span>';
+    const fra = f.frases.length
+      ? '<ul class="frases-lista">' + f.frases.map(x => `<li>${R(x)}</li>`).join("") + "</ul>"
+      : '<span class="vacio">Sin frases</span>';
+    ficha.innerHTML =
+        bloque("b-esc", "Palabra", esc)
+      + bloque("b-ctx", "Texto", ctx || '<span class="vacio">Sin texto</span>')
+      + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
+      + bloque("b-tra", "Transferencia a otros contextos", tra)
+      + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
+      + bloque("b-ant", "Antónimos", listaSA(f.antonimos))
+      + bloque("b-fra", "Frases", fra);
+  } else
+  ficha.innerHTML =
       bloque("b-fon", f.fonemas.length ? "Conciencia fonémica" : "Sílabas", fon)
     + bloque("b-esc", "Escritura", esc)
-    + bloque("b-def", "Definición", `<div class="definicion">${f.definicion || ""}</div>`)
+    + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
     + bloque("b-dib", "Dibujo", f.dibujo
         ? `<img class="ilustra" src="${f.dibujo}" alt="">`
         : '<span class="vacio">Sin imagen</span>')
     + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
     + bloque("b-ant", "Antónimos", listaSA(f.antonimos))
-    + bloque("b-fra", "Frase", `<div class="frase">${f.frase || ""}</div>`
+    + bloque("b-fra", "Frase", `<div class="frase">${R(f.frase || "")}</div>`
         + (f.fraseImg ? `<img class="ilustra" src="${f.fraseImg}" alt="">` : ""));
 
   document.querySelectorAll(".bloque").forEach(b => {
@@ -561,6 +638,7 @@ def generar(etapa, fichas):
     <h2 class="titulo" id="titulo"></h2>
     <span class="meta" id="meta"></span>
     <div class="botones">
+      <a id="btn-inicio" href="index.html" title="Volver a la página de inicio">⌂ Inicio</a>
       {selector_curso}
       <button id="btn-menu" title="Ver la lista de palabras">☰ Palabras</button>
       <button class="acc" id="prev">← Anterior</button>

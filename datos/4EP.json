@@ -1,0 +1,1178 @@
+[
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "ELEVADO",
+  "tipo": "B",
+  "contexto": "El mirador de la Sierra está en el punto más elevado del pueblo. Para llegar hay que subir ciento veinte peldaños de piedra por una escalera estrecha, entre casas blancas y macetas de geranios. Arriba solo hay una explanada de tierra, una barandilla de hierro y dos bancos de madera gastada. Desde allí se ven los tejados naranjas, el campanario de la iglesia y, al fondo, la línea azul del mar.",
+  "img_contexto": "4EP_U1_ELEVADO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que vais a comprar un helado en la playa en pleno agosto y os quedáis mirando el cartel de los precios? Allí el precio es mucho más elevado que en la tienda del barrio.",
+    "img": "4EP_U1_ELEVADO_tr1.webp"
+   },
+   {
+    "texto": "Cuando el termómetro marca una temperatura elevada, el médico dice que tenemos fiebre.",
+    "img": "4EP_U1_ELEVADO_tr2.webp"
+   }
+  ],
+  "definicion": "Elevado significa que algo está muy alto, o que su cantidad o su valor son mucho más grandes de lo normal.",
+  "sinonimos": [
+   {
+    "texto": "Alto",
+    "img": null
+   },
+   {
+    "texto": "Prominente",
+    "img": null
+   },
+   {
+    "texto": "Encumbrado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Bajo",
+    "img": null
+   },
+   {
+    "texto": "Hundido",
+    "img": null
+   },
+   {
+    "texto": "Llano",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Desde el balcón más elevado del edificio se ve entero el campo de fútbol.",
+   "Mi abuela vive en la parte elevada del pueblo, ¡y subir con la compra cuesta muchísimo!",
+   "El precio de ese videojuego es tan elevado que tendré que esperar a las rebajas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "PROFUNDO",
+  "tipo": "B",
+  "contexto": "La cala de los Pescadores es pequeña y está rodeada de rocas grises. Junto a la orilla el agua es tan clara que se cuentan los guijarros del fondo y apenas cubre los tobillos. Sin embargo, a unos pocos metros el suelo desaparece de golpe y el mar se vuelve profundo y oscuro. Allí bajan los buceadores con sus linternas para mirar las anémonas pegadas a la roca.",
+  "img_contexto": "4EP_U1_PROFUNDO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que os habéis quedado dormidos en el sofá viendo la tele? Ese sueño es tan profundo que ni os enteráis de que alguien os ha tapado con una manta.",
+    "img": "4EP_U1_PROFUNDO_tr1.webp"
+   },
+   {
+    "texto": "En clase hicimos un silencio tan profundo que se oía el reloj de la pared.",
+    "img": "4EP_U1_PROFUNDO_tr2.webp"
+   }
+  ],
+  "definicion": "Profundo significa que algo tiene mucha distancia desde arriba hasta el fondo, o que se siente con mucha intensidad.",
+  "sinonimos": [
+   {
+    "texto": "Hondo",
+    "img": null
+   },
+   {
+    "texto": "Abismal",
+    "img": null
+   },
+   {
+    "texto": "Insondable",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Superficial",
+    "img": null
+   },
+   {
+    "texto": "Somero",
+    "img": null
+   },
+   {
+    "texto": "Leve",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El buzo bajó a la parte más profunda del lago para buscar el ancla.",
+   "Después del partido caí en un sueño tan profundo que no oí el despertador.",
+   "Sentí una alegría profunda cuando mi equipo ganó la final."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "CÉNTRICO",
+  "tipo": "B",
+  "contexto": "La plaza del Mercado es el lugar más céntrico de la ciudad. A ella llegan las cuatro calles principales y está rodeada de edificios antiguos con balcones de piedra. Por la mañana se llena de paradas de fruta y de gente con carritos; por la tarde, las terrazas se llenan de familias que meriendan al sol. Desde allí se puede ir andando a la biblioteca, al colegio y a la estación.",
+  "img_contexto": "4EP_U1_CENTRICO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que quedáis con vuestros amigos y nadie se pone de acuerdo en el sitio? Al final elegís el punto más céntrico, ese al que todos llegáis en diez minutos.",
+    "img": "4EP_U1_CENTRICO_tr1.webp"
+   },
+   {
+    "texto": "El hotel más céntrico de la ciudad se llena antes que los demás, porque desde allí se llega andando a todas partes.",
+    "img": "4EP_U1_CENTRICO_tr2.webp"
+   }
+  ],
+  "definicion": "Céntrico significa que un lugar está en el centro de una ciudad o de un pueblo, y por eso resulta fácil llegar desde cualquier sitio.",
+  "sinonimos": [
+   {
+    "texto": "Central",
+    "img": null
+   },
+   {
+    "texto": "Principal",
+    "img": null
+   },
+   {
+    "texto": "Neurálgico",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Alejado",
+    "img": null
+   },
+   {
+    "texto": "Apartado",
+    "img": null
+   },
+   {
+    "texto": "Periférico",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Hemos quedado en la cafetería más céntrica del pueblo, la que está junto al ayuntamiento.",
+   "Mi tía se ha mudado a un piso céntrico y ahora va andando al trabajo.",
+   "El polideportivo no es nada céntrico: hay que coger dos autobuses para llegar."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "SIMULTÁNEO",
+  "tipo": "B",
+  "contexto": "Leonardo da Vinci nació en 1452 en un pueblo de Italia y desde muy joven trabajó en proyectos simultáneos. Por la mañana pintaba un retrato en su taller y por la tarde dibujaba máquinas voladoras en sus cuadernos. Estudiaba de forma simultánea el vuelo de los pájaros, el agua de los ríos y el cuerpo humano, y lo anotaba todo con letra del revés. Tantas ideas a la vez tuvieron un precio: dejó muchas obras sin terminar.",
+  "img_contexto": "4EP_U2_SIMULTANEO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que hacéis los deberes con la tele encendida? Las dos cosas son simultáneas y por eso acabáis tardando el doble.",
+    "img": "4EP_U2_SIMULTANEO_tr1.webp"
+   },
+   {
+    "texto": "En una carrera de vallas todas las corredoras salen de forma simultánea, en cuanto oyen el disparo.",
+    "img": "4EP_U2_SIMULTANEO_tr2.webp"
+   }
+  ],
+  "definicion": "Simultáneo significa que dos o más cosas pasan a la vez, en el mismo momento.",
+  "sinonimos": [
+   {
+    "texto": "Coincidente",
+    "img": null
+   },
+   {
+    "texto": "Sincronizado",
+    "img": null
+   },
+   {
+    "texto": "Concurrente",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Sucesivo",
+    "img": null
+   },
+   {
+    "texto": "Consecutivo",
+    "img": null
+   },
+   {
+    "texto": "Alterno",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi madre cocina y habla por teléfono de forma simultánea, ¡y no se le quema nada!",
+   "Los dos hermanos dieron un grito simultáneo cuando marcó su equipo.",
+   "En la fiesta del colegio hubo dos actuaciones simultáneas y no pude ver las dos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "EFÍMERO",
+  "tipo": "B",
+  "contexto": "Me llamo Nora y tengo diez años. El invierno pasado nevó en mi pueblo por primera vez en mucho tiempo. Me levanté temprano, salí al patio en pijama y lo encontré todo blanco. Aquella nieve fue efímera: a mediodía ya se había derretido y solo quedaba un charco junto a la puerta. Guardo la foto que hizo mi padre, porque es lo único que me queda de aquella mañana efímera.",
+  "img_contexto": "4EP_U2_EFIMERO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que sopláis un diente de león? Las semillas vuelan un momento y desaparecen: son efímeras.",
+    "img": "4EP_U2_EFIMERO_tr1.webp"
+   },
+   {
+    "texto": "La alegría por el gol fue efímera, porque el otro equipo empató un minuto después.",
+    "img": "4EP_U2_EFIMERO_tr2.webp"
+   }
+  ],
+  "definicion": "Efímero significa que algo dura muy poco tiempo y desaparece enseguida.",
+  "sinonimos": [
+   {
+    "texto": "Breve",
+    "img": null
+   },
+   {
+    "texto": "Pasajero",
+    "img": null
+   },
+   {
+    "texto": "Fugaz",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Duradero",
+    "img": null
+   },
+   {
+    "texto": "Eterno",
+    "img": null
+   },
+   {
+    "texto": "Permanente",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El arco iris de esta tarde fue efímero: duró menos que la merienda.",
+   "Los castillos de arena son efímeros, porque la marea se los lleva.",
+   "Aquella moda de las pulseras de gomas fue efímera y hoy ya no la lleva nadie."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "TRANSITORIO",
+  "tipo": "B",
+  "contexto": "Me llamo Hugo. El verano pasado una gotera enorme estropeó el techo de mi casa y nos fuimos a vivir con mis abuelos. Mis padres lo llamaron un traslado transitorio: tres semanas, hasta que terminara la obra. Dormí en el cuarto pequeño, rodeado de cajas de cartón, y desayunaba cada mañana con mi abuela. Cuando aquel tiempo transitorio se acabó y volvimos a casa, la eché muchísimo de menos.",
+  "img_contexto": "4EP_U2_TRANSITORIO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que se os rompen las gafas y os dejan unas viejas? Es un apaño transitorio hasta que llegan las nuevas.",
+    "img": "4EP_U2_TRANSITORIO_tr1.webp"
+   },
+   {
+    "texto": "La médica nos dijo que el dolor era transitorio y que en dos días desaparecería.",
+    "img": "4EP_U2_TRANSITORIO_tr2.webp"
+   }
+  ],
+  "definicion": "Transitorio significa que algo dura solo un tiempo, porque después cambia o se sustituye por otra cosa.",
+  "sinonimos": [
+   {
+    "texto": "Provisional",
+    "img": null
+   },
+   {
+    "texto": "Temporal",
+    "img": null
+   },
+   {
+    "texto": "Interino",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Definitivo",
+    "img": null
+   },
+   {
+    "texto": "Fijo",
+    "img": null
+   },
+   {
+    "texto": "Estable",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Pusieron un puente transitorio de madera mientras arreglaban el de piedra.",
+   "Mi hermana duerme en el sofá de forma transitoria, hasta que pinten su cuarto.",
+   "El entrenador dijo que la lesión era transitoria y que volvería para la final."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "INSIGNIFICANTE",
+  "tipo": "B",
+  "contexto": "El periódico del pueblo abría ayer con una noticia curiosa. Un vecino encontró en el desván de su casa una moneda pequeña y oscura que parecía insignificante; estuvo a punto de tirarla a la basura. Por curiosidad la llevó al museo, y allí le explicaron que tenía dos mil años. Hoy la moneda se expone en una vitrina y la miran cientos de visitantes.",
+  "img_contexto": "4EP_U3_INSIGNIFICANTE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que os quejáis por un rasguño insignificante y cinco minutos después ya ni os acordáis de él?",
+    "img": "4EP_U3_INSIGNIFICANTE_tr1.webp"
+   },
+   {
+    "texto": "En el mapa, nuestro pueblo es un punto insignificante que casi no se ve.",
+    "img": "4EP_U3_INSIGNIFICANTE_tr2.webp"
+   }
+  ],
+  "definicion": "Insignificante significa que algo es tan pequeño o tiene tan poca importancia que casi no se nota.",
+  "sinonimos": [
+   {
+    "texto": "Mínimo",
+    "img": null
+   },
+   {
+    "texto": "Diminuto",
+    "img": null
+   },
+   {
+    "texto": "Irrelevante",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Importante",
+    "img": null
+   },
+   {
+    "texto": "Enorme",
+    "img": null
+   },
+   {
+    "texto": "Decisivo",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Se manchó la camiseta con una gota insignificante y nadie se dio cuenta.",
+   "Para el gigante del cuento, aquel castillo era insignificante.",
+   "El precio de la excursión fue insignificante: dos euros por persona."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "CONSIDERABLE",
+  "tipo": "B",
+  "contexto": "La noticia abría el informativo de las nueve. La tormenta de la noche anterior había dejado una cantidad considerable de agua en los embalses de la comarca: cincuenta litros por metro cuadrado en solo seis horas. Los agricultores respiraron aliviados después de un verano muy seco. Los bomberos, en cambio, pasaron la mañana sacando agua de los sótanos.",
+  "img_contexto": "4EP_U3_CONSIDERABLE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que guardáis las monedas todo el año y al abrir la hucha sale una cantidad considerable?",
+    "img": "4EP_U3_CONSIDERABLE_tr1.webp"
+   },
+   {
+    "texto": "La cola del cine era considerable: daba la vuelta a la manzana.",
+    "img": "4EP_U3_CONSIDERABLE_tr2.webp"
+   }
+  ],
+  "definicion": "Considerable significa que algo es bastante grande o importante, más de lo que se esperaba.",
+  "sinonimos": [
+   {
+    "texto": "Notable",
+    "img": null
+   },
+   {
+    "texto": "Cuantioso",
+    "img": null
+   },
+   {
+    "texto": "Abundante",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Mínimo",
+    "img": null
+   },
+   {
+    "texto": "Pequeño",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La biblioteca recibió un número considerable de libros nuevos.",
+   "Hubo una mejora considerable en sus notas del segundo trimestre.",
+   "La ardilla guardó una cantidad considerable de nueces para el invierno."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "CARENTE",
+  "tipo": "B",
+  "contexto": "El periódico comarcal denunció esta semana que el parque nuevo está carente de sombra. Los vecinos cuentan que a mediodía nadie puede sentarse en los bancos, porque el sol cae a plomo sobre el cemento. El ayuntamiento ha respondido que plantará veinte árboles antes de la primavera. Mientras tanto, las familias solo bajan al parque cuando cae la tarde.",
+  "img_contexto": "4EP_U3_CARENTE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que abrís la nevera con hambre y está carente de todo lo que os apetece?",
+    "img": "4EP_U3_CARENTE_tr1.webp"
+   },
+   {
+    "texto": "Una sopa carente de sal parece que no sabe a nada.",
+    "img": "4EP_U3_CARENTE_tr2.webp"
+   }
+  ],
+  "definicion": "Carente significa que a algo le falta una cosa que necesita o que se espera de él.",
+  "sinonimos": [
+   {
+    "texto": "Falto",
+    "img": null
+   },
+   {
+    "texto": "Desprovisto",
+    "img": null
+   },
+   {
+    "texto": "Vacío",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Lleno",
+    "img": null
+   },
+   {
+    "texto": "Provisto",
+    "img": null
+   },
+   {
+    "texto": "Sobrado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La sala estaba carente de luz y tuvimos que encender las lámparas.",
+   "Su respuesta fue tan carente de detalles que no entendimos nada.",
+   "Un desierto es una tierra carente de agua durante casi todo el año."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "HIPOTETIZAR",
+  "tipo": "B",
+  "contexto": "—Nuria, la puerta del gimnasio está abierta y dentro no hay nadie —dijo Álvaro.—Qué raro. ¿Y si ayer se la dejaron abierta al cerrar?—O a lo mejor el conserje está a punto de llegar.—Podemos hipotetizar todo lo que queramos, pero solo hay una forma de saberlo.Fueron a secretaría y lo resolvieron en medio minuto: a primera hora había clase de baloncesto.",
+  "img_contexto": "4EP_U4_HIPOTETIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que, antes de abrir un regalo, empezáis a hipotetizar qué habrá dentro?",
+    "img": "4EP_U4_HIPOTETIZAR_tr1.webp"
+   },
+   {
+    "texto": "Los científicos hipotetizan sobre lo que todavía no han visto, y después lo comprueban.",
+    "img": "4EP_U4_HIPOTETIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Hipotetizar significa imaginar una explicación posible para algo, cuando todavía no sabemos si es verdad.",
+  "sinonimos": [
+   {
+    "texto": "Suponer",
+    "img": null
+   },
+   {
+    "texto": "Conjeturar",
+    "img": null
+   },
+   {
+    "texto": "Imaginar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Comprobar",
+    "img": null
+   },
+   {
+    "texto": "Demostrar",
+    "img": null
+   },
+   {
+    "texto": "Confirmar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Antes de leer el cuento, hipotetizamos de qué trataba mirando solo la portada.",
+   "Los detectives hipotetizan quién ha sido, pero no acusan a nadie sin pruebas.",
+   "Hipotetizamos que la planta se había secado por falta de luz, y acertamos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "IDEAR",
+  "tipo": "B",
+  "contexto": "—Se ha roto la cuerda de saltar y no hay otra —protestó Lucía en el patio.—Espera, que estoy ideando algo —contestó Marc—. ¿Y si atamos las dos mitades?—Quedaría demasiado corta para saltar entre tres.—Pues ideamos otro juego con lo que tenemos: tiza, media cuerda y ganas.En diez minutos habían ideado una carrera de obstáculos que duró todo el recreo.",
+  "img_contexto": "4EP_U4_IDEAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que ideáis un plan entre todos y sale mejor de lo que esperabais?",
+    "img": "4EP_U4_IDEAR_tr1.webp"
+   },
+   {
+    "texto": "Quien ideó la cremallera tardó años en conseguir que abriera y cerrara bien.",
+    "img": "4EP_U4_IDEAR_tr2.webp"
+   }
+  ],
+  "definicion": "Idear significa pensar algo nuevo e inventarlo: un plan, un objeto o una manera de resolver un problema.",
+  "sinonimos": [
+   {
+    "texto": "Inventar",
+    "img": null
+   },
+   {
+    "texto": "Concebir",
+    "img": null
+   },
+   {
+    "texto": "Planear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Copiar",
+    "img": null
+   },
+   {
+    "texto": "Imitar",
+    "img": null
+   },
+   {
+    "texto": "Repetir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Entre toda la clase ideamos un juego nuevo para los días de lluvia.",
+   "Mi abuela ideó un truco para que el pan durara tierno toda la semana.",
+   "Los ingenieros idearon un puente que se pliega para dejar pasar los barcos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "PRESUMIR",
+  "tipo": "B",
+  "contexto": "—Yo tengo las zapatillas más rápidas del colegio —dijo Bruno nada más llegar.—No hace falta que presumas tanto —le respondió Sara—. Ayer te ganó Iván con unas viejas.—Aquello fue suerte.—Presumir antes de la carrera está muy bien, pero luego hay que correrla.Bruno se calló, se ató los cordones y esa vez llegó el tercero.",
+  "img_contexto": "4EP_U4_PRESUMIR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que alguien presume delante de vosotros y os quedáis sin saber qué contestar?",
+    "img": "4EP_U4_PRESUMIR_tr1.webp"
+   },
+   {
+    "texto": "Mi pueblo presume de tener la plaza más antigua de toda la comarca.",
+    "img": "4EP_U4_PRESUMIR_tr2.webp"
+   }
+  ],
+  "definicion": "Presumir significa enseñar con orgullo lo que uno tiene o hace, a veces exagerándolo un poco.",
+  "sinonimos": [
+   {
+    "texto": "Alardear",
+    "img": null
+   },
+   {
+    "texto": "Fanfarronear",
+    "img": null
+   },
+   {
+    "texto": "Jactarse",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ocultar",
+    "img": null
+   },
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Disimular",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Presume de bicicleta nueva desde que se la regalaron por su cumpleaños.",
+   "No presumas de nota hasta que el profesor entregue los exámenes.",
+   "El pavo real presume de cola en cuanto alguien lo mira."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "ORIGINAR",
+  "tipo": "B",
+  "contexto": "Hace unos diez mil años, algunos grupos humanos aprendieron a sembrar semillas y a criar animales. Así empezó el Neolítico. La agricultura originó un gran cambio: ya no hacía falta ir detrás de los animales, y la gente se quedó a vivir junto a sus campos. Aparecieron los primeros poblados, las vasijas de barro para guardar la cosecha y las hachas de piedra pulida.",
+  "img_contexto": "4EP_U8_ORIGINAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que una pequeña discusión en el patio originó un gran enfado entre amigos?",
+    "img": "4EP_U8_ORIGINAR_tr1.webp"
+   },
+   {
+    "texto": "En la mascletà, una pequeña chispa originó una enorme nube de humo, ruido y colores en la plaza.",
+    "img": "4EP_U8_ORIGINAR_tr2.webp"
+   }
+  ],
+  "definicion": "Originar significa ser el principio o la causa de algo: hacer que algo empiece o que pase.",
+  "sinonimos": [
+   {
+    "texto": "Causar",
+    "img": null
+   },
+   {
+    "texto": "Provocar",
+    "img": null
+   },
+   {
+    "texto": "Producir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Evitar",
+    "img": null
+   },
+   {
+    "texto": "Impedir",
+    "img": null
+   },
+   {
+    "texto": "Terminar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La lluvia originó un gran charco en la puerta del colegio.",
+   "Un ruido muy extraño originó mucha curiosidad en la clase.",
+   "Mi idea de jugar a piratas originó un juego nuevo en el patio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "PERFILAR",
+  "tipo": "B",
+  "contexto": "La Prehistoria es la etapa más larga de la humanidad: va desde los primeros seres humanos hasta la invención de la escritura. Su primera parte es el Paleolítico. Las personas vivían de cazar y recolectar, y se movían siguiendo a los animales. En cuevas como la de Altamira dejaron pinturas asombrosas: primero perfilaban con carbón la silueta del bisonte y después la rellenaban de color.",
+  "img_contexto": "4EP_U8_PERFILAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que, antes de colorear un dibujo, perfiláis los bordes para no saliros?",
+    "img": "4EP_U8_PERFILAR_tr1.webp"
+   },
+   {
+    "texto": "Al atardecer, la luz naranja del sol perfilaba la silueta de las montañas en el cielo.",
+    "img": "4EP_U8_PERFILAR_tr2.webp"
+   }
+  ],
+  "definicion": "Perfilar significa marcar el borde o contorno de algo; también, preparar los últimos detalles para que quede bien.",
+  "sinonimos": [
+   {
+    "texto": "Contornear",
+    "img": null
+   },
+   {
+    "texto": "Delinear",
+    "img": null
+   },
+   {
+    "texto": "Afinar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Borrar",
+    "img": null
+   },
+   {
+    "texto": "Difuminar",
+    "img": null
+   },
+   {
+    "texto": "Emborronar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Con un lápiz, perfilé la silueta de mi mano en el folio.",
+   "Antes de la excursión, la clase perfiló el plan con la maestra.",
+   "La artista perfiló con pintura negra la cara del ninot."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "CINCELAR",
+  "tipo": "B",
+  "contexto": "La última etapa de la Prehistoria es la Edad de los Metales. Primero se trabajó el cobre; después, mezclándolo con estaño, se consiguió el bronce, más duro, y más tarde el hierro. Con ellos se fabricaron herramientas nuevas, como el cincel. Golpeándolo con un martillo, los artesanos podían cincelar adornos en un brazalete o labrar la piedra mucho mejor que con el sílex.",
+  "img_contexto": "4EP_U8_CINCELAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis visto alguna vez una estatua tan bien cincelada que parecía de verdad?",
+    "img": "4EP_U8_CINCELAR_tr1.webp"
+   },
+   {
+    "texto": "Hace muchos años, los artesanos cincelaron con cuidado las piedras de la Lonja de Valencia.",
+    "img": "4EP_U8_CINCELAR_tr2.webp"
+   }
+  ],
+  "definicion": "Cincelar significa dar forma a la piedra, la madera o el metal dando pequeños golpes con un cincel.",
+  "sinonimos": [
+   {
+    "texto": "Esculpir",
+    "img": null
+   },
+   {
+    "texto": "Tallar",
+    "img": null
+   },
+   {
+    "texto": "Labrar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Estropear",
+    "img": null
+   },
+   {
+    "texto": "Destrozar",
+    "img": null
+   },
+   {
+    "texto": "Deformar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El escultor cinceló una sirena en una roca junto al mar.",
+   "En el museo vimos letras cinceladas en una piedra muy antigua.",
+   "Mi abuelo cinceló mi nombre en una tabla de madera."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "SOSTENER",
+  "tipo": "B",
+  "contexto": "El Paleolítico es la primera etapa de la Prehistoria y la más larga. Empezó hace unos dos millones y medio de años, cuando los seres humanos fabricaron las primeras herramientas: piedras talladas que sostenían en la mano para cortar carne o romper huesos. Eran nómadas: cazaban, pescaban, recogían frutos y vivían en cuevas o cabañas. Aprendieron a usar el fuego y pintaron animales en las paredes de las cuevas.",
+  "img_contexto": "4EP_U9_SOSTENER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Alguna vez habéis sostenido la puerta a un compañero que llevaba las manos llenas?",
+    "img": "4EP_U9_SOSTENER_tr1.webp"
+   },
+   {
+    "texto": "En la muixeranga de Algemesí, los de abajo sostienen a sus compañeros para formar una torre.",
+    "img": "4EP_U9_SOSTENER_tr2.webp"
+   }
+  ],
+  "definicion": "Sostener significa sujetar algo para que no se caiga; también, ayudar o dar apoyo a alguien.",
+  "sinonimos": [
+   {
+    "texto": "Sujetar",
+    "img": null
+   },
+   {
+    "texto": "Aguantar",
+    "img": null
+   },
+   {
+    "texto": "Apoyar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Dejar caer",
+    "img": null
+   },
+   {
+    "texto": "Abandonar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi hermana sostiene el paraguas para que no nos mojemos.",
+   "Las columnas sostienen el techo del polideportivo.",
+   "Sostuve el vaso con cuidado para no derramar el agua."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "LIBERAR",
+  "tipo": "B",
+  "contexto": "La última etapa de la Prehistoria es la Edad de los Metales. Empezó hace unos siete mil años, cuando las personas descubrieron que, al calentar ciertas piedras en un horno muy caliente, se liberaba el metal que tenían dentro. Primero usaron el cobre, después el bronce y, más tarde, el hierro. Aparecieron nuevos oficios y el comercio. La Prehistoria terminó hace unos cinco mil años, con la invención de la escritura.",
+  "img_contexto": "4EP_U9_LIBERAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis liberado alguna vez a un insecto que se había quedado atrapado dentro de casa?",
+    "img": "4EP_U9_LIBERAR_tr1.webp"
+   },
+   {
+    "texto": "En los huertos, se liberan mariquitas para que se coman los pulgones que estropean las plantas.",
+    "img": "4EP_U9_LIBERAR_tr2.webp"
+   }
+  ],
+  "definicion": "Liberar significa dejar libre a alguien o algo que estaba atrapado, encerrado o atado.",
+  "sinonimos": [
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Desatar",
+    "img": null
+   },
+   {
+    "texto": "Rescatar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Atrapar",
+    "img": null
+   },
+   {
+    "texto": "Encerrar",
+    "img": null
+   },
+   {
+    "texto": "Atar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El veterinario abrió la jaula y liberó al conejo ya curado.",
+   "Los bomberos liberaron al gato que estaba atrapado en el árbol.",
+   "Mi padre liberó el globo que se había enredado en la farola."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "GARANTIZAR",
+  "tipo": "B",
+  "contexto": "Hace unos diez mil años comenzó el Neolítico, cuando algunos grupos aprendieron a cultivar la tierra y a criar animales. Sembrar trigo y cuidar ovejas y cabras garantizaba comida durante todo el año, así que la gente dejó de ser nómada y construyó los primeros poblados. También aparecieron las vasijas de cerámica, las telas tejidas y las herramientas de piedra pulida.",
+  "img_contexto": "4EP_U9_GARANTIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Alguna vez un amigo os ha garantizado que os devolvería algo prestado… y lo ha cumplido?",
+    "img": "4EP_U9_GARANTIZAR_tr1.webp"
+   },
+   {
+    "texto": "Durante la cremà, los bomberos vigilan las fallas para garantizar la seguridad de todo el público.",
+    "img": "4EP_U9_GARANTIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Garantizar significa asegurar que algo va a pasar o que algo se va a cumplir.",
+  "sinonimos": [
+   {
+    "texto": "Asegurar",
+    "img": null
+   },
+   {
+    "texto": "Prometer",
+    "img": null
+   },
+   {
+    "texto": "Confirmar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Dudar",
+    "img": null
+   },
+   {
+    "texto": "Arriesgar",
+    "img": null
+   },
+   {
+    "texto": "Incumplir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El casco garantiza que vas más seguro en bici.",
+   "La entrenadora nos garantizó que todos jugaríamos el partido.",
+   "Este sello garantiza que el juguete es seguro para niños."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "ABASTECER",
+  "tipo": "B",
+  "contexto": "—Pilar, ¿quién abastece de fruta el comedor del cole? —preguntó Adrián.—Un agricultor de Alboraya nos abastece cada lunes.—¿Y el agua? —quiso saber Marta.—La fuente del patio nos abastece a todos —sonrió la cocinera.Desde ese día, Adrián y Marta ayudan a descargar el camión que abastece la cocina.",
+  "img_contexto": "4EP_U10_ABASTECER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis ayudado alguna vez a abastecer la despensa de casa al volver del supermercado?",
+    "img": "4EP_U10_ABASTECER_tr1.webp"
+   },
+   {
+    "texto": "El Mercado Central de Valencia abastece cada día de fruta, verdura y pescado a muchas familias.",
+    "img": "4EP_U10_ABASTECER_tr2.webp"
+   }
+  ],
+  "definicion": "Abastecer significa dar a alguien las cosas que necesita, como comida, agua u otros productos.",
+  "sinonimos": [
+   {
+    "texto": "Proveer",
+    "img": null
+   },
+   {
+    "texto": "Suministrar",
+    "img": null
+   },
+   {
+    "texto": "Surtir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desabastecer",
+    "img": null
+   },
+   {
+    "texto": "Privar",
+    "img": null
+   },
+   {
+    "texto": "Quitar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El camión de la leche abastece a todas las tiendas del barrio.",
+   "Los embalses abastecen de agua a la ciudad.",
+   "Antes de la excursión, nos abastecimos de fruta y bocadillos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "REINTEGRAR",
+  "tipo": "B",
+  "contexto": "—¡Mañana vuelve Iker después de tres semanas en el hospital! —anunció la maestra Elena.—¿Cómo podemos reintegrarlo en la clase? —preguntó Valeria.—Le guardaremos un sitio en el equipo de fútbol —propuso Samir.—Y yo le explicaré los deberes para que se reintegre rápido.Gracias a sus amigos, Iker se reintegró al grupo como si nunca se hubiera ido.",
+  "img_contexto": "4EP_U10_REINTEGRAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis ayudado alguna vez a reintegrar en el juego a un compañero que se había quedado solo en el patio?",
+    "img": "4EP_U10_REINTEGRAR_tr1.webp"
+   },
+   {
+    "texto": "En la Albufera crían samarucs, un pez pequeño en peligro, y después los reintegran a sus aguas.",
+    "img": "4EP_U10_REINTEGRAR_tr2.webp"
+   }
+  ],
+  "definicion": "Reintegrar significa volver a incorporar a alguien o algo al grupo o lugar del que se había separado; también, devolver algo, como el dinero.",
+  "sinonimos": [
+   {
+    "texto": "Reincorporar",
+    "img": null
+   },
+   {
+    "texto": "Reunir",
+    "img": null
+   },
+   {
+    "texto": "Devolver",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Separar",
+    "img": null
+   },
+   {
+    "texto": "Apartar",
+    "img": null
+   },
+   {
+    "texto": "Excluir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Después de curarse, la portera se reintegró al equipo.",
+   "La tienda nos reintegró el dinero del juguete roto.",
+   "Los cuidadores reintegraron al pollito con el resto de la bandada."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "4EP",
+  "curso_nombre": "4º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "FACILITAR",
+  "tipo": "B",
+  "contexto": "—Abuelo Vicente, este puzle es dificilísimo —suspiró Alma.—Te facilitaré una pista: empieza por las piezas de los bordes.—¿Y si separamos las piezas por colores? —propuso su hermano Leo.—¡Buena idea! Eso facilita mucho el trabajo.Con los trucos que les facilitó el abuelo, terminaron el puzle antes de la cena.",
+  "img_contexto": "4EP_U10_FACILITAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Alguna vez un compañero os ha facilitado la tarea prestándoos un material o explicándoos un ejercicio?",
+    "img": "4EP_U10_FACILITAR_tr1.webp"
+   },
+   {
+    "texto": "En la Malvarrosa, unas pasarelas facilitan que las personas en silla de ruedas lleguen al agua.",
+    "img": "4EP_U10_FACILITAR_tr2.webp"
+   }
+  ],
+  "definicion": "Facilitar significa hacer que algo sea más fácil o posible; también, dar o proporcionar algo a alguien.",
+  "sinonimos": [
+   {
+    "texto": "Simplificar",
+    "img": null
+   },
+   {
+    "texto": "Ayudar",
+    "img": null
+   },
+   {
+    "texto": "Proporcionar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Dificultar",
+    "img": null
+   },
+   {
+    "texto": "Complicar",
+    "img": null
+   },
+   {
+    "texto": "Impedir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La rampa facilita la entrada al colegio.",
+   "La bibliotecaria nos facilitó los libros para el trabajo.",
+   "Tener la mesa ordenada facilita encontrar tus cosas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ }
+]

@@ -1,0 +1,1682 @@
+[
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "INCALCULABLE",
+  "tipo": "B",
+  "contexto": "En la sala principal del museo se expone una corona de oro del siglo XIII. Es una pieza pequeña, apenas mayor que un puño, pero su valor es incalculable: no existe ninguna otra igual en el mundo. Los expertos han intentado ponerle precio muchas veces y siempre llegan a la misma conclusión: hay objetos cuyo valor resulta incalculable, porque ninguna cifra puede sustituir su historia. Por eso la corona viaja en cajas blindadas y descansa tras un cristal a prueba de golpes.",
+  "img_contexto": "6EP_U1_INCALCULABLE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Desde la cima se veía un número incalculable de estrellas.",
+    "img": "6EP_U1_INCALCULABLE_tr1.webp"
+   },
+   {
+    "texto": "El incendio del verano dejó daños incalculables en el bosque.",
+    "img": "6EP_U1_INCALCULABLE_tr2.webp"
+   }
+  ],
+  "definicion": "Incalculable significa que no se puede calcular ni medir, porque su cantidad, su tamaño o su valor son tan grandes que ningún número los abarca.",
+  "sinonimos": [
+   {
+    "texto": "Inmenso",
+    "img": null
+   },
+   {
+    "texto": "Innumerable",
+    "img": null
+   },
+   {
+    "texto": "Inestimable",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Contable",
+    "img": null
+   },
+   {
+    "texto": "Limitado",
+    "img": null
+   },
+   {
+    "texto": "Escaso",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El desierto está formado por un número incalculable de granos de arena.",
+   "La biblioteca del monasterio guarda un tesoro incalculable de manuscritos.",
+   "El tiempo que dedicó a ayudarnos tuvo un valor incalculable."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "LILIPUTIENSE",
+  "tipo": "B",
+  "contexto": "En la vitrina del taller descansa una casa de muñecas construida hace más de cien años. Todo en ella es liliputiense: las sillas caben en la palma de la mano, los platos son del tamaño de una moneda y los libros de la estantería miden menos que una uña. El artesano necesitó pinzas y una lupa para colocar cada pieza en su sitio. Cuesta creer que un mundo tan liliputiense pueda esconder tantos detalles.",
+  "img_contexto": "6EP_U1_LILIPUTIENSE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U1_LILIPUTIENSE_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U1_LILIPUTIENSE_tr2.webp"
+   }
+  ],
+  "definicion": "Liliputiense significa extremadamente pequeño, diminuto. La palabra procede de Liliput, el país de habitantes minúsculos que aparece en Los viajes de Gulliver.",
+  "sinonimos": [
+   {
+    "texto": "Diminuto",
+    "img": null
+   },
+   {
+    "texto": "Minúsculo",
+    "img": null
+   },
+   {
+    "texto": "Microscópico",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Gigantesco",
+    "img": null
+   },
+   {
+    "texto": "Enorme",
+    "img": null
+   },
+   {
+    "texto": "Colosal",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El relojero trabaja con piezas liliputienses que apenas se ven a simple vista.",
+   "Aquel apartamento era tan liliputiense que la cama ocupaba media habitación.",
+   "En el museo exponen esculturas liliputienses talladas en la punta de un lápiz."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "EXIGUO",
+  "tipo": "B",
+  "contexto": "El cuaderno de campo de aquel explorador es un objeto exiguo: apenas veinte hojas cosidas con hilo y unas tapas de cartón gastado. Con ese material tan exiguo anotó durante meses todo lo que veía, aprovechando cada milímetro del papel. El espacio era tan escaso que escribía en los márgenes y dibujaba mapas diminutos entre las líneas. Hoy ese cuaderno de aspecto pobre vale más que muchos libros lujosos.",
+  "img_contexto": "6EP_U1_EXIGUO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U1_EXIGUO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U1_EXIGUO_tr2.webp"
+   }
+  ],
+  "definicion": "Exiguo significa muy escaso o insuficiente, es decir, tan pequeño en cantidad o en tamaño que apenas alcanza para lo que se necesita.",
+  "sinonimos": [
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Insuficiente",
+    "img": null
+   },
+   {
+    "texto": "Ínfimo",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Abundante",
+    "img": null
+   },
+   {
+    "texto": "Cuantioso",
+    "img": null
+   },
+   {
+    "texto": "Copioso",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El público del teatro fue exiguo aquella tarde de lluvia.",
+   "Nos dieron un tiempo exiguo para terminar el examen.",
+   "En la cantimplora quedaba una cantidad exigua de agua."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "JÚBILO",
+  "tipo": "B",
+  "contexto": "Todavía me tiemblan las manos. He mirado la lista tres veces y ahí seguía mi nombre, el primero de todos. No sé cómo explicar este júbilo que me sube desde el estómago hasta la garganta y que no me cabe dentro. Quiero gritar, quiero llamar a mi abuela, quiero salir corriendo por el pasillo. Dicen que el júbilo dura poco, que en dos días uno se acostumbra. Pues que dure lo que quiera: hoy pienso disfrutarlo entero.",
+  "img_contexto": "6EP_U2_JUBILO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "La ciudad entera estalló en júbilo cuando el equipo levantó la copa.",
+    "img": "6EP_U2_JUBILO_tr1.webp"
+   },
+   {
+    "texto": "Al acabar la carrera, los estudiantes lanzaron los birretes al aire con júbilo.",
+    "img": "6EP_U2_JUBILO_tr2.webp"
+   }
+  ],
+  "definicion": "Júbilo significa una alegría muy grande y viva, que no se puede disimular y que suele expresarse con gritos, saltos o abrazos.",
+  "sinonimos": [
+   {
+    "texto": "Alborozo",
+    "img": null
+   },
+   {
+    "texto": "Regocijo",
+    "img": null
+   },
+   {
+    "texto": "Euforia",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Tristeza",
+    "img": null
+   },
+   {
+    "texto": "Aflicción",
+    "img": null
+   },
+   {
+    "texto": "Abatimiento",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El patio se llenó de júbilo al sonar el timbre del último día de curso.",
+   "La noticia del rescate se recibió con júbilo en todo el pueblo.",
+   "Entre el júbilo del público apenas se oía la voz del director."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "DESOLACIÓN",
+  "tipo": "B",
+  "contexto": "Subo cada verano a la aldea donde nació mi madre y cada verano me cuesta más. Antes vivían aquí catorce familias; ahora solo quedan las paredes. Camino entre las casas vacías y me invade una desolación difícil de explicar: hierba en las cocinas, puertas que ya no cierran, un columpio oxidado en el patio de la escuela. Mi madre dice que no mire tanto, que la desolación se contagia. Pero yo seguiré subiendo, porque mientras alguien suba, la aldea no estará del todo sola.",
+  "img_contexto": "6EP_U2_DESOLACION_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U2_DESOLACION_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U2_DESOLACION_tr2.webp"
+   }
+  ],
+  "definicion": "Desolación significa una tristeza muy profunda, o el aspecto de ruina y abandono que presenta un lugar en el que ya no queda nadie.",
+  "sinonimos": [
+   {
+    "texto": "Desconsuelo",
+    "img": null
+   },
+   {
+    "texto": "Aflicción",
+    "img": null
+   },
+   {
+    "texto": "Devastación",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Consuelo",
+    "img": null
+   },
+   {
+    "texto": "Alegría",
+    "img": null
+   },
+   {
+    "texto": "Esplendor",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La derrota dejó una desolación silenciosa en el vestuario.",
+   "Desde lo alto se veía la desolación de la mina abandonada.",
+   "Habló de su pueblo perdido con una desolación que conmovió a todos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "MODERACIÓN",
+  "tipo": "B",
+  "contexto": "Mi entrenador me lo repite en cada sesión y por fin creo que lo he entendido. Al principio salía a la pista como una moto: en los primeros doscientos metros iba el primero y en la última vuelta no me quedaba nada. Ahora corro con moderación, guardando fuerzas y escuchando mi respiración. Parece poca cosa, pero la moderación es lo más difícil que he aprendido este año: hay que aguantar las ganas de adelantar cuando todo el cuerpo te pide correr más.",
+  "img_contexto": "6EP_U2_MODERACION_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U2_MODERACION_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U2_MODERACION_tr2.webp"
+   }
+  ],
+  "definicion": "Moderación significa la cualidad de actuar sin excesos, manteniendo el equilibrio y evitando pasarse tanto en lo que se hace como en lo que se dice.",
+  "sinonimos": [
+   {
+    "texto": "Mesura",
+    "img": null
+   },
+   {
+    "texto": "Templanza",
+    "img": null
+   },
+   {
+    "texto": "Prudencia",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Exceso",
+    "img": null
+   },
+   {
+    "texto": "Desenfreno",
+    "img": null
+   },
+   {
+    "texto": "Exageración",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Usa el móvil con moderación si quieres dormir bien.",
+   "La moderación del árbitro evitó que la discusión fuera a más.",
+   "Celebró el gol con moderación, por respeto al rival."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "SERIGRAFIAR",
+  "tipo": "B",
+  "contexto": "—¿Cómo aprendió a serigrafiar?—Viendo a mi padre en el taller. Aprendí a serigrafiar camisetas antes que a montar en bicicleta.—¿Qué es lo más difícil del oficio?—La paciencia. Para serigrafiar un cartel de cuatro colores hay que pasar la tinta cuatro veces y dejar secar cada capa.—¿Y lo mejor?—Levantar la pantalla y ver el dibujo limpio sobre el papel. Eso no cansa nunca.",
+  "img_contexto": "6EP_U3_SERIGRAFIAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En esa tienda venden camisetas serigrafiadas con dibujos de todo tipo.",
+    "img": "6EP_U3_SERIGRAFIAR_tr1.webp"
+   },
+   {
+    "texto": "El artista prefiere serigrafiar sus carteles a mano, uno a uno.",
+    "img": "6EP_U3_SERIGRAFIAR_tr2.webp"
+   }
+  ],
+  "definicion": "Serigrafiar significa estampar un dibujo o un texto haciendo pasar la tinta a través de una malla fina que lleva recortada esa forma.",
+  "sinonimos": [
+   {
+    "texto": "Estampar",
+    "img": null
+   },
+   {
+    "texto": "Imprimir",
+    "img": null
+   },
+   {
+    "texto": "Reproducir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Borrar",
+    "img": null
+   },
+   {
+    "texto": "Despintar",
+    "img": null
+   },
+   {
+    "texto": "Desteñir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El taller se ofreció a serigrafiar los carteles de la fiesta del colegio.",
+   "Van a serigrafiar el logotipo del mercado en bolsas de tela.",
+   "Aprendimos a serigrafiar con una pantalla, un rodillo y tinta."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "RAYAR",
+  "tipo": "B",
+  "contexto": "—¿Por qué trabaja rayando el metal en lugar de pintar?—Porque el grabado nace de la línea. Voy rayando la plancha con una punta de acero y esos surcos guardan después la tinta.—¿Se puede corregir una línea mal hecha?—Casi nunca. Por eso conviene pensarlo dos veces antes de rayar.—¿Le costó aprender el oficio?—Tardé años en dominar la mano: rayar demasiado fuerte estropea la plancha.",
+  "img_contexto": "6EP_U3_RAYAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U3_RAYAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U3_RAYAR_tr2.webp"
+   }
+  ],
+  "definicion": "Rayar significa hacer rayas o líneas sobre una superficie, ya sea para dibujar en ella o para estropearla dejándole marcas.",
+  "sinonimos": [
+   {
+    "texto": "Trazar",
+    "img": null
+   },
+   {
+    "texto": "Marcar",
+    "img": null
+   },
+   {
+    "texto": "Arañar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Pulir",
+    "img": null
+   },
+   {
+    "texto": "Alisar",
+    "img": null
+   },
+   {
+    "texto": "Borrar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Hay que evitar rayar la mesa al cortar la cartulina.",
+   "El grabador va rayando la plancha de cobre antes de entintarla.",
+   "Rayar la pantalla del reloj fue un accidente que nadie confesó."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "SIMBOLIZAR",
+  "tipo": "B",
+  "contexto": "—¿Qué quiere simbolizar la espiral de su cartel?—El camino que repetimos cada año. La espiral simboliza que volvemos al mismo sitio, pero un poco más arriba.—¿Y los colores?—El azul simboliza el mar del barrio y el amarillo, la arena de la playa.—¿Se entiende a la primera?—Un símbolo funciona cuando no hace falta explicarlo.",
+  "img_contexto": "6EP_U3_SIMBOLIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U3_SIMBOLIZAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U3_SIMBOLIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Simbolizar significa representar una idea o un sentimiento por medio de una imagen, un objeto o una figura que todos reconocen.",
+  "sinonimos": [
+   {
+    "texto": "Representar",
+    "img": null
+   },
+   {
+    "texto": "Encarnar",
+    "img": null
+   },
+   {
+    "texto": "Significar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ocultar",
+    "img": null
+   },
+   {
+    "texto": "Encubrir",
+    "img": null
+   },
+   {
+    "texto": "Disimular",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Las velas del pastel simbolizan los años que cumple cada uno.",
+   "Con ese mural quisieron simbolizar la unión de los dos barrios.",
+   "El color verde simboliza la esperanza en muchas banderas del mundo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "UNIR",
+  "tipo": "B",
+  "contexto": "Año 2187. Un meteorito había partido en dos la estación Orión, y la tripulación esperaba encerrada en la mitad que todavía tenía aire.La ingeniera Ada salió al espacio con su soldador de plasma. Tardó cuatro horas en unir las dos mitades, junta a junta.Cuando selló la última, por la radio se oyó un aplauso.",
+  "img_contexto": "6EP_U4_UNIR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "El soldador une las barras de metal una a una.",
+    "img": "6EP_U4_UNIR_tr1.webp"
+   },
+   {
+    "texto": "En el patio unimos cajas de cartón con cinta adhesiva para construir un cohete.",
+    "img": "6EP_U4_UNIR_tr2.webp"
+   }
+  ],
+  "definicion": "Unir significa juntar dos o más cosas para que formen una sola o queden sujetas entre sí, por ejemplo con pegamento, con un nudo o con tornillos.",
+  "sinonimos": [
+   {
+    "texto": "Juntar",
+    "img": null
+   },
+   {
+    "texto": "Enlazar",
+    "img": null
+   },
+   {
+    "texto": "Ensamblar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Separar",
+    "img": null
+   },
+   {
+    "texto": "Desunir",
+    "img": null
+   },
+   {
+    "texto": "Despegar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Para hacer la cometa tuvimos que unir las varillas con cinta adhesiva.",
+   "El carpintero va a unir las dos tablas con cola y unos clavos.",
+   "Unimos las manos para formar un gran círculo en el centro del patio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "AFLOJAR",
+  "tipo": "B",
+  "contexto": "El robot R-7 se había quedado clavado en mitad del pasillo de la nave Atlas.Kai abrió su panel trasero: alguien había apretado demasiado los tornillos de las rodillas. Con la llave magnética, empezó a aflojarlos uno a uno.Al aflojar el último, R-7 estiró la pierna: «Gracias. Por fin puedo caminar».",
+  "img_contexto": "6EP_U4_AFLOJAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U4_AFLOJAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U4_AFLOJAR_tr2.webp"
+   }
+  ],
+  "definicion": "Aflojar significa hacer que algo esté menos apretado o menos tenso, como un tornillo, un nudo o una cuerda. También se dice cuando algo pierde fuerza.",
+  "sinonimos": [
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Destensar",
+    "img": null
+   },
+   {
+    "texto": "Relajar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Apretar",
+    "img": null
+   },
+   {
+    "texto": "Tensar",
+    "img": null
+   },
+   {
+    "texto": "Ajustar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Hay que aflojar los cordones antes de quitarse las zapatillas.",
+   "El mecánico aflojó las tuercas de la rueda con una llave en cruz.",
+   "Si aflojas la cuerda de la guitarra, la nota suena más grave."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "REMATAR",
+  "tipo": "B",
+  "contexto": "En la colonia de Marte la ropa no se compra: se cose.Lía terminaba un traje térmico para la expedición al cráter. Solo le faltaba rematar cada costura con un nudo doble, para que el frío no entrara por ningún hueco.Cuando lo remató, lo probó en la cámara de hielo: no pasó ni un grado de frío.",
+  "img_contexto": "6EP_U4_REMATAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U4_REMATAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U4_REMATAR_tr2.webp"
+   }
+  ],
+  "definicion": "Rematar significa terminar un trabajo con cuidado y asegurar su final para que no se deshaga, como cuando se hace un nudo al acabar una costura.",
+  "sinonimos": [
+   {
+    "texto": "Terminar",
+    "img": null
+   },
+   {
+    "texto": "Concluir",
+    "img": null
+   },
+   {
+    "texto": "Culminar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Empezar",
+    "img": null
+   },
+   {
+    "texto": "Iniciar",
+    "img": null
+   },
+   {
+    "texto": "Interrumpir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La abuela remató el bordado con una puntada que casi no se ve.",
+   "Antes de cortar el hilo, no olvides rematar la costura.",
+   "Rematamos la maqueta del volcán pintando la lava de color naranja."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "AGENCIAR",
+  "tipo": "B",
+  "contexto": "El verano pasado queríamos ir a Lisboa en tren, pero todos los billetes estaban agotados.Mi madre se pasó una tarde entera al teléfono y, no sé cómo, consiguió agenciarse cuatro plazas en el último tren de la noche.Desde entonces, en casa la llamamos «la mejor agente de viajes del mundo».",
+  "img_contexto": "6EP_U5_AGENCIAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En la estación, el viajero se agenció el último asiento junto a la ventanilla.",
+    "img": "6EP_U5_AGENCIAR_tr1.webp"
+   },
+   {
+    "texto": "Antes de la excursión, nos agenciamos folletos y mapas en la oficina de turismo.",
+    "img": "6EP_U5_AGENCIAR_tr2.webp"
+   }
+  ],
+  "definicion": "Agenciar significa conseguir algo con habilidad y esfuerzo, sobre todo cuando no es fácil. Se usa mucho como agenciarse: «me agencié un billete».",
+  "sinonimos": [
+   {
+    "texto": "Conseguir",
+    "img": null
+   },
+   {
+    "texto": "Obtener",
+    "img": null
+   },
+   {
+    "texto": "Procurar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Perder",
+    "img": null
+   },
+   {
+    "texto": "Renunciar",
+    "img": null
+   },
+   {
+    "texto": "Desperdiciar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi hermano se agenció una mochila prestada para el campamento.",
+   "Conseguimos agenciar una tienda de campaña en el último momento.",
+   "La abuela se las agenció para encontrar un hotel junto a la playa."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "EXPORTAR",
+  "tipo": "B",
+  "contexto": "Cuando viajé a Japón con mis tíos, entramos en una tienda enorme de Tokio.En una estantería había aceite de oliva de Jaén. La dependienta nos explicó que España es el país que más aceite de oliva exporta del mundo.Nunca pensé que encontraría un trocito de mi tierra tan lejos de casa.",
+  "img_contexto": "6EP_U5_EXPORTAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U5_EXPORTAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U5_EXPORTAR_tr2.webp"
+   }
+  ],
+  "definicion": "Exportar significa vender o enviar productos de un país a otro país para que los compren allí.",
+  "sinonimos": [
+   {
+    "texto": "Vender",
+    "img": null
+   },
+   {
+    "texto": "Enviar",
+    "img": null
+   },
+   {
+    "texto": "Expedir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Importar",
+    "img": null
+   },
+   {
+    "texto": "Comprar",
+    "img": null
+   },
+   {
+    "texto": "Recibir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Valencia exporta naranjas a muchos países de Europa.",
+   "Esta empresa quiere exportar sus bicicletas a América.",
+   "Japón exporta coches y aparatos electrónicos a todo el mundo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "DELEGAR",
+  "tipo": "B",
+  "contexto": "En la excursión de fin de curso a los Pirineos, la tutora no podía estar en todo.Por eso decidió delegar tareas: a mí me tocó llevar el mapa, a Lucía el botiquín y a Omar la lista de la comida.Aquel día aprendí que, cuando alguien confía en ti, te esfuerzas el doble.",
+  "img_contexto": "6EP_U5_DELEGAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U5_DELEGAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U5_DELEGAR_tr2.webp"
+   }
+  ],
+  "definicion": "Delegar significa dar a otra persona una tarea o una responsabilidad que te tocaba a ti, confiando en que la hará bien.",
+  "sinonimos": [
+   {
+    "texto": "Encargar",
+    "img": null
+   },
+   {
+    "texto": "Encomendar",
+    "img": null
+   },
+   {
+    "texto": "Confiar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Asumir",
+    "img": null
+   },
+   {
+    "texto": "Acaparar",
+    "img": null
+   },
+   {
+    "texto": "Centralizar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El entrenador decidió delegar la capitanía en Marta durante el viaje.",
+   "Mi padre delega en mí la tarea de preparar los bocadillos.",
+   "Una buena jefa sabe delegar y confiar en su equipo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "CUSTODIAR",
+  "tipo": "B",
+  "contexto": "Cuando operaron a mi abuelo, yo tenía nueve años y no me dejaron entrar con él.Una enfermera me dio una bolsita con su reloj y sus gafas y me dijo: «Tú vas a custodiar sus cosas hasta que salga del quirófano».Pasé tres horas en la sala de espera sin soltar la bolsa ni un segundo.",
+  "img_contexto": "6EP_U6_CUSTODIAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "La farmacéutica custodia los medicamentos en armarios ordenados y cerrados.",
+    "img": "6EP_U6_CUSTODIAR_tr1.webp"
+   },
+   {
+    "texto": "En el banco de sangre custodian las bolsas de sangre en neveras especiales.",
+    "img": "6EP_U6_CUSTODIAR_tr2.webp"
+   }
+  ],
+  "definicion": "Custodiar significa guardar algo o a alguien con cuidado y vigilancia, para que no se pierda, no se estropee o no sufra ningún daño.",
+  "sinonimos": [
+   {
+    "texto": "Guardar",
+    "img": null
+   },
+   {
+    "texto": "Vigilar",
+    "img": null
+   },
+   {
+    "texto": "Proteger",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Abandonar",
+    "img": null
+   },
+   {
+    "texto": "Descuidar",
+    "img": null
+   },
+   {
+    "texto": "Desatender",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El museo custodia cuadros que tienen más de quinientos años.",
+   "Mi hermana custodia la llave de casa cuando mis padres trabajan.",
+   "Los guardas forestales custodian el parque para evitar incendios."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "SANITIZAR",
+  "tipo": "B",
+  "contexto": "Cada mañana, antes de que llegue el primer paciente, Rosa sanitiza la consulta del centro de salud.Pasa un paño con desinfectante por la camilla, el teclado y los pomos de las puertas, porque ahí se esconden muchos gérmenes.Cuando termina, abre la ventana y sonríe: «Ahora sí, ya puede entrar la gente».",
+  "img_contexto": "6EP_U6_SANITIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U6_SANITIZAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U6_SANITIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Sanitizar significa limpiar y desinfectar algo para eliminar los gérmenes que pueden causar enfermedades.",
+  "sinonimos": [
+   {
+    "texto": "Desinfectar",
+    "img": null
+   },
+   {
+    "texto": "Esterilizar",
+    "img": null
+   },
+   {
+    "texto": "Higienizar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Contaminar",
+    "img": null
+   },
+   {
+    "texto": "Ensuciar",
+    "img": null
+   },
+   {
+    "texto": "Infectar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los conserjes sanitizan las mesas del comedor después de cada turno.",
+   "Hay que sanitizar el termómetro antes de prestárselo a otra persona.",
+   "En la entrada del hospital nos pidieron sanitizar las manos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "SALVAGUARDAR",
+  "tipo": "B",
+  "contexto": "El verano pasado me vacuné antes de viajar con mi familia a Senegal.La pediatra me explicó que las vacunas sirven para salvaguardar la salud: el cuerpo aprende a defenderse antes de que llegue la enfermedad.Me dolió un poco el pinchazo, pero salí de la consulta sintiéndome invencible.",
+  "img_contexto": "6EP_U6_SALVAGUARDAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U6_SALVAGUARDAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U6_SALVAGUARDAR_tr2.webp"
+   }
+  ],
+  "definicion": "Salvaguardar significa proteger algo valioso para que no sufra daño o no se pierda, sobre todo pensando en el futuro.",
+  "sinonimos": [
+   {
+    "texto": "Proteger",
+    "img": null
+   },
+   {
+    "texto": "Defender",
+    "img": null
+   },
+   {
+    "texto": "Preservar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Exponer",
+    "img": null
+   },
+   {
+    "texto": "Arriesgar",
+    "img": null
+   },
+   {
+    "texto": "Desproteger",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Lavarse los dientes cada día ayuda a salvaguardar la salud de la boca.",
+   "Los socorristas salvaguardan a los bañistas desde su torre.",
+   "Esta ley salvaguarda los datos personales de los pacientes."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "ALEJAR",
+  "tipo": "B",
+  "contexto": "El año pasado pasaba tantas horas con el móvil que hasta soñaba con sus notificaciones.Un día decidí alejar el teléfono de mi cuarto: ahora duerme en la cocina, cargándose, lejos de mi cama.Desde entonces me duermo antes y por las mañanas ya no me cuesta tanto levantarme.",
+  "img_contexto": "6EP_U7_ALEJAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Hacer deporte aleja a muchos jóvenes del tabaco y del alcohol.",
+    "img": "6EP_U7_ALEJAR_tr1.webp"
+   },
+   {
+    "texto": "Mi madre aleja la comida basura de la despensa y llena el frutero.",
+    "img": "6EP_U7_ALEJAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alejar significa poner algo o a alguien más lejos, o separarlo de un lugar, de una persona o de una costumbre.",
+  "sinonimos": [
+   {
+    "texto": "Apartar",
+    "img": null
+   },
+   {
+    "texto": "Separar",
+    "img": null
+   },
+   {
+    "texto": "Retirar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Acercar",
+    "img": null
+   },
+   {
+    "texto": "Aproximar",
+    "img": null
+   },
+   {
+    "texto": "Juntar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El pastor intenta alejar al lobo del rebaño.",
+   "Hay que alejar los productos de limpieza del alcance de los niños.",
+   "Leer antes de dormir me ayuda a alejarme de las pantallas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "ENCAMINAR",
+  "tipo": "B",
+  "contexto": "Iván se pasaba las tardes solo en casa, comiendo bolsas de patatas delante de la tele.Su entrenador de baloncesto supo encaminarlo: le propuso ayudar con los más pequeños del club dos tardes a la semana.Ahora Iván llega a casa cansado, contento y con ganas de cenar comida de verdad.",
+  "img_contexto": "6EP_U7_ENCAMINAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U7_ENCAMINAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U7_ENCAMINAR_tr2.webp"
+   }
+  ],
+  "definicion": "Encaminar significa dirigir a alguien o algo hacia un lugar o hacia un objetivo, sobre todo para que vaya por el buen camino.",
+  "sinonimos": [
+   {
+    "texto": "Dirigir",
+    "img": null
+   },
+   {
+    "texto": "Orientar",
+    "img": null
+   },
+   {
+    "texto": "Guiar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desviar",
+    "img": null
+   },
+   {
+    "texto": "Desorientar",
+    "img": null
+   },
+   {
+    "texto": "Extraviar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La profesora supo encaminar a la clase hacia un proyecto solidario.",
+   "Las señales encaminan a los excursionistas hasta el refugio.",
+   "Mis padres intentan encaminarme hacia hábitos saludables."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "DESVIAR",
+  "tipo": "B",
+  "contexto": "Me había propuesto terminar los deberes antes de la merienda.Pero cada vez que vibraba el móvil, la mirada se me iba a la pantalla y no conseguía desviar la atención de los mensajes.Al final, lo que debía durar media hora me llevó toda la tarde.",
+  "img_contexto": "6EP_U7_DESVIAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U7_DESVIAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U7_DESVIAR_tr2.webp"
+   }
+  ],
+  "definicion": "Desviar significa apartar algo o a alguien del camino o de la dirección que llevaba, o hacer que deje de prestar atención a lo que estaba haciendo.",
+  "sinonimos": [
+   {
+    "texto": "Apartar",
+    "img": null
+   },
+   {
+    "texto": "Distraer",
+    "img": null
+   },
+   {
+    "texto": "Alejar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Encaminar",
+    "img": null
+   },
+   {
+    "texto": "Enderezar",
+    "img": null
+   },
+   {
+    "texto": "Centrar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Por las obras tuvieron que desviar el tráfico por otra calle.",
+   "El portero consiguió desviar el balón con la punta de los dedos.",
+   "No dejes que los malos amigos te desvíen de tus metas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "VIGOR",
+  "tipo": "B",
+  "contexto": "Acabo de terminar «La clase de las normas invisibles», una novela que pasa en un colegio como el nuestro.Me ha gustado porque el autor cuenta con qué vigor una clase desganada se convierte en un grupo que se escucha.La recomiendo a quien piense que las normas del aula solo sirven para colgarlas en la pared.",
+  "img_contexto": "6EP_U8_VIGOR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "El coro del colegio canta con mucho vigor.",
+    "img": "6EP_U8_VIGOR_tr1.webp"
+   },
+   {
+    "texto": "El herrero golpea el hierro con vigor.",
+    "img": "6EP_U8_VIGOR_tr2.webp"
+   }
+  ],
+  "definicion": "El vigor es la fuerza y la energía con que se hace algo, tanto con el cuerpo como con el ánimo.",
+  "sinonimos": [
+   {
+    "texto": "Fuerza",
+    "img": null
+   },
+   {
+    "texto": "Energía",
+    "img": null
+   },
+   {
+    "texto": "Empuje",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Debilidad",
+    "img": null
+   },
+   {
+    "texto": "Flojera",
+    "img": null
+   },
+   {
+    "texto": "Desgana",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La tutora empezó el curso con vigor y nos contagió a todos.",
+   "Hay que defender las normas de clase con vigor, pero sin gritar.",
+   "Después de desayunar bien, salgo al patio con más vigor."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "EXTENUACIÓN",
+  "tipo": "B",
+  "contexto": "«El último día de clase» es un libro corto que leí en dos tardes y que cuenta una semana de exámenes en sexto.El autor describe muy bien la extenuación de los protagonistas: llegan a casa sin fuerzas de tanto discutir por tonterías.Al principio me pareció exagerado, pero reconocí a mi clase en más de una página.",
+  "img_contexto": "6EP_U8_EXTENUACION_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U8_EXTENUACION_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U8_EXTENUACION_tr2.webp"
+   }
+  ],
+  "definicion": "La extenuación es el cansancio tan grande que deja a alguien sin fuerzas para seguir haciendo lo que hacía.",
+  "sinonimos": [
+   {
+    "texto": "Agotamiento",
+    "img": null
+   },
+   {
+    "texto": "Cansancio",
+    "img": null
+   },
+   {
+    "texto": "Fatiga",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Vigor",
+    "img": null
+   },
+   {
+    "texto": "Vitalidad",
+    "img": null
+   },
+   {
+    "texto": "Energía",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La extenuación del final del trimestre se nota en los pasillos.",
+   "Discutir toda la mañana nos llevó a la extenuación.",
+   "El entrenador paró el partido al ver la extenuación del equipo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "CONFORT",
+  "tipo": "B",
+  "contexto": "He leído «Un aula para todos», un libro en el que una maestra y sus alumnos reorganizan su clase entera.Lo mejor es el capítulo en el que descubren que el confort de un aula no depende de las sillas, sino de cómo se tratan.Lo recomiendo para leerlo en voz alta: da ganas de hablar de cómo nos portamos nosotros.",
+  "img_contexto": "6EP_U8_CONFORT_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U8_CONFORT_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U8_CONFORT_tr2.webp"
+   }
+  ],
+  "definicion": "El confort es la comodidad y el bienestar que hacen agradable estar en un lugar o hacer algo.",
+  "sinonimos": [
+   {
+    "texto": "Comodidad",
+    "img": null
+   },
+   {
+    "texto": "Bienestar",
+    "img": null
+   },
+   {
+    "texto": "Holgura",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Incomodidad",
+    "img": null
+   },
+   {
+    "texto": "Malestar",
+    "img": null
+   },
+   {
+    "texto": "Molestia",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Una clase ordenada da más confort que una llena de ruido.",
+   "Cambiamos las mesas de sitio para ganar confort.",
+   "El confort del aula depende también de cómo nos hablamos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "LLUVIOSO",
+  "tipo": "B",
+  "contexto": "—Marta, llevas veinte años midiendo la lluvia del pueblo. ¿Cómo ha ido este otoño?—Ha sido el otoño más lluvioso desde que tengo el pluviómetro: 310 litros en tres meses.—¿Y eso es bueno?—Depende de cuándo caiga. Un día lluvioso en octubre vale oro; en junio, estropea la cosecha.",
+  "img_contexto": "6EP_U9_LLUVIOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Después de un día lluvioso, los charcos son lo mejor.",
+    "img": "6EP_U9_LLUVIOSO_tr1.webp"
+   },
+   {
+    "texto": "La selva es la zona más lluviosa del planeta.",
+    "img": "6EP_U9_LLUVIOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Lluvioso significa que tiene mucha lluvia o que la trae: un día, un mes o un lugar en el que llueve a menudo.",
+  "sinonimos": [
+   {
+    "texto": "Húmedo",
+    "img": null
+   },
+   {
+    "texto": "Pluvioso",
+    "img": null
+   },
+   {
+    "texto": "Tormentoso",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Seco",
+    "img": null
+   },
+   {
+    "texto": "Soleado",
+    "img": null
+   },
+   {
+    "texto": "Árido",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El fin de semana viene lluvioso y la excursión se aplaza.",
+   "Galicia tiene un clima mucho más lluvioso que Almería.",
+   "En un recreo lluvioso nos quedamos jugando dentro del aula."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "VENTOSO",
+  "tipo": "B",
+  "contexto": "—Hugo, trabajas en el parque eólico de la sierra. ¿Qué día es bueno para vosotros?—Uno ventoso, pero no demasiado: con viento flojo las palas no giran y con temporal hay que pararlas.—¿Cuántos días ventosos tenéis al año?—Aquí arriba, casi doscientos. Por eso los molinos están en esta loma y no en el valle.",
+  "img_contexto": "6EP_U9_VENTOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U9_VENTOSO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U9_VENTOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Ventoso significa que hace mucho viento o que está muy expuesto a él.",
+  "sinonimos": [
+   {
+    "texto": "Airoso",
+    "img": null
+   },
+   {
+    "texto": "Borrascoso",
+    "img": null
+   },
+   {
+    "texto": "Racheado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Calmado",
+    "img": null
+   },
+   {
+    "texto": "Apacible",
+    "img": null
+   },
+   {
+    "texto": "Resguardado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El día amaneció ventoso y el mar se llenó de olas.",
+   "Pusieron el parque eólico en la zona más ventosa de la comarca.",
+   "En un patio ventoso cuesta mucho jugar al bádminton."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "LUMÍNICO",
+  "tipo": "B",
+  "contexto": "—Nuria, eres fotógrafa de paisaje. ¿Por qué madrugas tanto?—Por el ambiente lumínico de la primera hora: la luz entra de lado y lo dibuja todo.—¿Y a mediodía no se puede?—A mediodía el exceso lumínico aplana las sombras y las fotos salen sin relieve.",
+  "img_contexto": "6EP_U9_LUMINICO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U9_LUMINICO_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U9_LUMINICO_tr2.webp"
+   }
+  ],
+  "definicion": "Lumínico significa que tiene que ver con la luz: con la que hay, con la que falta o con la que produce algo.",
+  "sinonimos": [
+   {
+    "texto": "Luminoso",
+    "img": null
+   },
+   {
+    "texto": "Brillante",
+    "img": null
+   },
+   {
+    "texto": "Radiante",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Oscuro",
+    "img": null
+   },
+   {
+    "texto": "Sombrío",
+    "img": null
+   },
+   {
+    "texto": "Opaco",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El teatro estrenó un espectáculo lumínico para las fiestas.",
+   "El alumbrado nuevo ha reducido la contaminación lumínica del barrio.",
+   "El efecto lumínico del amanecer dura solo unos minutos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "CORROBORAR",
+  "tipo": "B",
+  "contexto": "CRÍTICA · Mar de DentroVolvimos por segunda vez para corroborar lo que escribimos en marzo: que aquí se come el mejor arroz del barrio.Pedimos el mismo plato, en la misma mesa, y el arroz salió otra vez suelto y con sabor a mar.Una visita da una opinión; dos visitas la corroboran.",
+  "img_contexto": "6EP_U10_CORROBORAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "La radiografía corroboró lo que el médico sospechaba.",
+    "img": "6EP_U10_CORROBORAR_tr1.webp"
+   },
+   {
+    "texto": "El árbitro corroboró el gol repasando la jugada en el VAR.",
+    "img": "6EP_U10_CORROBORAR_tr2.webp"
+   }
+  ],
+  "definicion": "Corroborar significa confirmar que algo que ya se decía es verdad, aportando una prueba nueva que lo apoya.",
+  "sinonimos": [
+   {
+    "texto": "Confirmar",
+    "img": null
+   },
+   {
+    "texto": "Ratificar",
+    "img": null
+   },
+   {
+    "texto": "Verificar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desmentir",
+    "img": null
+   },
+   {
+    "texto": "Refutar",
+    "img": null
+   },
+   {
+    "texto": "Negar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Las fotos del satélite corroboran que el glaciar ha perdido hielo.",
+   "Mi hermana corroboró mi versión de lo que pasó en el patio.",
+   "Un solo testigo no basta: hace falta alguien que lo corrobore."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "ASEVERAR",
+  "tipo": "B",
+  "contexto": "CRÍTICA · La Mesa LargaLa carta asevera que la pasta se hace cada mañana en la casa, y eso había que comprobarlo.Nos dejaron asomarnos a la cocina: allí estaba la máquina y la harina todavía en el mármol.Cuando un restaurante asevera algo tan concreto, queda obligado a cumplirlo.",
+  "img_contexto": "6EP_U10_ASEVERAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U10_ASEVERAR_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U10_ASEVERAR_tr2.webp"
+   }
+  ],
+  "definicion": "Aseverar significa afirmar algo con seguridad, dándolo por cierto delante de quien escucha.",
+  "sinonimos": [
+   {
+    "texto": "Afirmar",
+    "img": null
+   },
+   {
+    "texto": "Asegurar",
+    "img": null
+   },
+   {
+    "texto": "Declarar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Negar",
+    "img": null
+   },
+   {
+    "texto": "Dudar",
+    "img": null
+   },
+   {
+    "texto": "Desmentir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El entrenador aseveró que el equipo jugaría con tres delanteros.",
+   "No asevero nada: solo cuento lo que vi con mis ojos.",
+   "La noticia aseveraba un dato falso y al día siguiente tuvo que rectificar."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "6EP",
+  "curso_nombre": "6º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "SOSTENER",
+  "tipo": "B",
+  "contexto": "CRÍTICA · El PescadorEl dueño sostiene que su menú cambia cada día según lo que traiga la lonja.Hemos venido tres jueves seguidos y la pizarra no repitió ni una sola vez el segundo plato.Sostener eso durante doce años, y que se note en la pizarra, tiene mucho mérito.",
+  "img_contexto": "6EP_U10_SOSTENER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "",
+    "img": "6EP_U10_SOSTENER_tr1.webp"
+   },
+   {
+    "texto": "",
+    "img": "6EP_U10_SOSTENER_tr2.webp"
+   }
+  ],
+  "definicion": "Sostener significa dos cosas: aguantar algo para que no se caiga, y mantener una opinión defendiéndola con razones.",
+  "sinonimos": [
+   {
+    "texto": "Mantener",
+    "img": null
+   },
+   {
+    "texto": "Sujetar",
+    "img": null
+   },
+   {
+    "texto": "Defender",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Abandonar",
+    "img": null
+   },
+   {
+    "texto": "Retractarse",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Cuatro vigas de madera sostienen el techo del almacén.",
+   "Sostengo que la mejor hora para estudiar es la primera de la mañana.",
+   "El abogado sostuvo su argumento hasta el final del juicio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ }
+]
