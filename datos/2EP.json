@@ -1,0 +1,1899 @@
+[
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "archivo": "1 dia VENTILAR.pptx",
+  "palabra": "VENTILAR",
+  "tipo": "C",
+  "titulo_texto": "El globo viajero",
+  "contexto": "Había una vez un globo rojo que vivía en una tienda llena de juguetes. Cada mañana, el dueño abría las ventanas para ventilar la tienda y dejar entrar aire fresco. Un día, el viento empujó al globo hacia la calle. Lo llevó muy lejos, sobre los tejados y los árboles. El globo tenía miedo, pero también sentía curiosidad por conocer el mundo. Finalmente, el globo cayó suavemente en el jardín de una niña. Ella lo recogió con alegría y lo llevó a su casa para siempre.",
+  "img_contexto": null,
+  "fonemas": [
+   "BV",
+   "E",
+   "N",
+   "T",
+   "I",
+   "L",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U1_VENTILAR_fon1.webp",
+   "2EP_U1_VENTILAR_fon2.webp",
+   "2EP_U1_VENTILAR_fon3.webp",
+   "2EP_U1_VENTILAR_fon4.webp",
+   "2EP_U1_VENTILAR_fon5.webp",
+   "2EP_U1_VENTILAR_fon6.webp",
+   "2EP_U1_VENTILAR_fon7.webp",
+   "2EP_U1_VENTILAR_fon8.webp"
+  ],
+  "silabas": [
+   "VEN",
+   "TI",
+   "LAR"
+  ],
+  "definicion": "Renovar el aire de un lugar.",
+  "frase": "Hemos ventilado la habitación porque hacía mucho calor.",
+  "sinonimos": [
+   {
+    "texto": "airear",
+    "img": null
+   },
+   {
+    "texto": "refrescar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "sofocar",
+    "img": null
+   },
+   {
+    "texto": "cerrar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "archivo": "2 dia DECORAR.pptx",
+  "palabra": "DECORAR",
+  "tipo": "C",
+  "titulo_texto": "La fiesta sorpresa",
+  "contexto": "Había una vez una niña llamada Marta que guardaba papeles de colores debajo de su cama. Cada tarde, ella cogía las tijeras y el pegamento para decorar la puerta de su habitación. Un día, su abuela cumplía años y Marta compró muchos globos. Los colgó por todo el salón con flores de papel. La niña estaba cansada, pero también sentía mucha ilusión. Finalmente, la abuela abrió la puerta y se quedó sin palabras. Abrazó a su nieta y dijo que era el salón más bonito del mundo.",
+  "img_contexto": null,
+  "fonemas": [
+   "D",
+   "E",
+   "K",
+   "O",
+   "R",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U1_DECORAR_fon1.webp",
+   "2EP_U1_DECORAR_fon2.webp",
+   "2EP_U1_DECORAR_fon3.webp",
+   "2EP_U1_DECORAR_fon4.webp",
+   "2EP_U1_DECORAR_fon5.webp",
+   "2EP_U1_DECORAR_fon6.webp",
+   "2EP_U1_DECORAR_fon7.webp"
+  ],
+  "silabas": [
+   "DE",
+   "CO",
+   "RAR"
+  ],
+  "definicion": "Adornar un lugar con cosas bonitas.",
+  "frase": "Hemos decorado la clase con globos porque hoy es la fiesta de fin de curso.",
+  "sinonimos": [
+   {
+    "texto": "adornar",
+    "img": null
+   },
+   {
+    "texto": "engalanar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "afear",
+    "img": null
+   },
+   {
+    "texto": "estropear",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "archivo": "3 dia REFORMAR.pptx",
+  "palabra": "REFORMAR",
+  "tipo": "C",
+  "titulo_texto": "La casa vieja",
+  "contexto": "Había una vez una casa muy vieja al final de una calle estrecha. Cada verano, los vecinos se juntaban con brochas y martillos para reformar el tejado y las paredes. Un día, encontraron dentro un piano muy viejo y polvoriento. Lo limpiaron con cuidado y lo pusieron en el salón. Sonaba fatal, pero poco a poco fue sonando mucho mejor. Finalmente, la casa quedó preciosa y todos bailaron dentro. Los vecinos dijeron que nunca habían trabajado tan a gusto.",
+  "img_contexto": null,
+  "fonemas": [
+   "RR",
+   "E",
+   "F",
+   "O",
+   "R",
+   "M",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U1_REFORMAR_fon1.webp",
+   "2EP_U1_REFORMAR_fon2.webp",
+   "2EP_U1_REFORMAR_fon3.webp",
+   "2EP_U1_REFORMAR_fon4.webp",
+   "2EP_U1_REFORMAR_fon5.webp",
+   "2EP_U1_REFORMAR_fon6.webp",
+   "2EP_U1_REFORMAR_fon7.webp",
+   "2EP_U1_REFORMAR_fon8.webp"
+  ],
+  "silabas": [
+   "RE",
+   "FOR",
+   "MAR"
+  ],
+  "definicion": "Cambiar algo para dejarlo mejor.",
+  "frase": "Hemos reformado el patio porque los bancos estaban rotos.",
+  "sinonimos": [
+   {
+    "texto": "arreglar",
+    "img": null
+   },
+   {
+    "texto": "renovar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "estropear",
+    "img": null
+   },
+   {
+    "texto": "romper",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "archivo": "1 dia DESCENDER.pptx",
+  "palabra": "DESCENDER",
+  "tipo": "C",
+  "titulo_texto": "La cueva secreta",
+  "contexto": "Había una vez un niño llamado Bruno que vivía al lado de una cueva enorme. Cada domingo cogía su casco y su linterna para descender hasta el fondo con una cuerda larga. Un día, encontraron un mapa dibujado en la pared de piedra. Lo copiaron en un cuaderno con mucho cuidado. Bruno estaba asustado, pero también sentía mucha curiosidad. Finalmente, el mapa los llevó hasta una sala llena de cristales de colores. Los dos prometieron volver muy pronto.",
+  "img_contexto": null,
+  "fonemas": [
+   "D",
+   "E",
+   "S",
+   "CZ",
+   "E",
+   "N",
+   "D",
+   "E",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U2_DESCENDER_fon1.webp",
+   "2EP_U2_DESCENDER_fon2.webp",
+   "2EP_U2_DESCENDER_fon3.webp",
+   "2EP_U2_DESCENDER_fon4.webp",
+   "2EP_U2_DESCENDER_fon5.webp",
+   "2EP_U2_DESCENDER_fon6.webp",
+   "2EP_U2_DESCENDER_fon7.webp",
+   "2EP_U2_DESCENDER_fon8.webp",
+   "2EP_U2_DESCENDER_fon9.webp"
+  ],
+  "silabas": [
+   "DES",
+   "CEN",
+   "DER"
+  ],
+  "definicion": "Bajar de un sitio alto a otro más bajo.",
+  "frase": "Hemos descendido por la escalera porque estaba mojada.",
+  "sinonimos": [
+   {
+    "texto": "bajar",
+    "img": null
+   },
+   {
+    "texto": "descolgarse",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "subir",
+    "img": null
+   },
+   {
+    "texto": "ascender",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "archivo": "2 dia ASCENDER.pptx",
+  "palabra": "ASCENDER",
+  "tipo": "C",
+  "titulo_texto": "La montaña de Nuria",
+  "contexto": "Había una vez una niña llamada Nuria que soñaba con tocar las nubes. Cada sábado se ponía las botas y la mochila para ascender por el camino de piedra de la montaña. Un día, encontró en la cima una campana de metal muy antigua. La tocó tres veces y el sonido llegó hasta el pueblo. Nuria estaba cansada, pero muy contenta. Finalmente, sus vecinos subieron a buscarla con una merienda. Todos miraron el valle desde arriba.",
+  "img_contexto": null,
+  "fonemas": [
+   "A",
+   "S",
+   "CZ",
+   "E",
+   "N",
+   "D",
+   "E",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U2_ASCENDER_fon1.webp",
+   "2EP_U2_ASCENDER_fon2.webp",
+   "2EP_U2_ASCENDER_fon3.webp",
+   "2EP_U2_ASCENDER_fon4.webp",
+   "2EP_U2_ASCENDER_fon5.webp",
+   "2EP_U2_ASCENDER_fon6.webp",
+   "2EP_U2_ASCENDER_fon7.webp",
+   "2EP_U2_ASCENDER_fon8.webp"
+  ],
+  "silabas": [
+   "AS",
+   "CEN",
+   "DER"
+  ],
+  "definicion": "Subir de un sitio bajo a otro más alto.",
+  "frase": "Hemos ascendido hasta la cima porque queríamos ver el mar.",
+  "sinonimos": [
+   {
+    "texto": "subir",
+    "img": null
+   },
+   {
+    "texto": "trepar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "bajar",
+    "img": null
+   },
+   {
+    "texto": "descender",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "archivo": "3 dia NAVEGAR.pptx",
+  "palabra": "NAVEGAR",
+  "tipo": "C",
+  "titulo_texto": "El barco de papel",
+  "contexto": "Había una vez un barco de papel que vivía en el bolsillo de un pescador. Cada mañana, el hombre lo dejaba en el agua del puerto para navegar entre las barcas grandes del muelle. Un día, una ola empujó al barco hasta el faro viejo de la playa. Lo rodeó tres veces sin hundirse. El barco tenía miedo, pero también sentía curiosidad por el mar abierto. Finalmente, una gaviota lo llevó de vuelta al puerto. El pescador lo secó al sol y lo guardó en su bolsillo.",
+  "img_contexto": null,
+  "fonemas": [
+   "N",
+   "A",
+   "BV",
+   "E",
+   "GU",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U2_NAVEGAR_fon1.webp",
+   "2EP_U2_NAVEGAR_fon2.webp",
+   "2EP_U2_NAVEGAR_fon3.webp",
+   "2EP_U2_NAVEGAR_fon4.webp",
+   "2EP_U2_NAVEGAR_fon5.webp",
+   "2EP_U2_NAVEGAR_fon6.webp",
+   "2EP_U2_NAVEGAR_fon7.webp"
+  ],
+  "silabas": [
+   "NA",
+   "VE",
+   "GAR"
+  ],
+  "definicion": "Viajar por el agua en un barco.",
+  "frase": "Hemos navegado por el río porque hacía buen tiempo.",
+  "sinonimos": [
+   {
+    "texto": "viajar",
+    "img": null
+   },
+   {
+    "texto": "surcar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "anclar",
+    "img": null
+   },
+   {
+    "texto": "atracar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "archivo": "1 dia INVITAR.pptx",
+  "palabra": "INVITAR",
+  "tipo": "C",
+  "titulo_texto": "La fiesta de Mateo",
+  "contexto": "Había una vez un niño llamado Mateo que acababa de llegar a un pueblo pequeño. El sábado cumplía siete años y quiso invitar a toda su clase a merendar en su casa. Un día, escribió unas tarjetas de colores con globos dibujados. Las repartió en el patio, una a una, sin olvidar a nadie. Mateo esperó toda la tarde sentado junto a la ventana. Finalmente, el sábado sonó el timbre muchas veces y la casa se llenó de risas, de regalos y de amigos nuevos.",
+  "img_contexto": null,
+  "fonemas": [
+   "I",
+   "N",
+   "BV",
+   "I",
+   "T",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U3_INVITAR_fon1.webp",
+   "2EP_U3_INVITAR_fon2.webp",
+   "2EP_U3_INVITAR_fon3.webp",
+   "2EP_U3_INVITAR_fon4.webp",
+   "2EP_U3_INVITAR_fon5.webp",
+   "2EP_U3_INVITAR_fon6.webp",
+   "2EP_U3_INVITAR_fon7.webp"
+  ],
+  "silabas": [
+   "IN",
+   "VI",
+   "TAR"
+  ],
+  "definicion": "Pedir a alguien que venga a una fiesta o a un sitio.",
+  "frase": "Hemos invitado a los abuelos porque hoy es mi cumpleaños.",
+  "sinonimos": [
+   {
+    "texto": "llamar",
+    "img": null
+   },
+   {
+    "texto": "convidar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "echar",
+    "img": null
+   },
+   {
+    "texto": "rechazar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "archivo": "2 dia CELEBRAR.pptx",
+  "palabra": "CELEBRAR",
+  "tipo": "C",
+  "titulo_texto": "La fiesta del huerto",
+  "contexto": "Había una vez una niña llamada Sara que cuidaba el huerto de la escuela. En primavera recogieron cien tomates y toda la clase quiso celebrar aquella cosecha tan buena. Un día, la maestra sacó al patio una mesa larga de madera. La cubrieron con un mantel de cuadros y pusieron pan, tomate y aceite. Sara miraba la puerta cada dos minutos. Finalmente, llegaron los abuelos con una guitarra y todos merendaron juntos hasta que el sol se escondió.",
+  "img_contexto": null,
+  "fonemas": [
+   "CZ",
+   "E",
+   "L",
+   "E",
+   "BV",
+   "R",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U3_CELEBRAR_fon1.webp",
+   "2EP_U3_CELEBRAR_fon2.webp",
+   "2EP_U3_CELEBRAR_fon3.webp",
+   "2EP_U3_CELEBRAR_fon4.webp",
+   "2EP_U3_CELEBRAR_fon5.webp",
+   "2EP_U3_CELEBRAR_fon6.webp",
+   "2EP_U3_CELEBRAR_fon7.webp",
+   "2EP_U3_CELEBRAR_fon8.webp"
+  ],
+  "silabas": [
+   "CE",
+   "LE",
+   "BRAR"
+  ],
+  "definicion": "Hacer una fiesta por algo alegre que ha pasado.",
+  "frase": "Hemos celebrado la cosecha porque ha salido muy bien.",
+  "sinonimos": [
+   {
+    "texto": "festejar",
+    "img": null
+   },
+   {
+    "texto": "conmemorar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "olvidar",
+    "img": null
+   },
+   {
+    "texto": "ignorar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "archivo": "3 dia CONVERSAR.pptx",
+  "palabra": "CONVERSAR",
+  "tipo": "C",
+  "titulo_texto": "El banco del parque",
+  "contexto": "Había una vez una abuela llamada Rosa que iba cada tarde al banco del parque. Su nieto Hugo la esperaba allí con dos bocadillos para conversar un buen rato con ella. Un día, Rosa llevó un cuaderno viejo lleno de historias de cuando era pequeña. Lo abrieron por la mitad y leyeron en voz alta hasta el final. Hugo no miró el reloj ni una vez. Finalmente, los niños del parque se acercaron al banco y se sentaron en el suelo a escuchar aquellas historias.",
+  "img_contexto": null,
+  "fonemas": [
+   "K",
+   "O",
+   "N",
+   "BV",
+   "E",
+   "R",
+   "S",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U3_CONVERSAR_fon1.webp",
+   "2EP_U3_CONVERSAR_fon2.webp",
+   "2EP_U3_CONVERSAR_fon3.webp",
+   "2EP_U3_CONVERSAR_fon4.webp",
+   "2EP_U3_CONVERSAR_fon5.webp",
+   "2EP_U3_CONVERSAR_fon6.webp",
+   "2EP_U3_CONVERSAR_fon7.webp",
+   "2EP_U3_CONVERSAR_fon8.webp",
+   "2EP_U3_CONVERSAR_fon9.webp"
+  ],
+  "silabas": [
+   "CON",
+   "VER",
+   "SAR"
+  ],
+  "definicion": "Hablar con otra persona sobre algún tema.",
+  "frase": "Hemos conversado en el banco porque teníamos tiempo.",
+  "sinonimos": [
+   {
+    "texto": "charlar",
+    "img": null
+   },
+   {
+    "texto": "dialogar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "callar",
+    "img": null
+   },
+   {
+    "texto": "enmudecer",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "archivo": "1 dia CONTRATAR.pptx",
+  "palabra": "CONTRATAR",
+  "tipo": "C",
+  "titulo_texto": "La panadería de Lola",
+  "contexto": "Había una vez una panadera llamada Lola que no podía con tanto trabajo. La cola llegaba hasta la esquina, así que decidió contratar a un ayudante para el horno de leña. Un día, llegó Pablo con un delantal blanco y muchas ganas. Lo ató fuerte y amasó con ella hasta el mediodía. Allí, entre sacos de harina, aprendió muy deprisa a hacer pan y bollos. Finalmente, la cola desapareció y él volvió a casa con la primera barra de pan que hizo solo, todavía caliente.",
+  "img_contexto": null,
+  "fonemas": [
+   "K",
+   "O",
+   "N",
+   "T",
+   "R",
+   "A",
+   "T",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U4_CONTRATAR_fon1.webp",
+   "2EP_U4_CONTRATAR_fon2.webp",
+   "2EP_U4_CONTRATAR_fon3.webp",
+   "2EP_U4_CONTRATAR_fon4.webp",
+   "2EP_U4_CONTRATAR_fon5.webp",
+   "2EP_U4_CONTRATAR_fon6.webp",
+   "2EP_U4_CONTRATAR_fon7.webp",
+   "2EP_U4_CONTRATAR_fon8.webp",
+   "2EP_U4_CONTRATAR_fon9.webp"
+  ],
+  "silabas": [
+   "CON",
+   "TRA",
+   "TAR"
+  ],
+  "definicion": "Dar un trabajo a alguien a cambio de dinero.",
+  "frase": "Hemos contratado a un payaso porque hay una fiesta.",
+  "sinonimos": [
+   {
+    "texto": "emplear",
+    "img": null
+   },
+   {
+    "texto": "coger",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "despedir",
+    "img": null
+   },
+   {
+    "texto": "echar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "archivo": "2 dia ENSEÑAR.pptx",
+  "palabra": "ENSEÑAR",
+  "tipo": "C",
+  "titulo_texto": "Leo y la bici roja",
+  "contexto": "Había una vez un niño llamado Leo que ya sabía montar en bici sin ruedines. Su hermana Nora lo miraba cada tarde desde la puerta y Leo decidió enseñar a Nora aquel mismo verano. Un día, sacó al parque una bicicleta pequeña y roja. La sujetó por el sillín mientras Nora pedaleaba despacio. Se cayó dos veces, pero se limpió las rodillas y volvió a subir. Finalmente, Leo soltó el sillín sin decir nada y Nora cruzó sola todo el parque, riendo y tocando el timbre sin parar.",
+  "img_contexto": null,
+  "fonemas": [
+   "E",
+   "N",
+   "S",
+   "E",
+   "Ñ",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U4_ENSENAR_fon1.webp",
+   "2EP_U4_ENSENAR_fon2.webp",
+   "2EP_U4_ENSENAR_fon3.webp",
+   "2EP_U4_ENSENAR_fon4.webp",
+   "2EP_U4_ENSENAR_fon5.webp",
+   "2EP_U4_ENSENAR_fon6.webp",
+   "2EP_U4_ENSENAR_fon7.webp"
+  ],
+  "silabas": [
+   "EN",
+   "SE",
+   "ÑAR"
+  ],
+  "definicion": "Explicar a alguien cómo se hace algo para que lo aprenda.",
+  "frase": "Le hemos enseñado a nadar porque le daba miedo el agua.",
+  "sinonimos": [
+   {
+    "texto": "explicar",
+    "img": null
+   },
+   {
+    "texto": "instruir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "aprender",
+    "img": null
+   },
+   {
+    "texto": "ocultar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "archivo": "3 dia PILOTAR.pptx",
+  "palabra": "PILOTAR",
+  "tipo": "C",
+  "titulo_texto": "El primer vuelo de Elena",
+  "contexto": "Había una vez una niña llamada Elena que miraba los aviones desde su terraza. Desde pequeña soñaba con pilotar uno grande y volar muy alto, por encima de todas las nubes. Un día, ya mayor, subió a la cabina con su maleta negra. La guardó junto al asiento, se abrochó bien y habló un momento por los cascos. Los pasajeros ya esperaban sentados. Finalmente, el avión despegó y, al aterrizar, su familia la esperaba con un cartel enorme y un ramo de flores.",
+  "img_contexto": null,
+  "fonemas": [
+   "P",
+   "I",
+   "L",
+   "O",
+   "T",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U4_PILOTAR_fon1.webp",
+   "2EP_U4_PILOTAR_fon2.webp",
+   "2EP_U4_PILOTAR_fon3.webp",
+   "2EP_U4_PILOTAR_fon4.webp",
+   "2EP_U4_PILOTAR_fon5.webp",
+   "2EP_U4_PILOTAR_fon6.webp",
+   "2EP_U4_PILOTAR_fon7.webp"
+  ],
+  "silabas": [
+   "PI",
+   "LO",
+   "TAR"
+  ],
+  "definicion": "Conducir un avión, un barco o un coche de carreras.",
+  "frase": "Hemos pilotado un barco porque nos dejó el capitán.",
+  "sinonimos": [
+   {
+    "texto": "conducir",
+    "img": null
+   },
+   {
+    "texto": "manejar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "ir de pasajero",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "archivo": "1 dia BATIR.pptx",
+  "palabra": "BATIR",
+  "tipo": "C",
+  "titulo_texto": "La tortilla del abuelo",
+  "contexto": "Había una vez un abuelo llamado Andrés que hacía la mejor tortilla del barrio. Cada domingo, su nieta Carla le ayudaba a batir los huevos en un cuenco grande de barro. Un día, Carla encontró en el cajón unas varillas de metal. Las movió tan rápido que el cuenco bailaba sobre la mesa. Él se reía junto al fuego mientras pelaba las patatas. Finalmente, sacaron la tortilla al patio y allí no quedó ni una miga: hasta los vecinos se asomaron a probarla.",
+  "img_contexto": null,
+  "fonemas": [
+   "BV",
+   "A",
+   "T",
+   "I",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U5_BATIR_fon1.webp",
+   "2EP_U5_BATIR_fon2.webp",
+   "2EP_U5_BATIR_fon3.webp",
+   "2EP_U5_BATIR_fon4.webp",
+   "2EP_U5_BATIR_fon5.webp"
+  ],
+  "silabas": [
+   "BA",
+   "TIR"
+  ],
+  "definicion": "Mover algo muy deprisa para mezclarlo bien.",
+  "frase": "Hemos batido los huevos porque vamos a hacer tortilla.",
+  "sinonimos": [
+   {
+    "texto": "mezclar",
+    "img": null
+   },
+   {
+    "texto": "remover",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "dejar quieto",
+    "img": null
+   },
+   {
+    "texto": "reposar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "archivo": "2 dia ENLATAR.pptx",
+  "palabra": "ENLATAR",
+  "tipo": "C",
+  "titulo_texto": "La fábrica del puerto",
+  "contexto": "Había una vez una fábrica junto al puerto donde trabajaba Inés. Cada mañana los barcos traían atún fresco y ella ayudaba a enlatar el pescado para venderlo. Un día, llegó un barco lleno hasta arriba de peces. Lo descargaron entre todos antes del mediodía. Inés trabajó muy deprisa y aquel día no paró ni un momento para comer. Finalmente, las latas viajaron en camiones a tiendas muy lejanas y el atún llegó perfecto, como recién pescado.",
+  "img_contexto": null,
+  "fonemas": [
+   "E",
+   "N",
+   "L",
+   "A",
+   "T",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U5_ENLATAR_fon1.webp",
+   "2EP_U5_ENLATAR_fon2.webp",
+   "2EP_U5_ENLATAR_fon3.webp",
+   "2EP_U5_ENLATAR_fon4.webp",
+   "2EP_U5_ENLATAR_fon5.webp",
+   "2EP_U5_ENLATAR_fon6.webp",
+   "2EP_U5_ENLATAR_fon7.webp"
+  ],
+  "silabas": [
+   "EN",
+   "LA",
+   "TAR"
+  ],
+  "definicion": "Meter comida en latas para que dure mucho tiempo.",
+  "frase": "Hemos enlatado los tomates porque había demasiados.",
+  "sinonimos": [
+   {
+    "texto": "envasar",
+    "img": null
+   },
+   {
+    "texto": "conservar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "abrir",
+    "img": null
+   },
+   {
+    "texto": "sacar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "archivo": "3 dia SABOREAR.pptx",
+  "palabra": "SABOREAR",
+  "tipo": "C",
+  "titulo_texto": "El helado de Bruno",
+  "contexto": "Había una vez un niño llamado Bruno que esperaba todo el año la feria del pueblo. Allí vendían el helado más rico del mundo y él quería saborear cada bocado sin prisa. Un día, por fin compró un cucurucho de fresa. Lo lamió muy despacio, con los ojos cerrados, sentado a la sombra. Al rato tenía la camiseta llena de manchas rosas y pegajosas. Finalmente, al llegar a casa, su madre se rio y dijo que la camiseta necesitaba un buen baño con mucho jabón.",
+  "img_contexto": null,
+  "fonemas": [
+   "S",
+   "A",
+   "BV",
+   "O",
+   "R",
+   "E",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U5_SABOREAR_fon1.webp",
+   "2EP_U5_SABOREAR_fon2.webp",
+   "2EP_U5_SABOREAR_fon3.webp",
+   "2EP_U5_SABOREAR_fon4.webp",
+   "2EP_U5_SABOREAR_fon5.webp",
+   "2EP_U5_SABOREAR_fon6.webp",
+   "2EP_U5_SABOREAR_fon7.webp",
+   "2EP_U5_SABOREAR_fon8.webp"
+  ],
+  "silabas": [
+   "SA",
+   "BO",
+   "RE",
+   "AR"
+  ],
+  "definicion": "Comer o beber despacio para disfrutar del sabor.",
+  "frase": "Hemos saboreado el chocolate porque estaba buenísimo.",
+  "sinonimos": [
+   {
+    "texto": "paladear",
+    "img": null
+   },
+   {
+    "texto": "degustar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "engullir",
+    "img": null
+   },
+   {
+    "texto": "tragar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "archivo": "1 dia SIMETRICO.pptx",
+  "palabra": "SIMÉTRICO",
+  "tipo": "C",
+  "titulo_texto": "La mariposa del mural",
+  "contexto": "Había una vez una niña llamada Olivia que preparaba el mural de la clase con Marc. La maestra les pidió una mariposa con las dos alas iguales: un dibujo simétrico de verdad. Un día, Olivia encontró en el armario un espejo pequeño. Lo apoyó de pie sobre media mariposa y vio la otra mitad completa. Marc se quedó quieto, con el lápiz en el aire. Finalmente, colgaron el mural en el pasillo largo y allí se paró a mirarlo hasta la clase de los mayores.",
+  "img_contexto": null,
+  "fonemas": [
+   "S",
+   "I",
+   "M",
+   "E",
+   "T",
+   "R",
+   "I",
+   "K",
+   "O"
+  ],
+  "fonemas_img": [
+   "2EP_U6_SIMETRICO_fon1.webp",
+   "2EP_U6_SIMETRICO_fon2.webp",
+   "2EP_U6_SIMETRICO_fon3.webp",
+   "2EP_U6_SIMETRICO_fon4.webp",
+   "2EP_U6_SIMETRICO_fon5.webp",
+   "2EP_U6_SIMETRICO_fon6.webp",
+   "2EP_U6_SIMETRICO_fon7.webp",
+   "2EP_U6_SIMETRICO_fon8.webp",
+   "2EP_U6_SIMETRICO_fon9.webp"
+  ],
+  "silabas": [
+   "SI",
+   "MÉ",
+   "TRI",
+   "CO"
+  ],
+  "definicion": "Que tiene las dos mitades exactamente iguales.",
+  "frase": "La mariposa es simétrica porque sus dos alas son iguales.",
+  "sinonimos": [
+   {
+    "texto": "igualado",
+    "img": null
+   },
+   {
+    "texto": "equilibrado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "desigual",
+    "img": null
+   },
+   {
+    "texto": "torcido",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "archivo": "2 dia INVERSO.pptx",
+  "palabra": "INVERSO",
+  "tipo": "C",
+  "titulo_texto": "El número de Hugo",
+  "contexto": "Había una vez un niño llamado Hugo que jugaba en el equipo del colegio. Su madre le cosió en la espalda de la camiseta un número bien grande, del tamaño de un plato. Un día, Hugo se colocó delante del espejo del pasillo. Lo miró de frente y vio su número en orden inverso, como si fuera otro. Hugo se pasó un buen rato girando la cabeza. Finalmente, su madre le hizo una foto por detrás y Hugo vio su número tal y como lo veía todo el campo.",
+  "img_contexto": null,
+  "fonemas": [
+   "I",
+   "N",
+   "BV",
+   "E",
+   "R",
+   "S",
+   "O"
+  ],
+  "fonemas_img": [
+   "2EP_U6_INVERSO_fon1.webp",
+   "2EP_U6_INVERSO_fon2.webp",
+   "2EP_U6_INVERSO_fon3.webp",
+   "2EP_U6_INVERSO_fon4.webp",
+   "2EP_U6_INVERSO_fon5.webp",
+   "2EP_U6_INVERSO_fon6.webp",
+   "2EP_U6_INVERSO_fon7.webp"
+  ],
+  "silabas": [
+   "IN",
+   "VER",
+   "SO"
+  ],
+  "definicion": "Que está al revés, en el orden contrario.",
+  "frase": "El número se ve inverso porque lo miramos en el espejo.",
+  "sinonimos": [
+   {
+    "texto": "contrario",
+    "img": null
+   },
+   {
+    "texto": "opuesto",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "igual",
+    "img": null
+   },
+   {
+    "texto": "derecho",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "archivo": "3 dia CENTRAL.pptx",
+  "palabra": "CENTRAL",
+  "tipo": "C",
+  "titulo_texto": "La fiesta de la plaza",
+  "contexto": "Había una vez un pueblo pequeño con una plaza central donde la gente se juntaba cada tarde. En el medio había una fuente antigua de piedra gris y un banco de madera. Un día, los vecinos prepararon la fiesta. Clara llegó con una caja pesada y la dejó en el banco. Dentro traía bombillas de colores para colgarlas de lado a lado de la plaza. Finalmente, cuando se hizo de noche, la plaza se llenó de luz y de música, y nadie se fue a casa.",
+  "img_contexto": null,
+  "fonemas": [
+   "CZ",
+   "E",
+   "N",
+   "T",
+   "R",
+   "A",
+   "L"
+  ],
+  "fonemas_img": [
+   "2EP_U6_CENTRAL_fon1.webp",
+   "2EP_U6_CENTRAL_fon2.webp",
+   "2EP_U6_CENTRAL_fon3.webp",
+   "2EP_U6_CENTRAL_fon4.webp",
+   "2EP_U6_CENTRAL_fon5.webp",
+   "2EP_U6_CENTRAL_fon6.webp",
+   "2EP_U6_CENTRAL_fon7.webp"
+  ],
+  "silabas": [
+   "CEN",
+   "TRAL"
+  ],
+  "definicion": "Que está en el centro de algo.",
+  "frase": "La plaza es central porque está en medio del pueblo.",
+  "sinonimos": [
+   {
+    "texto": "del medio",
+    "img": null
+   },
+   {
+    "texto": "céntrico",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "lateral",
+    "img": null
+   },
+   {
+    "texto": "apartado",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "archivo": "1 dia BREVE.pptx",
+  "palabra": "BREVE",
+  "tipo": "C",
+  "titulo_texto": "La visita del bombero",
+  "contexto": "Había una vez una niña llamada Nora que esperaba la visita del bombero desde el lunes. Su clase había preparado un cartel enorme y una lista con catorce preguntas. Después, el bombero llegó con un casco muy pesado. Lo dejó sobre la mesa y Nora lo levantó con las dos manos, pero la visita fue tan breve que se quedó con media lista sin leer. Al final, prometió volver en mayo, y allí lo esperan todavía con el cartel colgado en la pared.",
+  "img_contexto": null,
+  "fonemas": [
+   "BV",
+   "R",
+   "E",
+   "BV",
+   "E"
+  ],
+  "fonemas_img": [
+   "2EP_U7_BREVE_fon1.webp",
+   "2EP_U7_BREVE_fon2.webp",
+   "2EP_U7_BREVE_fon3.webp",
+   "2EP_U7_BREVE_fon4.webp",
+   "2EP_U7_BREVE_fon5.webp"
+  ],
+  "silabas": [
+   "BRE",
+   "VE"
+  ],
+  "definicion": "Que dura muy poco tiempo.",
+  "frase": "La visita fue breve porque el bombero tenía mucha prisa.",
+  "sinonimos": [
+   {
+    "texto": "corto",
+    "img": null
+   },
+   {
+    "texto": "rápido",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "largo",
+    "img": null
+   },
+   {
+    "texto": "eterno",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "archivo": "2 dia ENTERO.pptx",
+  "palabra": "ENTERO",
+  "tipo": "C",
+  "titulo_texto": "El puzle de Dani",
+  "contexto": "Había una vez un niño llamado Dani que guardaba un puzle de mil piezas en el armario. Nunca conseguía terminarlo, porque siempre acababa faltándole alguna pieza. Entonces, su abuela trajo una alfombra grande. La puso debajo de la mesa y Dani montó allí el puzle. Esta vez salió entero, sin ningún hueco ni una sola pieza suelta. Por último, lo pegaron en un cartón y la abuela lo colgó en el pasillo, al lado de la foto de la boda.",
+  "img_contexto": null,
+  "fonemas": [
+   "E",
+   "N",
+   "T",
+   "E",
+   "R",
+   "O"
+  ],
+  "fonemas_img": [
+   "2EP_U7_ENTERO_fon1.webp",
+   "2EP_U7_ENTERO_fon2.webp",
+   "2EP_U7_ENTERO_fon3.webp",
+   "2EP_U7_ENTERO_fon4.webp",
+   "2EP_U7_ENTERO_fon5.webp",
+   "2EP_U7_ENTERO_fon6.webp"
+  ],
+  "silabas": [
+   "EN",
+   "TE",
+   "RO"
+  ],
+  "definicion": "Completo, sin que le falte ningún trozo.",
+  "frase": "El puzle quedó entero porque no se perdió ninguna pieza.",
+  "sinonimos": [
+   {
+    "texto": "completo",
+    "img": null
+   },
+   {
+    "texto": "intacto",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "roto",
+    "img": null
+   },
+   {
+    "texto": "incompleto",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "archivo": "3 dia EPOCA.pptx",
+  "palabra": "ÉPOCA",
+  "tipo": "C",
+  "titulo_texto": "El museo del pueblo",
+  "contexto": "Había una vez un pueblo con un museo muy pequeño, al lado de la panadería. Dentro guardaban cosas de la época de los bisabuelos: una plancha de hierro y un reloj de cuerda. Luego, la maestra llevó a la clase a verlo un martes. Marta se paró delante de una foto marrón y la miró un rato largo, aunque en ella nadie salía sonriendo a la cámara. Finalmente, el guía les dejó tocar la plancha y pesaba tanto que Marta la soltó enseguida.",
+  "img_contexto": null,
+  "fonemas": [
+   "E",
+   "P",
+   "O",
+   "K",
+   "A"
+  ],
+  "fonemas_img": [
+   "2EP_U7_EPOCA_fon1.webp",
+   "2EP_U7_EPOCA_fon2.webp",
+   "2EP_U7_EPOCA_fon3.webp",
+   "2EP_U7_EPOCA_fon4.webp",
+   "2EP_U7_EPOCA_fon5.webp"
+  ],
+  "silabas": [
+   "É",
+   "PO",
+   "CA"
+  ],
+  "definicion": "Un tiempo largo de la historia.",
+  "frase": "En esa época no había móviles porque no existían.",
+  "sinonimos": [
+   {
+    "texto": "tiempo",
+    "img": null
+   },
+   {
+    "texto": "temporada",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "instante",
+    "img": null
+   },
+   {
+    "texto": "momento",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "archivo": "1 dia MULTIPLE.pptx",
+  "palabra": "MÚLTIPLE",
+  "tipo": "C",
+  "titulo_texto": "La semana del deporte",
+  "contexto": "Había una vez un colegio que celebraba la semana del deporte. En el pasillo colgaron un cartel enorme con múltiples actividades: ajedrez, baile, escalada y carreras. A continuación, la maestra repartió una hoja de inscripción a cada clase. Olga la leyó dos veces y eligió escalada, pero su hermano tardó media hora en decidirse del todo. Al final, los dos se apuntaron a lo mismo: pasaron la semana en el gimnasio y allí subieron por el rocódromo.",
+  "img_contexto": null,
+  "fonemas": [
+   "M",
+   "U",
+   "L",
+   "T",
+   "I",
+   "P",
+   "L",
+   "E"
+  ],
+  "fonemas_img": [
+   "2EP_U8_MULTIPLE_fon1.webp",
+   "2EP_U8_MULTIPLE_fon2.webp",
+   "2EP_U8_MULTIPLE_fon3.webp",
+   "2EP_U8_MULTIPLE_fon4.webp",
+   "2EP_U8_MULTIPLE_fon5.webp",
+   "2EP_U8_MULTIPLE_fon6.webp",
+   "2EP_U8_MULTIPLE_fon7.webp",
+   "2EP_U8_MULTIPLE_fon8.webp"
+  ],
+  "silabas": [
+   "MÚL",
+   "TI",
+   "PLE"
+  ],
+  "definicion": "Que hay muchos o de muchas clases.",
+  "frase": "Hay múltiples juegos porque la fiesta dura toda la semana.",
+  "sinonimos": [
+   {
+    "texto": "variado",
+    "img": null
+   },
+   {
+    "texto": "numeroso",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "único",
+    "img": null
+   },
+   {
+    "texto": "solo",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "archivo": "2 dia UNICO.pptx",
+  "palabra": "ÚNICO",
+  "tipo": "C",
+  "titulo_texto": "El árbol del patio",
+  "contexto": "Había una vez un colegio con un patio de cemento y un solo árbol en una esquina. Era el único que daba sombra, porque los demás se habían secado hacía muchos años. Después, el ayuntamiento plantó ocho moreras pequeñas en el patio. Las ataron a unas cañas finas y les pusieron un riego por goteo. En junio ya daban sombra de verdad. Finalmente, en el recreo ya no había colas y cada clase se sentaba en su propio rincón fresco.",
+  "img_contexto": null,
+  "fonemas": [
+   "U",
+   "N",
+   "I",
+   "K",
+   "O"
+  ],
+  "fonemas_img": [
+   "2EP_U8_UNICO_fon1.webp",
+   "2EP_U8_UNICO_fon2.webp",
+   "2EP_U8_UNICO_fon3.webp",
+   "2EP_U8_UNICO_fon4.webp",
+   "2EP_U8_UNICO_fon5.webp"
+  ],
+  "silabas": [
+   "Ú",
+   "NI",
+   "CO"
+  ],
+  "definicion": "Que solo hay uno, sin ningún otro igual.",
+  "frase": "Era el único árbol del patio porque los demás se secaron.",
+  "sinonimos": [
+   {
+    "texto": "solo",
+    "img": null
+   },
+   {
+    "texto": "exclusivo",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "múltiple",
+    "img": null
+   },
+   {
+    "texto": "repetido",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "archivo": "3 dia BASTO.pptx",
+  "palabra": "BASTO",
+  "tipo": "C",
+  "titulo_texto": "El disfraz que picaba",
+  "contexto": "Había una vez un niño llamado Tomás que salía de pastor en la función del colegio. Su tía le cosió un chaleco con una tela marrón muy basta que guardaba en el desván. Entonces, Tomás cogió el chaleco y se lo puso encima de la camiseta. Al rato se rascaba el cuello sin parar, aunque por fuera el disfraz quedaba precioso y muy de pastor. Por último, su tía le cosió un cuello de algodón por dentro y Tomás salió al escenario tan contento.",
+  "img_contexto": null,
+  "fonemas": [
+   "BV",
+   "A",
+   "S",
+   "T",
+   "O"
+  ],
+  "fonemas_img": [
+   "2EP_U8_BASTO_fon1.webp",
+   "2EP_U8_BASTO_fon2.webp",
+   "2EP_U8_BASTO_fon3.webp",
+   "2EP_U8_BASTO_fon4.webp",
+   "2EP_U8_BASTO_fon5.webp"
+  ],
+  "silabas": [
+   "BAS",
+   "TO"
+  ],
+  "definicion": "Áspero y poco fino al tocarlo.",
+  "frase": "La tela es basta porque pica al tocarla.",
+  "sinonimos": [
+   {
+    "texto": "áspero",
+    "img": null
+   },
+   {
+    "texto": "tosco",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "suave",
+    "img": null
+   },
+   {
+    "texto": "fino",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "archivo": "1 dia ASOCIAR.pptx",
+  "palabra": "ASOCIAR",
+  "tipo": "C",
+  "titulo_texto": "El mural del bosque",
+  "contexto": "Érase una vez una clase de segundo que preparaba un gran mural sobre el bosque. La maestra repartió unas tarjetas y pidió asociar cada animal con la huella que dejaba. Luego, Marta cogió la tarjeta del jabalí y la puso junto a la huella más ancha. Su compañero Hugo dibujó bellotas debajo, y además escribió el nombre con rotulador verde. Al final, el mural quedó colgado en el pasillo grande y allí se paraban a mirarlo los niños de los otros cursos.",
+  "img_contexto": null,
+  "fonemas": [
+   "A",
+   "S",
+   "O",
+   "CZ",
+   "I",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U9_ASOCIAR_fon1.webp",
+   "2EP_U9_ASOCIAR_fon2.webp",
+   "2EP_U9_ASOCIAR_fon3.webp",
+   "2EP_U9_ASOCIAR_fon4.webp",
+   "2EP_U9_ASOCIAR_fon5.webp",
+   "2EP_U9_ASOCIAR_fon6.webp",
+   "2EP_U9_ASOCIAR_fon7.webp"
+  ],
+  "silabas": [
+   "A",
+   "SO",
+   "CIAR"
+  ],
+  "definicion": "Unir dos cosas que van juntas.",
+  "frase": "Asocio cada animal con su huella porque van juntos.",
+  "sinonimos": [
+   {
+    "texto": "relacionar",
+    "img": null
+   },
+   {
+    "texto": "emparejar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "separar",
+    "img": null
+   },
+   {
+    "texto": "desunir",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "archivo": "2 dia RETENER.pptx",
+  "palabra": "RETENER",
+  "tipo": "C",
+  "titulo_texto": "La receta de la abuela",
+  "contexto": "Había una vez una niña llamada Nadia que pasaba todos los sábados en casa de su abuela. Aquel día quiso retener la receta del arroz al horno, con todos sus pasos. A continuación, la abuela sacó una cazuela de barro y la llenó de garbanzos. Nadia repitió los ingredientes en voz baja y los dibujó, porque así se le quedaban mejor en la cabeza. Finalmente, Nadia cocinó el arroz ella sola el domingo y su padre repitió dos veces, con el plato en la mano.",
+  "img_contexto": null,
+  "fonemas": [
+   "RR",
+   "E",
+   "T",
+   "E",
+   "N",
+   "E",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U9_RETENER_fon1.webp",
+   "2EP_U9_RETENER_fon2.webp",
+   "2EP_U9_RETENER_fon3.webp",
+   "2EP_U9_RETENER_fon4.webp",
+   "2EP_U9_RETENER_fon5.webp",
+   "2EP_U9_RETENER_fon6.webp",
+   "2EP_U9_RETENER_fon7.webp"
+  ],
+  "silabas": [
+   "RE",
+   "TE",
+   "NER"
+  ],
+  "definicion": "Guardar algo en la memoria.",
+  "frase": "Retengo la receta porque la repito en voz alta.",
+  "sinonimos": [
+   {
+    "texto": "memorizar",
+    "img": null
+   },
+   {
+    "texto": "aprender",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "olvidar",
+    "img": null
+   },
+   {
+    "texto": "perder",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "archivo": "3 dia DISCERNIR.pptx",
+  "palabra": "DISCERNIR",
+  "tipo": "C",
+  "titulo_texto": "El puesto de naranjas",
+  "contexto": "Al principio, Omar solo colocaba las cajas de fruta los viernes en el puesto del mercado. Su tío le enseñó a discernir las naranjas dulces de las amargas con un solo vistazo. Entonces, una señora pidió un kilo de las dulces para su nieta. Omar cogió una caja pequeña y la acercó a la balanza, aunque las dos pilas parecían iguales desde lejos. Por último, la señora probó un gajo allí mismo, sonrió y volvió el viernes siguiente con dos bolsas de tela vacías.",
+  "img_contexto": null,
+  "fonemas": [
+   "D",
+   "I",
+   "S",
+   "CZ",
+   "E",
+   "R",
+   "N",
+   "I",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U9_DISCERNIR_fon1.webp",
+   "2EP_U9_DISCERNIR_fon2.webp",
+   "2EP_U9_DISCERNIR_fon3.webp",
+   "2EP_U9_DISCERNIR_fon4.webp",
+   "2EP_U9_DISCERNIR_fon5.webp",
+   "2EP_U9_DISCERNIR_fon6.webp",
+   "2EP_U9_DISCERNIR_fon7.webp",
+   "2EP_U9_DISCERNIR_fon8.webp",
+   "2EP_U9_DISCERNIR_fon9.webp"
+  ],
+  "silabas": [
+   "DIS",
+   "CER",
+   "NIR"
+  ],
+  "definicion": "Distinguir una cosa de otra parecida.",
+  "frase": "Discierno las dulces porque tienen la piel más fina.",
+  "sinonimos": [
+   {
+    "texto": "distinguir",
+    "img": null
+   },
+   {
+    "texto": "diferenciar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "confundir",
+    "img": null
+   },
+   {
+    "texto": "mezclar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "archivo": "1 dia ASISTIR.pptx",
+  "palabra": "ASISTIR",
+  "tipo": "C",
+  "titulo_texto": "La función de teatro",
+  "contexto": "Había una vez una clase de segundo que preparaba una función de teatro para el día de la paz. La maestra avisó de que iban a asistir las familias y los mayores de quinto. Entonces, Alba escribió una invitación para su vecina Rosa y la metió en el buzón. Rosa llegó con su bastón y se sentó en la primera fila, aunque el salón ya estaba muy lleno. Por eso, al acabar la función, Alba bajó del escenario de un salto y fue corriendo a abrazarla antes que a nadie.",
+  "img_contexto": null,
+  "fonemas": [
+   "A",
+   "S",
+   "I",
+   "S",
+   "T",
+   "I",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U10_ASISTIR_fon1.webp",
+   "2EP_U10_ASISTIR_fon2.webp",
+   "2EP_U10_ASISTIR_fon3.webp",
+   "2EP_U10_ASISTIR_fon4.webp",
+   "2EP_U10_ASISTIR_fon5.webp",
+   "2EP_U10_ASISTIR_fon6.webp",
+   "2EP_U10_ASISTIR_fon7.webp"
+  ],
+  "silabas": [
+   "A",
+   "SIS",
+   "TIR"
+  ],
+  "definicion": "Ir a un sitio donde pasa algo.",
+  "frase": "Asisto a la función porque actúa mi clase.",
+  "sinonimos": [
+   {
+    "texto": "acudir",
+    "img": null
+   },
+   {
+    "texto": "presentarse",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "faltar",
+    "img": null
+   },
+   {
+    "texto": "ausentarse",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "archivo": "2 dia MOSTRAR.pptx",
+  "palabra": "MOSTRAR",
+  "tipo": "C",
+  "titulo_texto": "La caja del abuelo",
+  "contexto": "Al principio, el abuelo de Lola guardaba una caja de latón encima del armario y nunca la bajaba de allí. Un domingo de lluvia decidió mostrar a su nieta lo que había dentro. Luego, Lola sacó una fotografía amarilla y la puso contra la ventana. En la foto había un barco de pesca con doce hombres, porque el abuelo trabajó de joven en la lonja. Al final, Lola pegó la foto en un marco de cartón que pintó ella misma y la dejó encima de la mesilla del abuelo.",
+  "img_contexto": null,
+  "fonemas": [
+   "M",
+   "O",
+   "S",
+   "T",
+   "R",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U10_MOSTRAR_fon1.webp",
+   "2EP_U10_MOSTRAR_fon2.webp",
+   "2EP_U10_MOSTRAR_fon3.webp",
+   "2EP_U10_MOSTRAR_fon4.webp",
+   "2EP_U10_MOSTRAR_fon5.webp",
+   "2EP_U10_MOSTRAR_fon6.webp",
+   "2EP_U10_MOSTRAR_fon7.webp"
+  ],
+  "silabas": [
+   "MOS",
+   "TRAR"
+  ],
+  "definicion": "Enseñar algo para que lo vean.",
+  "frase": "Muestro mi dibujo porque quiero que lo vean.",
+  "sinonimos": [
+   {
+    "texto": "enseñar",
+    "img": null
+   },
+   {
+    "texto": "exhibir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "esconder",
+    "img": null
+   },
+   {
+    "texto": "tapar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "archivo": "3 dia CONTRIBUIR.pptx",
+  "palabra": "CONTRIBUIR",
+  "tipo": "C",
+  "titulo_texto": "La biblioteca del barrio",
+  "contexto": "Érase una vez una biblioteca pequeña en una esquina del Cabanyal, con los estantes casi vacíos. La bibliotecaria pidió a los vecinos contribuir con los libros que ya no leían. Después, Iván bajó con una bolsa de cómics y la dejó encima del mostrador. La bibliotecaria le dio un carné nuevo y un sello, pero él solo quería verlos ya colocados en su estante. Finalmente, la biblioteca llenó tres estantes enteros con los libros del barrio y ya abre los sábados por la mañana.",
+  "img_contexto": null,
+  "fonemas": [
+   "K",
+   "O",
+   "N",
+   "T",
+   "R",
+   "I",
+   "BV",
+   "U",
+   "I",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U10_CONTRIBUIR_fon1.webp",
+   "2EP_U10_CONTRIBUIR_fon2.webp",
+   "2EP_U10_CONTRIBUIR_fon3.webp",
+   "2EP_U10_CONTRIBUIR_fon4.webp",
+   "2EP_U10_CONTRIBUIR_fon5.webp",
+   "2EP_U10_CONTRIBUIR_fon6.webp",
+   "2EP_U10_CONTRIBUIR_fon7.webp",
+   "2EP_U10_CONTRIBUIR_fon8.webp",
+   "2EP_U10_CONTRIBUIR_fon9.webp",
+   "2EP_U10_CONTRIBUIR_fon10.webp"
+  ],
+  "silabas": [
+   "CON",
+   "TRI",
+   "BUIR"
+  ],
+  "definicion": "Dar algo para ayudar entre todos.",
+  "frase": "Contribuyo con un libro porque la biblioteca es de todos.",
+  "sinonimos": [
+   {
+    "texto": "aportar",
+    "img": null
+   },
+   {
+    "texto": "colaborar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "negarse",
+    "img": null
+   },
+   {
+    "texto": "apartarse",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U11",
+  "archivo": "1 dia CONVIVIR.pptx",
+  "palabra": "CONVIVIR",
+  "tipo": "C",
+  "titulo_texto": "Dos días en el albergue",
+  "contexto": "Al principio, la clase de segundo no quería ir de excursión a un albergue de la montaña. Allí iban a convivir dos días enteros con los niños de otro colegio, en cabañas de madera. Después, Hugo compartió una litera con Samir, al que nunca había visto, y la ordenaron juntos. Hugo no sabía hacer la cama y Samir tampoco: acabaron muertos de risa. Por último, el domingo, en el autobús de vuelta, los dos se sentaron juntos y no pararon de hablar en todo el camino.",
+  "img_contexto": null,
+  "fonemas": [
+   "K",
+   "O",
+   "N",
+   "BV",
+   "I",
+   "BV",
+   "I",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U11_CONVIVIR_fon1.webp",
+   "2EP_U11_CONVIVIR_fon2.webp",
+   "2EP_U11_CONVIVIR_fon3.webp",
+   "2EP_U11_CONVIVIR_fon4.webp",
+   "2EP_U11_CONVIVIR_fon5.webp",
+   "2EP_U11_CONVIVIR_fon6.webp",
+   "2EP_U11_CONVIVIR_fon7.webp",
+   "2EP_U11_CONVIVIR_fon8.webp"
+  ],
+  "silabas": [
+   "CON",
+   "VI",
+   "VIR"
+  ],
+  "definicion": "Vivir con otros en el mismo sitio.",
+  "frase": "Convivo con mi abuela porque vive en mi casa.",
+  "sinonimos": [
+   {
+    "texto": "compartir",
+    "img": null
+   },
+   {
+    "texto": "vivir juntos",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "separarse",
+    "img": null
+   },
+   {
+    "texto": "aislarse",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U11",
+  "archivo": "2 dia ALMACENAR.pptx",
+  "palabra": "ALMACENAR",
+  "tipo": "C",
+  "titulo_texto": "La despensa de la abuela",
+  "contexto": "Érase una vez una abuela que vivía en una casa de la huerta y cada verano llenaba la despensa de botes de tomate. Le gustaba almacenar comida para todo el invierno. A continuación, su nieta Carla pegó una etiqueta en cada bote y la escribió con letras muy grandes. La abuela se puso contenta, porque ya no confundía el tomate con la mermelada. Finalmente, en enero nevó tres días seguidos, nadie pudo bajar al mercado y la familia comió de la despensa.",
+  "img_contexto": null,
+  "fonemas": [
+   "A",
+   "L",
+   "M",
+   "A",
+   "CZ",
+   "E",
+   "N",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U11_ALMACENAR_fon1.webp",
+   "2EP_U11_ALMACENAR_fon2.webp",
+   "2EP_U11_ALMACENAR_fon3.webp",
+   "2EP_U11_ALMACENAR_fon4.webp",
+   "2EP_U11_ALMACENAR_fon5.webp",
+   "2EP_U11_ALMACENAR_fon6.webp",
+   "2EP_U11_ALMACENAR_fon7.webp",
+   "2EP_U11_ALMACENAR_fon8.webp",
+   "2EP_U11_ALMACENAR_fon9.webp"
+  ],
+  "silabas": [
+   "AL",
+   "MA",
+   "CE",
+   "NAR"
+  ],
+  "definicion": "Guardar cosas para usarlas después.",
+  "frase": "Almaceno mis ceras en una caja porque así no se pierden.",
+  "sinonimos": [
+   {
+    "texto": "guardar",
+    "img": null
+   },
+   {
+    "texto": "acumular",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "gastar",
+    "img": null
+   },
+   {
+    "texto": "tirar",
+    "img": null
+   }
+  ]
+ },
+ {
+  "curso": "2EP",
+  "curso_nombre": "2º Primaria",
+  "etapa": "primaria",
+  "unidad": "U11",
+  "archivo": "3 dia REPARAR.pptx",
+  "palabra": "REPARAR",
+  "tipo": "C",
+  "titulo_texto": "El taller de bicicletas",
+  "contexto": "Primero, a Nerea se le pinchó la rueda de la bici justo delante del taller del señor Paco, en una calle del Cabanyal. Él se ofreció a repararla allí mismo, sin cobrarle ni un euro. Luego, el señor Paco quitó la rueda de la bici y la metió despacio en un barreño lleno de agua. Enseguida salieron unas burbujas, aunque el agujero casi no se veía. Al final, Nerea volvió a casa pedaleando muy deprisa y llegó justo a tiempo para merendar con su abuela en el balcón.",
+  "img_contexto": null,
+  "fonemas": [
+   "RR",
+   "E",
+   "P",
+   "A",
+   "R",
+   "A",
+   "R"
+  ],
+  "fonemas_img": [
+   "2EP_U11_REPARAR_fon1.webp",
+   "2EP_U11_REPARAR_fon2.webp",
+   "2EP_U11_REPARAR_fon3.webp",
+   "2EP_U11_REPARAR_fon4.webp",
+   "2EP_U11_REPARAR_fon5.webp",
+   "2EP_U11_REPARAR_fon6.webp",
+   "2EP_U11_REPARAR_fon7.webp"
+  ],
+  "silabas": [
+   "RE",
+   "PA",
+   "RAR"
+  ],
+  "definicion": "Arreglar algo que está roto.",
+  "frase": "Reparo mi cometa porque quiero volver a volarla.",
+  "sinonimos": [
+   {
+    "texto": "arreglar",
+    "img": null
+   },
+   {
+    "texto": "componer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "romper",
+    "img": null
+   },
+   {
+    "texto": "estropear",
+    "img": null
+   }
+  ]
+ }
+]

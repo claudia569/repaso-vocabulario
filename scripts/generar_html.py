@@ -532,9 +532,14 @@ function mostrar(i){
       bloque("b-fon", f.fonemas.length ? "Conciencia fonémica" : "Sílabas", fon)
     + bloque("b-esc", "Escritura", esc)
     + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
-    + bloque("b-dib", "Dibujo", f.dibujo
-        ? `<img class="ilustra" src="${f.dibujo}" alt="">`
-        : '<span class="vacio">Sin imagen</span>')
+    + (f.tipo === "C"
+        ? bloque("b-dib", "Texto",
+            (f.contexto ? `<div class="ctx-texto largo">${R(f.contexto)}</div>` : "")
+            + (f.imgContexto ? `<img class="ilustra" src="${f.imgContexto}" alt="">` : "")
+            || '<span class="vacio">Sin texto</span>')
+        : bloque("b-dib", "Dibujo", f.dibujo
+            ? `<img class="ilustra" src="${f.dibujo}" alt="">`
+            : '<span class="vacio">Sin imagen</span>'))
     + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
     + bloque("b-ant", "Antónimos", listaSA(f.antonimos))
     + bloque("b-fra", "Frase", `<div class="frase">${R(f.frase || "")}</div>`
