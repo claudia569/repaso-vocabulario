@@ -1,0 +1,986 @@
+[
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U11",
+  "palabra": "ESPACIOSO",
+  "tipo": "B",
+  "contexto": "Marta se muda a una casa nueva con su familia. Su habitación es tan espaciosa que caben la cama, el armario y una mesa de estudio, y todavía queda mucho sitio para jugar. Por eso invita a sus amigos, y todos corren de un lado a otro sin chocar.",
+  "img_contexto": "3EP_U11_ESPACIOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "La mochila de Iván es muy espaciosa: caben los libros, el estuche, el bocadillo y hasta el balón de fútbol.",
+    "img": "3EP_U11_ESPACIOSO_tr1.webp"
+   },
+   {
+    "texto": "El parque de su barrio es muy espacioso: hay sitio de sobra para correr, montar en bici y jugar sin chocar con nadie.",
+    "img": "3EP_U11_ESPACIOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo es espacioso cuando tiene mucho espacio libre y caben muchas cosas o muchas personas sin agobios.",
+  "sinonimos": [
+   {
+    "texto": "Amplio",
+    "img": null
+   },
+   {
+    "texto": "Grande",
+    "img": null
+   },
+   {
+    "texto": "Ancho",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Estrecho",
+    "img": null
+   },
+   {
+    "texto": "Pequeño",
+    "img": null
+   },
+   {
+    "texto": "Apretado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El salón de mi casa es muy espacioso y cabe toda la familia.",
+   "Buscamos un armario espacioso para guardar toda la ropa.",
+   "El gimnasio del colegio es espacioso y caben todas las clases a la vez."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U11",
+  "palabra": "HONDO",
+  "tipo": "B",
+  "contexto": "En la piscina del pueblo hay una zona muy honda donde el agua le llega hasta el cuello a los mayores. Diego quiere bañarse allí, así que se pone el flotador y nada despacio, porque sabe que en la parte honda no hace pie.",
+  "img_contexto": "3EP_U11_HONDO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "El pozo del jardín de la abuela es tan hondo que, si tiras una piedra, tardas varios segundos en oír cómo llega al fondo.",
+    "img": "3EP_U11_HONDO_tr1.webp"
+   },
+   {
+    "texto": "En la playa, los niños cavan un agujero tan hondo que se meten dentro hasta la cintura.",
+    "img": "3EP_U11_HONDO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo es hondo cuando tiene mucha profundidad, es decir, llega muy abajo desde la superficie.",
+  "sinonimos": [
+   {
+    "texto": "Profundo",
+    "img": null
+   },
+   {
+    "texto": "Abismal",
+    "img": null
+   },
+   {
+    "texto": "Insondable",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Superficial",
+    "img": null
+   },
+   {
+    "texto": "Bajo",
+    "img": null
+   },
+   {
+    "texto": "Llano",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El agua de la piscina es muy honda en la zona de los mayores.",
+   "Cavaron un agujero muy hondo para plantar el árbol.",
+   "El barco navega por la parte más honda del río."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U11",
+  "palabra": "LIMITADO",
+  "tipo": "B",
+  "contexto": "En el recreo, el tiempo para jugar es limitado: solo hay quince minutos. Como Marta y sus amigos lo saben, organizan rápido el juego y aprovechan cada minuto para jugar al pilla-pilla antes de que suene el timbre.",
+  "img_contexto": "3EP_U11_LIMITADO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En el cine, las entradas para la película son limitadas: si no las compras a tiempo, se agotan y te quedas sin sitio.",
+    "img": "3EP_U11_LIMITADO_tr1.webp"
+   },
+   {
+    "texto": "En el desierto, el agua es limitada, así que los animales beben solo lo necesario para que no se acabe.",
+    "img": "3EP_U11_LIMITADO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo es limitado cuando tiene una cantidad fija que no puede aumentar, por lo que hay que usarlo con cuidado para que no se acabe.",
+  "sinonimos": [
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Restringido",
+    "img": null
+   },
+   {
+    "texto": "Reducido",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ilimitado",
+    "img": null
+   },
+   {
+    "texto": "Abundante",
+    "img": null
+   },
+   {
+    "texto": "Amplio",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Las entradas para el concierto son limitadas y se agotan rápido.",
+   "Debemos cuidar el agua porque es un recurso limitado.",
+   "El tiempo para hacer el examen es limitado, así que hay que organizarse bien."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U12",
+  "palabra": "AGOBIO",
+  "tipo": "B",
+  "contexto": "Sara tiene que ordenar su habitación, terminar los deberes y practicar piano, todo antes de la cena. Sara siente un poco de agobio porque no sabe por dónde empezar. Su madre le ayuda a hacer una lista y hacerlo poco a poco. Al final, Sara termina todo sin prisas y se siente mucho mejor.",
+  "img_contexto": "3EP_U12_AGOBIO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando hay muchas tareas por hacer a la vez, mamá siente agobio, así que hace una lista y las va haciendo de una en una.",
+    "img": "3EP_U12_AGOBIO_tr1.webp"
+   },
+   {
+    "texto": "En clase, cuando hay muchos deberes para el mismo día, algunos niños sienten agobio, así que la maestra les ayuda a organizarse por partes.",
+    "img": "3EP_U12_AGOBIO_tr2.webp"
+   }
+  ],
+  "definicion": "Sentimos agobio cuando tenemos muchas cosas que hacer a la vez y no sabemos por dónde empezar, aunque organizarnos poco a poco nos ayuda a sentirnos mejor.",
+  "sinonimos": [
+   {
+    "texto": "Estrés",
+    "img": null
+   },
+   {
+    "texto": "Presión",
+    "img": null
+   },
+   {
+    "texto": "Angustia",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Calma",
+    "img": null
+   },
+   {
+    "texto": "Relajación",
+    "img": null
+   },
+   {
+    "texto": "Sosiego",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Sentí agobio cuando tenía tres exámenes la misma semana.",
+   "Es normal sentir agobio cuando hay mucho que hacer.",
+   "Organizarnos por partes ayuda a calmar el agobio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U12",
+  "palabra": "DESILUSIÓN",
+  "tipo": "B",
+  "contexto": "Marcos entrena mucho para el partido de fútbol del sábado, pero llueve tanto que lo cancelan. Marcos siente una gran desilusión porque tenía muchas ganas de jugar. Su padre le explica que podrán jugar la semana siguiente y juntos preparan una tarde de juegos de mesa. Al final, Marcos se anima y se lo pasa muy bien.",
+  "img_contexto": "3EP_U12_DESILUSION_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando a papá le dicen que su equipo de fútbol ha perdido la final, siente una pequeña desilusión, pero enseguida piensa en el próximo partido.",
+    "img": "3EP_U12_DESILUSION_tr1.webp"
+   },
+   {
+    "texto": "En clase, cuando el maestro dice que no habrá excursión este mes, algunos niños sienten desilusión, pero se alegran al saber que la harán más adelante.",
+    "img": "3EP_U12_DESILUSION_tr2.webp"
+   }
+  ],
+  "definicion": "Sentimos desilusión cuando algo que esperábamos con ilusión no sale como queríamos, aunque después podemos animarnos de nuevo.",
+  "sinonimos": [
+   {
+    "texto": "Decepción",
+    "img": null
+   },
+   {
+    "texto": "Tristeza",
+    "img": null
+   },
+   {
+    "texto": "Chasco",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Alegría",
+    "img": null
+   },
+   {
+    "texto": "Ilusión",
+    "img": null
+   },
+   {
+    "texto": "Satisfacción",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Sentí mucha desilusión cuando cancelaron mi cumpleaños.",
+   "Es normal sentir desilusión cuando pierdes un juego.",
+   "Después de una desilusión, podemos buscar algo que nos anime."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U12",
+  "palabra": "INQUIETUD",
+  "tipo": "B",
+  "contexto": "Cada noche, antes de dormir, Lucía piensa en el examen de mates del día siguiente. Siente un poco de inquietud porque no sabe si se acordará de todo. Se lo cuenta a su hermano mayor y juntos repasan las sumas un rato. Al final, Lucía se queda mucho más tranquila y duerme bien.",
+  "img_contexto": "3EP_U12_INQUIETUD_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando mamá tiene una entrevista de trabajo importante, siente un poco de inquietud, así que papá la abraza y le desea mucha suerte.",
+    "img": "3EP_U12_INQUIETUD_tr1.webp"
+   },
+   {
+    "texto": "En clase, antes de la excursión al zoo, algunos niños sienten un poco de inquietud, así que la maestra les explica todo lo que van a ver y se quedan más tranquilos.",
+    "img": "3EP_U12_INQUIETUD_tr2.webp"
+   }
+  ],
+  "definicion": "Sentimos inquietud cuando estamos un poco nerviosos o preocupados porque no sabemos cómo va a salir algo, aunque hablarlo con alguien nos puede ayudar a sentirnos mejor.",
+  "sinonimos": [
+   {
+    "texto": "Nerviosismo",
+    "img": null
+   },
+   {
+    "texto": "Preocupación",
+    "img": null
+   },
+   {
+    "texto": "Intranquilidad",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Calma",
+    "img": null
+   },
+   {
+    "texto": "Tranquilidad",
+    "img": null
+   },
+   {
+    "texto": "Sosiego",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Antes de mi actuación en el teatro sentí mucha inquietud.",
+   "Es normal tener un poco de inquietud el primer día de colegio.",
+   "Hablar con alguien nos ayuda a calmar la inquietud."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U13",
+  "palabra": "ARMONIZAR",
+  "tipo": "B",
+  "contexto": "En la clase de música, cada niño toca un instrumento distinto: tambores, flautas y maracas. Al principio suena todo muy fuerte y desordenado. La profesora les ayuda a armonizar los sonidos, tocando cada uno más suave y en el momento justo. Al final, la música suena preciosa y todos disfrutan tocando juntos.",
+  "img_contexto": "3EP_U13_ARMONIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando todos quieren ver la televisión a la vez, la familia decide armonizar los gustos de cada uno y turnarse para elegir el programa.",
+    "img": "3EP_U13_ARMONIZAR_tr1.webp"
+   },
+   {
+    "texto": "En clase, cuando preparan el rincón de lectura, los compañeros armonizan los colores y los muebles para que quede bonito y ordenado.",
+    "img": "3EP_U13_ARMONIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alguien armoniza cuando hace que distintas cosas, sonidos o ideas encajen bien juntas para crear algo agradable y equilibrado.",
+  "sinonimos": [
+   {
+    "texto": "Equilibrar",
+    "img": null
+   },
+   {
+    "texto": "Combinar",
+    "img": null
+   },
+   {
+    "texto": "Ajustar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desordenar",
+    "img": null
+   },
+   {
+    "texto": "Chocar",
+    "img": null
+   },
+   {
+    "texto": "Desafinar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los músicos armonizan sus instrumentos antes del concierto.",
+   "Es bonito armonizar los colores al pintar un cuadro.",
+   "Podemos armonizar nuestras ideas para trabajar en equipo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U13",
+  "palabra": "COORDINAR",
+  "tipo": "B",
+  "contexto": "En clase, el grupo de Marta tiene que preparar una obra de teatro. Cada uno quiere hacer una cosa distinta y al principio se hace un lío. La profesora les ayuda a coordinar las tareas: unos hacen los disfraces, otros aprenden el texto y otros preparan el escenario. Al final, todos trabajan a la vez sin problemas y la obra sale genial.",
+  "img_contexto": "3EP_U13_COORDINAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando toda la familia tiene tareas que hacer el sábado, deciden coordinar quién hace cada cosa para terminar antes y jugar juntos.",
+    "img": "3EP_U13_COORDINAR_tr1.webp"
+   },
+   {
+    "texto": "En clase, cuando preparan el día del libro, los compañeros coordinan quién lee cada parte del cuento para que quede bien organizado.",
+    "img": "3EP_U13_COORDINAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alguien coordina cuando organiza a un grupo de personas para que cada una haga su parte y todo funcione bien junto.",
+  "sinonimos": [
+   {
+    "texto": "Organizar",
+    "img": null
+   },
+   {
+    "texto": "Planificar",
+    "img": null
+   },
+   {
+    "texto": "Dirigir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desorganizar",
+    "img": null
+   },
+   {
+    "texto": "Confundir",
+    "img": null
+   },
+   {
+    "texto": "Desordenar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El capitán coordina al equipo antes del partido.",
+   "Es importante coordinar bien las tareas del grupo.",
+   "La maestra nos ayuda a coordinar el trabajo en equipo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U13",
+  "palabra": "CREAR",
+  "tipo": "B",
+  "contexto": "A Diego le gusta mucho el arte. Un día, su profesora reparte papel, pintura y pegamento y le propone crear algo nuevo. Diego piensa un momento y hace un dragón de colores con alas enormes. Disfruta tanto pintando que se le pasa la clase volando, y al final está muy orgulloso de su dibujo.",
+  "img_contexto": "3EP_U13_CREAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando queda un cartón vacío, mamá y los niños deciden crear un cohete de juguete para jugar todos juntos.",
+    "img": "3EP_U13_CREAR_tr1.webp"
+   },
+   {
+    "texto": "En clase, cuando hacen el mural de primavera, los compañeros crean flores y mariposas de papel para decorar la pared.",
+    "img": "3EP_U13_CREAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alguien crea cuando hace algo nuevo usando su imaginación, como un dibujo, una historia o un juguete.",
+  "sinonimos": [
+   {
+    "texto": "Inventar",
+    "img": null
+   },
+   {
+    "texto": "Fabricar",
+    "img": null
+   },
+   {
+    "texto": "Diseñar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Destruir",
+    "img": null
+   },
+   {
+    "texto": "Copiar",
+    "img": null
+   },
+   {
+    "texto": "Deshacer",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los niños crean un cuento entre todos en clase.",
+   "Es divertido crear cosas nuevas con plastilina.",
+   "Antes de dormir, me gusta crear historias en mi imaginación."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U14",
+  "palabra": "AJUSTAR",
+  "tipo": "B",
+  "contexto": "A Lucía le regalaron un casco nuevo para ir en bici. Pero el casco le bailaba en la cabeza y se le caía sobre los ojos. Su padre le enseñó a ajustar las correas del casco. Tiraron un poquito de cada cinta hasta que quedó bien sujeto: ni muy suelto ni muy apretado. ¡Ahora Lucía pedalea segura por el parque!",
+  "img_contexto": "3EP_U14_AJUSTAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Te has fijado en que las mochilas tienen unas cintas largas en los hombros? Esas cintas sirven para ajustar la mochila a tu espalda. Si la llevas bien pegada y a la altura correcta, no te dolerá la espalda al ir al cole.",
+    "img": "3EP_U14_AJUSTAR_tr1.webp"
+   },
+   {
+    "texto": "Imagina que tu clase prepara una obra de teatro y a tu compañero le queda enorme el disfraz de pirata. La maestra coge unos imperdibles para ajustar el disfraz a su tamaño. ¡Ahora ya puede subir al escenario sin tropezarse!",
+    "img": "3EP_U14_AJUSTAR_tr2.webp"
+   }
+  ],
+  "definicion": "Consiste en cambiar un poquito una cosa, apretándola o moviéndola, para que quede justo a la medida y encaje bien.",
+  "sinonimos": [
+   {
+    "texto": "Adaptar",
+    "img": null
+   },
+   {
+    "texto": "Apretar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Aflojar",
+    "img": null
+   },
+   {
+    "texto": "Soltar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi abuela tuvo que ajustar mis pantalones nuevos porque me quedaban largos.",
+   "Antes de salir de excursión, el conductor del autobús nos ayudó a ajustar el cinturón.",
+   "Tengo que ajustar el sillín de mi bici porque este verano he crecido mucho."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U14",
+  "palabra": "CALIBRAR",
+  "tipo": "B",
+  "contexto": "A Pablo le encanta hacer bizcochos con su madre. Un día, la báscula de la cocina marcaba 50 gramos ¡sin nada encima! Su madre le enseñó a calibrar la báscula. Pulsaron el botón hasta que marcó cero y la probaron con un paquete de harina de un kilo. ¡Ahora el bizcocho les sale perfecto!",
+  "img_contexto": "3EP_U14_CALIBRAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabías que el médico usa un termómetro para saber si tienes fiebre? Por eso, en el hospital es muy importante calibrar los termómetros de vez en cuando. Así marcan la temperatura exacta y el médico sabe cómo cuidarte.",
+    "img": "3EP_U14_CALIBRAR_tr1.webp"
+   },
+   {
+    "texto": "Imagina que en clase jugáis a la tienda con una balanza de dos platillos. Si un platillo se queda abajo aunque esté vacío, la balanza está torcida. Tendréis que girar la ruedecita para calibrar la balanza. ¡Así sabréis de verdad si pesa más la manzana o el plátano!",
+    "img": "3EP_U14_CALIBRAR_tr2.webp"
+   }
+  ],
+  "definicion": "Consiste en ajustar un aparato, como una báscula, una balanza o un termómetro, para que mida bien y no se equivoque.",
+  "sinonimos": [
+   {
+    "texto": "Ajustar",
+    "img": null
+   },
+   {
+    "texto": "Regular",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desajustar",
+    "img": null
+   },
+   {
+    "texto": "Desnivelar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Antes del experimento, la maestra nos enseñó a calibrar el termómetro de la clase.",
+   "El frutero tiene que calibrar su báscula cada mañana antes de vender las naranjas.",
+   "Esta noche vamos a calibrar el telescopio para ver los cráteres de la luna."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U14",
+  "palabra": "ENSAMBLAR",
+  "tipo": "B",
+  "contexto": "A Marta le regalaron un robot de piezas por su cumpleaños. Como todas las piezas venían sueltas en la caja, Marta y su abuelo se sentaron en la alfombra para ensamblar el robot. Unieron la cabeza, los brazos y las ruedas con mucho cuidado. ¡Cuando terminaron, el robot movía los brazos y hasta encendía una luz en la barriga!",
+  "img_contexto": "3EP_U14_ENSAMBLAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabías que muchas bicis llegan a la tienda desmontadas dentro de una caja? Por eso, la mecánica de la tienda se encarga de ensamblar la bici: coloca el manillar, los pedales y las ruedas. ¡Y ya está lista para salir de paseo!",
+    "img": "3EP_U14_ENSAMBLAR_tr1.webp"
+   },
+   {
+    "texto": "Imagina que tu clase tiene un puzle gigante del fondo del mar. Cada compañero tiene una pieza: una con un pez payaso, otra con una estrella de mar y otra con un pulpo. Si todos trabajáis en equipo para ensamblar las piezas, ¡aparecerá un océano precioso lleno de animales!",
+    "img": "3EP_U14_ENSAMBLAR_tr2.webp"
+   }
+  ],
+  "definicion": "Consiste en unir varias piezas, encajándolas unas con otras, para formar un objeto completo, como un juguete, un mueble o una máquina.",
+  "sinonimos": [
+   {
+    "texto": "Montar",
+    "img": null
+   },
+   {
+    "texto": "Unir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desmontar",
+    "img": null
+   },
+   {
+    "texto": "Separar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi hermana y yo vamos a ensamblar una casita de madera para los pájaros del jardín.",
+   "En la fábrica, unos brazos robóticos ayudan a ensamblar los coches pieza a pieza.",
+   "Este sábado quiero ensamblar las vías de mi tren para que dé la vuelta al salón."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U15",
+  "palabra": "COMPENSAR",
+  "tipo": "B",
+  "contexto": "Durante el recreo, Pau chutó el balón tan fuerte que, sin querer, rompió la maceta favorita de la señora Rosa, la conserje. Pau se sintió fatal y pensó cómo podía compensar su error. Al día siguiente, le llevó una maceta nueva con un geranio precioso y, además, la ayudó a regar las plantas del patio toda la semana. La señora Rosa sonrió: «¡Me has compensado de sobra!».",
+  "img_contexto": "3EP_U15_COMPENSAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado que teníais un plan genial para ir a la playa y, de repente, empieza a llover a cántaros? Pero luego vuestra familia prepara palomitas y una tarde de juegos de mesa... ¡Esa tarde tan divertida compensa el plan que se estropeó!",
+    "img": "3EP_U15_COMPENSAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando en un partido vuestro equipo pierde la primera parte por dos goles, pero en la segunda parte corréis, os animáis y marcáis tres goles seguidos... ¡Habéis compensado los goles del principio! Con esfuerzo y trabajo en equipo, lo malo se puede equilibrar con algo bueno.",
+    "img": "3EP_U15_COMPENSAR_tr2.webp"
+   }
+  ],
+  "definicion": "Compensar es hacer algo bueno para equilibrar o arreglar algo que ha salido mal, o dar algo a cambio de un esfuerzo.",
+  "sinonimos": [
+   {
+    "texto": "Equilibrar",
+    "img": null
+   },
+   {
+    "texto": "Recompensar",
+    "img": null
+   },
+   {
+    "texto": "Reparar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Perjudicar",
+    "img": null
+   },
+   {
+    "texto": "Desequilibrar",
+    "img": null
+   },
+   {
+    "texto": "Quitar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Para compensar que llegué tarde, ayudé a recoger la clase.",
+   "Mi madre me compensó por ordenar mi cuarto con una tarde en el parque.",
+   "El sol de la tarde compensó la lluvia de toda la mañana."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U15",
+  "palabra": "COSTEAR",
+  "tipo": "B",
+  "contexto": "Los alumnos de 3.º soñaban con ir de excursión a la Albufera, pero el autobús era muy caro. Entonces, Lucía tuvo una idea genial: ¡hacer un mercadillo en el patio para costear el viaje! Durante una semana prepararon galletas, pulseras y dibujos. El día del mercadillo lo vendieron todo y, con el dinero que reunieron, pudieron costear el autobús. ¡Qué paseo en barca tan bonito dieron!",
+  "img_contexto": "3EP_U15_COSTEAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis guardado alguna vez monedas en vuestra hucha para compraros un libro o un juguete? ¡Cuando lo pagáis con vuestro propio dinero, estáis costeando vuestro capricho! Con paciencia y ahorro, podéis pagar las cosas que os hacen ilusión.",
+    "img": "3EP_U15_COSTEAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando se acerca el cumpleaños de alguien muy especial, como la abuela o la seño, y toda la familia o toda la clase pone un poquito de dinero para comprarle un regalo... ¡Entre todos estáis costeando el regalo! Así, a cada uno solo le toca pagar una parte pequeña y la sorpresa es enorme.",
+    "img": "3EP_U15_COSTEAR_tr2.webp"
+   }
+  ],
+  "definicion": "Costear es pagar el dinero que cuesta algo, como un viaje, un regalo, unas clases o una actividad.",
+  "sinonimos": [
+   {
+    "texto": "Pagar",
+    "img": null
+   },
+   {
+    "texto": "Abonar",
+    "img": null
+   },
+   {
+    "texto": "Financiar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Cobrar",
+    "img": null
+   },
+   {
+    "texto": "Recibir",
+    "img": null
+   },
+   {
+    "texto": "Deber",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mis abuelos van a costear mis clases de natación este verano.",
+   "Con el dinero de mi hucha pude costear un libro de dinosaurios.",
+   "El ayuntamiento costeará los columpios nuevos del parque del barrio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U15",
+  "palabra": "OBTENER",
+  "tipo": "B",
+  "contexto": "Nora soñaba con obtener la medalla de la feria de ciencias del colegio. Durante semanas investigó cómo crecen las plantas y construyó un pequeño invernadero con botellas recicladas. El día de la feria, explicó su experimento con mucha seguridad. ¡Obtuvo el primer premio! Pero lo que más ilusión le hizo fue obtener el aplauso de toda su clase.",
+  "img_contexto": "3EP_U15_OBTENER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Alguna vez habéis completado todas las casillas de vuestra cartilla de lectura? Cuando termináis el último libro y la seño os pone la pegatina de la estrella dorada... ¡Habéis obtenido vuestro premio por leer tanto! Todo vuestro esfuerzo ha tenido una recompensa.",
+    "img": "3EP_U15_OBTENER_tr1.webp"
+   },
+   {
+    "texto": "Cuando las abejas vuelan de flor en flor durante todo el día, no lo hacen solo por diversión: ¡están trabajando muchísimo! Así obtienen el néctar con el que fabrican la miel. Y nosotros, al exprimir naranjas valencianas, ¡obtenemos un zumo riquísimo!",
+    "img": "3EP_U15_OBTENER_tr2.webp"
+   }
+  ],
+  "definicion": "Obtener es conseguir algo que quieres o necesitas, muchas veces gracias a tu esfuerzo.",
+  "sinonimos": [
+   {
+    "texto": "Conseguir",
+    "img": null
+   },
+   {
+    "texto": "Lograr",
+    "img": null
+   },
+   {
+    "texto": "Ganar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Perder",
+    "img": null
+   },
+   {
+    "texto": "Dar",
+    "img": null
+   },
+   {
+    "texto": "Renunciar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Con mucho esfuerzo, Marta obtuvo un diez en el examen de matemáticas.",
+   "Para obtener un bizcocho esponjoso hay que batir muy bien los huevos.",
+   "Nuestro equipo obtuvo la copa del torneo de fútbol del colegio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U16",
+  "palabra": "DISTRIBUIR",
+  "tipo": "B",
+  "contexto": "El día de la fiesta del cole, el profe Andrés trajo una caja llena de globos de colores. Le pidió a Leo que le ayudara a distribuir los globos entre todos los niños de la clase. Leo dio un globo a cada compañero, sin olvidarse de nadie. ¡Al final, todos tenían un globo para la fiesta!",
+  "img_contexto": "3EP_U16_DISTRIBUIR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace el cartero cuando lleva las cartas a cada casa del barrio? Pues eso es distribuir: repartir cosas entre varias personas o lugares.",
+    "img": "3EP_U16_DISTRIBUIR_tr1.webp"
+   },
+   {
+    "texto": "Cuando mamá reparte la pizza en trozos iguales para todos, decimos que la ha distribuido.",
+    "img": "3EP_U16_DISTRIBUIR_tr2.webp"
+   }
+  ],
+  "definicion": "Distribuir algo significa repartirlo entre varias personas o lugares, dando a cada uno su parte.",
+  "sinonimos": [
+   {
+    "texto": "Repartir",
+    "img": null
+   },
+   {
+    "texto": "Entregar",
+    "img": null
+   },
+   {
+    "texto": "Dividir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Juntar",
+    "img": null
+   },
+   {
+    "texto": "Reunir",
+    "img": null
+   },
+   {
+    "texto": "Quedarse",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La maestra distribuye los libros nuevos por todas las mesas.",
+   "El panadero distribuyó el pan por todas las tiendas del pueblo.",
+   "Los niños de 3º distribuimos las semillas por todo el huerto del cole."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U16",
+  "palabra": "PROVEER",
+  "tipo": "B",
+  "contexto": "La abuela Rosa tenía un huerto lleno de tomates, lechugas y zanahorias. Cada sábado decidía proveer de verduras frescas a toda su familia. Llenaba una cesta grande y la llevaba a casa de sus nietos, Lucas y Nuria. Gracias a la abuela, nunca faltaban verduras en la mesa.",
+  "img_contexto": "3EP_U16_PROVEER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace mamá cuando nos prepara la mochila con agua, bocadillo y fruta antes de una excursión? Pues eso es proveer: darle a alguien lo que va a necesitar.",
+    "img": "3EP_U16_PROVEER_tr1.webp"
+   },
+   {
+    "texto": "Si la maestra da un lápiz a quien no tiene, decimos que lo ha provisto de material.",
+    "img": "3EP_U16_PROVEER_tr2.webp"
+   }
+  ],
+  "definicion": "Proveer a alguien significa darle o conseguirle las cosas que necesita.",
+  "sinonimos": [
+   {
+    "texto": "Dar",
+    "img": null
+   },
+   {
+    "texto": "Repartir",
+    "img": null
+   },
+   {
+    "texto": "Abastecer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Quitar",
+    "img": null
+   },
+   {
+    "texto": "Negar",
+    "img": null
+   },
+   {
+    "texto": "Privar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El granjero provee de leche fresca a todo el pueblo.",
+   "Antes de ir a la nieve, papá nos proveyó de guantes y bufandas.",
+   "En invierno, los niños del cole proveen de comida a los pajaritos del patio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U16",
+  "palabra": "RESGUARDAR",
+  "tipo": "B",
+  "contexto": "Una tarde llovía mucho en el parque. Carla vio un gatito mojado y temblando debajo de un banco. Decidió resguardar al gatito bajo su paraguas y lo llevó a su casa. Allí, seco y calentito sobre una manta, el gatito empezó a ronronear.",
+  "img_contexto": "3EP_U16_RESGUARDAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace el pastor cuando viene una tormenta y mete a sus ovejas en el establo? Pues eso es resguardar: proteger algo para que no le pase nada malo.",
+    "img": "3EP_U16_RESGUARDAR_tr1.webp"
+   },
+   {
+    "texto": "Si guardamos los dibujos en una carpeta para que no se estropeen, decimos que los hemos resguardado.",
+    "img": "3EP_U16_RESGUARDAR_tr2.webp"
+   }
+  ],
+  "definicion": "Resguardar algo significa protegerlo o ponerlo en un lugar seguro para que no le pase nada malo.",
+  "sinonimos": [
+   {
+    "texto": "Proteger",
+    "img": null
+   },
+   {
+    "texto": "Cuidar",
+    "img": null
+   },
+   {
+    "texto": "Defender",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Descuidar",
+    "img": null
+   },
+   {
+    "texto": "Exponer",
+    "img": null
+   },
+   {
+    "texto": "Abandonar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El pájaro resguarda a sus polluelos debajo de sus alas.",
+   "Mamá resguardó las fotos de la abuela en una caja especial.",
+   "En la excursión, nos resguardamos de la lluvia debajo de un gran árbol."
+  ],
+  "fonemas": [],
+  "silabas": []
+ }
+]
