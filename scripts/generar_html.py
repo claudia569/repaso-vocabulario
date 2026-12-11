@@ -144,6 +144,10 @@ def preparar(fichas):
             "transferencias": [{"texto": t["texto"], "src": src_img(c, t["img"]) if t.get("img") else None}
                                for t in f.get("transferencias", [])],
             "frases": f.get("frases", []),
+            # --- ficha de ESO/CFGB (tipo D): origen, categoría y usos en otros contextos ---
+            "categoria": f.get("categoria", ""),
+            "origen": f.get("origen", ""),
+            "contextos": f.get("contextos", []),
             "definicion": f["definicion"],
             "dibujo": src_img(c, f.get("img_dibujo")),
             "frase": f.get("frase", ""),
@@ -372,6 +376,21 @@ body.menu-abierto #velo{display:block}
 @media (max-width:760px){
   .ficha.tipoB{grid-template-areas:"esc" "ctx" "def" "tra" "sin" "ant" "fra"}
 }
+/* ===== Ficha de ESO/CFGB (tipo D): origen, definición con imagen y usos en otros contextos ===== */
+.ficha.tipoD{grid-template-areas:"esc def dib" "ctx ctx ctx" "sin ant ant"}
+.tipoD .b-ctx>h2{background:var(--verdeclaro);color:#14341f}
+.origen{font-size:15px;line-height:1.4;color:#475569;font-style:italic;margin-top:8px;text-align:center}
+.categoria{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#64748b;margin-bottom:4px;text-align:center}
+.ctx-lista{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;width:100%}
+.ctx-lista li{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:10px 12px;
+              font-size:16px;line-height:1.45;text-align:left}
+.ctx-lista .ambito{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#15803d;margin-bottom:3px}
+@media (max-width:1100px){
+  .ficha.tipoD{grid-template-areas:"esc esc" "def dib" "ctx ctx" "sin ant"}
+}
+@media (max-width:760px){
+  .ficha.tipoD{grid-template-areas:"esc" "def" "dib" "ctx" "sin" "ant"}
+}
 #btn-inicio{font-family:inherit;font-weight:800;font-size:15px;text-decoration:none;
             border:2px solid var(--azul);border-radius:999px;padding:6px 14px;color:var(--azul);
             background:#fff;display:inline-flex;align-items:center;white-space:nowrap}
@@ -508,6 +527,7 @@ function mostrar(i){
 
   const ficha = $("#ficha");
   ficha.classList.toggle("tipoB", f.tipo === "B");
+  ficha.classList.toggle("tipoD", f.tipo === "D");
 
   if (f.tipo === "B"){
     const ctx = (f.contexto ? `<div class="ctx-texto${f.contexto.length > 380 ? " largo" : ""}">${R(f.contexto)}</div>` : "")
@@ -527,6 +547,22 @@ function mostrar(i){
       + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
       + bloque("b-ant", "Antónimos", listaSA(f.antonimos))
       + bloque("b-fra", "Frases", fra);
+  } else if (f.tipo === "D"){
+    const escD = (f.categoria ? `<div class="categoria">${f.categoria}</div>` : "") + esc
+               + (f.origen ? `<div class="origen">${f.origen}</div>` : "");
+    const ctxD = f.contextos.length
+      ? '<ul class="ctx-lista">' + f.contextos.map(c =>
+          `<li>${c.ambito ? `<span class="ambito">${c.ambito}</span>` : ""}${R(c.texto)}</li>`).join("") + "</ul>"
+      : '<span class="vacio">Sin ejemplos</span>';
+    ficha.innerHTML =
+        bloque("b-esc", "Palabra", escD)
+      + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
+      + bloque("b-dib", "Imagen", f.dibujo
+          ? `<img class="ilustra" src="${f.dibujo}" alt="">`
+          : '<span class="vacio">Sin imagen</span>')
+      + bloque("b-ctx", "La palabra en otros contextos", ctxD)
+      + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
+      + bloque("b-ant", "Antónimos", listaSA(f.antonimos));
   } else
   ficha.innerHTML =
       bloque("b-fon", f.fonemas.length ? "Conciencia fonémica" : "Sílabas", fon)
@@ -621,6 +657,15 @@ def generar(etapa, fichas):
         ops = "".join(f'<option value="{c}">{n}</option>' for c, n in orden)
         selector_curso = ('<select id="sel-curso" title="Elegir curso">'
                           f'<option value="">Todos los cursos</option>{ops}</select>')
+    if etapa == "ESO y CFGB":     # sin pictogramas de ARASAAC: solo material propio
+        creditos = '<p class="creditos">Contenidos didácticos: material propio del centro.</p>'
+    else:
+        creditos = """<p class="creditos">
+    Pictogramas de <strong>ARASAAC</strong> — autor Sergio Palao, propiedad del
+    Gobierno de Aragón, licencia
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="noopener">CC BY-NC-SA</a>.
+    Articulemas y contenidos didácticos: material propio del centro.
+  </p>"""
     html = f"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -653,12 +698,7 @@ def generar(etapa, fichas):
     </div>
   </div>
   <div class="ficha" id="ficha"></div>
-  <p class="creditos">
-    Pictogramas de <strong>ARASAAC</strong> — autor Sergio Palao, propiedad del
-    Gobierno de Aragón, licencia
-    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="noopener">CC BY-NC-SA</a>.
-    Articulemas y contenidos didácticos: material propio del centro.
-  </p>
+  {creditos}
 </main>
 
 <script>const FICHAS={datos};</script>

@@ -1,0 +1,1412 @@
+[
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U1",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD1 CFGB.pptx",
+  "palabra": "REDACTAR",
+  "tipo": "D",
+  "categoria": "Escribir en el trabajo",
+  "origen": "Viene del latín redactus: «puesto en orden»",
+  "definicion": "Escribir un texto pensando bien lo que quieres decir y cómo decirlo, para que quien lo lea lo entienda.",
+  "img_dibujo": "1CFGB_U1_REDACTAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Trámites",
+    "texto": "Para pedir una beca o una ayuda, hay que redactar una solicitud. Si está clara y bien escrita, la entienden antes."
+   },
+   {
+    "ambito": "Música",
+    "texto": "Un rapero redacta sus letras muchas veces hasta que suenan bien. Estructura la canción: estrofa, estribillo y otra estrofa."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Escribir",
+    "img": null
+   },
+   {
+    "texto": "Elaborar",
+    "img": null
+   },
+   {
+    "texto": "Formular",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Borrar",
+    "img": null
+   },
+   {
+    "texto": "Tachar",
+    "img": null
+   },
+   {
+    "texto": "Improvisar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U1",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD1 CFGB.pptx",
+  "palabra": "SINTETIZAR",
+  "tipo": "D",
+  "categoria": "Escribir en el trabajo",
+  "origen": "Viene del griego sýnthesis: «juntar varias cosas en una»",
+  "definicion": "Decir lo más importante de un texto o de una idea con pocas palabras.",
+  "img_dibujo": "1CFGB_U1_SINTETIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Redes sociales",
+    "texto": "En un mensaje de redes sociales hay poco espacio. Tienes que sintetizar: decir lo importante con pocas palabras."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Resumir",
+    "img": null
+   },
+   {
+    "texto": "Abreviar",
+    "img": null
+   },
+   {
+    "texto": "Condensar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Alargar",
+    "img": null
+   },
+   {
+    "texto": "Ampliar",
+    "img": null
+   },
+   {
+    "texto": "Detallar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U1",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD1 CFGB.pptx",
+  "palabra": "ESTRUCTURAR",
+  "tipo": "D",
+  "categoria": "Escribir en el trabajo",
+  "origen": "Viene del latín structura: «la forma en que se construye algo»",
+  "definicion": "Organizar las partes de algo en un orden claro: qué va primero, qué va después y qué va al final.",
+  "img_dibujo": "1CFGB_U1_ESTRUCTURAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Cocina",
+    "texto": "Una receta está bien estructurada: primero los ingredientes y después los pasos en orden. Si se mezcla todo, el plato sale mal."
+   },
+   {
+    "ambito": "Música",
+    "texto": "Un rapero redacta sus letras muchas veces hasta que suenan bien. Estructura la canción: estrofa, estribillo y otra estrofa."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Organizar",
+    "img": null
+   },
+   {
+    "texto": "Ordenar",
+    "img": null
+   },
+   {
+    "texto": "Planificar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Mezclar",
+    "img": null
+   },
+   {
+    "texto": "Desordenar",
+    "img": null
+   },
+   {
+    "texto": "Desorganizar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U2",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD2 CFGB.pptx",
+  "palabra": "PLANIFICAR",
+  "tipo": "D",
+  "categoria": "Gestión del tiempo",
+  "origen": "Viene de plan: «el dibujo o esquema de un proyecto»",
+  "definicion": "Pensar antes qué vas a hacer, cuándo y cómo, y apuntarlo en un plan.",
+  "img_dibujo": "1CFGB_U2_PLANIFICAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Viaje de fin de curso",
+    "texto": "Para un viaje de fin de curso hay que planificar las fechas, el transporte, el dinero y el alojamiento. Si no, pueden surgir problemas."
+   },
+   {
+    "ambito": "Videojuegos",
+    "texto": "Antes de una partida en equipo, los jugadores planifican: quién ataca, quién defiende y por dónde va cada uno."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Preparar",
+    "img": null
+   },
+   {
+    "texto": "Programar",
+    "img": null
+   },
+   {
+    "texto": "Prever",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Improvisar",
+    "img": null
+   },
+   {
+    "texto": "Descuidar",
+    "img": null
+   },
+   {
+    "texto": "Precipitarse",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U2",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD2 CFGB.pptx",
+  "palabra": "ORGANIZAR",
+  "tipo": "D",
+  "categoria": "Gestión del tiempo",
+  "origen": "Viene del griego órganon: «herramienta, pieza que hace un trabajo»",
+  "definicion": "Repartir el tiempo, las tareas y las cosas para que cada una tenga su momento y su sitio.",
+  "img_dibujo": "1CFGB_U2_ORGANIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "En casa",
+    "texto": "En casa se pueden organizar las tareas: una persona cocina, otra pone la lavadora y otra hace la compra. Así nadie lo hace todo."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ordenar",
+    "img": null
+   },
+   {
+    "texto": "Repartir",
+    "img": null
+   },
+   {
+    "texto": "Coordinar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Liar",
+    "img": null
+   },
+   {
+    "texto": "Descontrolar",
+    "img": null
+   },
+   {
+    "texto": "Embrollar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U2",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD2 CFGB.pptx",
+  "palabra": "PRIORIZAR",
+  "tipo": "D",
+  "categoria": "Gestión del tiempo",
+  "origen": "Viene del latín prior: «el primero, el que va delante»",
+  "definicion": "Decidir qué es lo más importante o lo más urgente y hacerlo primero.",
+  "img_dibujo": "1CFGB_U2_PRIORIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Urgencias",
+    "texto": "En urgencias de un hospital priorizan a los pacientes: primero atienden a quien está más grave, aunque haya llegado después."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Elegir",
+    "img": null
+   },
+   {
+    "texto": "Destacar",
+    "img": null
+   },
+   {
+    "texto": "Anteponer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Aplazar",
+    "img": null
+   },
+   {
+    "texto": "Posponer",
+    "img": null
+   },
+   {
+    "texto": "Relegar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U3",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD3 CFGB.pptx",
+  "palabra": "ÍNDICE",
+  "tipo": "D",
+  "categoria": "Números en el trabajo",
+  "origen": "Viene del latín index: «el que señala» (por eso el dedo índice se llama así)",
+  "definicion": "Lista de los apartados de un documento con su página. También, un número que sirve para medir algo, como el índice de precios.",
+  "img_dibujo": "1CFGB_U3_INDICE_img.webp",
+  "contextos": [
+   {
+    "ambito": "Noticias",
+    "texto": "En las noticias hablan del índice de precios. Si sube, la compra del supermercado suele costar más."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Lista",
+    "img": null
+   },
+   {
+    "texto": "Sumario",
+    "img": null
+   },
+   {
+    "texto": "Indicador",
+    "img": null
+   }
+  ],
+  "antonimos": [],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U3",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD3 CFGB.pptx",
+  "palabra": "RATIO",
+  "tipo": "D",
+  "categoria": "Números en el trabajo",
+  "origen": "Viene del latín ratio: «cálculo, cuenta»",
+  "definicion": "Relación entre dos cantidades. Por ejemplo, cuántos alumnos hay por cada profesor.",
+  "img_dibujo": "1CFGB_U3_RATIO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Instituto",
+    "texto": "En muchos institutos la ratio es de unos veinticinco alumnos por clase. Si es más baja, el profesor puede ayudar más a cada uno."
+   },
+   {
+    "ambito": "Videojuegos",
+    "texto": "En muchos videojuegos aparece tu ratio de victorias: cuántas partidas ganas por cada una que pierdes."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Proporción",
+    "img": null
+   },
+   {
+    "texto": "Relación",
+    "img": null
+   },
+   {
+    "texto": "Razón",
+    "img": null
+   }
+  ],
+  "antonimos": [],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U3",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD3 CFGB.pptx",
+  "palabra": "MARGEN",
+  "tipo": "D",
+  "categoria": "Números en el trabajo",
+  "origen": "Viene del latín margo: «borde, orilla»",
+  "definicion": "Espacio en blanco alrededor de un texto. En un negocio, lo que se gana al vender algo: la diferencia entre lo que cuesta y su precio.",
+  "img_dibujo": "1CFGB_U3_MARGEN_img.webp",
+  "contextos": [
+   {
+    "ambito": "Fútbol",
+    "texto": "El equipo ganó por un margen de tres goles: 4 a 1. Esta vez, la diferencia fue clara."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Borde",
+    "img": null
+   },
+   {
+    "texto": "Orilla",
+    "img": null
+   },
+   {
+    "texto": "Ganancia",
+    "img": null
+   }
+  ],
+  "antonimos": [],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U4",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD4 CFGB.pptx",
+  "palabra": "CAVILAR",
+  "tipo": "D",
+  "categoria": "Pensar para resolver",
+  "origen": "Viene del latín cavillari: «buscar pegas, darle vueltas a algo»",
+  "definicion": "Pensar mucho en algo que te preocupa, dándole vueltas una y otra vez.",
+  "img_dibujo": "1CFGB_U4_CAVILAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Antes de un examen",
+    "texto": "La noche antes de un examen, mucha gente cavila en la cama y no puede dormir. Apuntar lo que te preocupa puede ayudar."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Reflexionar",
+    "img": null
+   },
+   {
+    "texto": "Meditar",
+    "img": null
+   },
+   {
+    "texto": "Rumiar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Olvidar",
+    "img": null
+   },
+   {
+    "texto": "Despreocuparse",
+    "img": null
+   },
+   {
+    "texto": "Desentenderse",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U4",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD4 CFGB.pptx",
+  "palabra": "RAZONAR",
+  "tipo": "D",
+  "categoria": "Pensar para resolver",
+  "origen": "Viene de razón, del latín ratio: «cálculo». Es la misma raíz que ratio (UD 3)",
+  "definicion": "Pensar paso a paso, con datos y con lógica, para llegar a una conclusión. También, explicar las razones de algo.",
+  "img_dibujo": "1CFGB_U4_RAZONAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "En un juicio",
+    "texto": "Una abogada razona delante del juez: presenta las pruebas una a una para demostrar lo que dice."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Pensar",
+    "img": null
+   },
+   {
+    "texto": "Deducir",
+    "img": null
+   },
+   {
+    "texto": "Argumentar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Adivinar",
+    "img": null
+   },
+   {
+    "texto": "Desvariar",
+    "img": null
+   },
+   {
+    "texto": "Disparatar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U4",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD4 CFGB.pptx",
+  "palabra": "DISCURRIR",
+  "tipo": "D",
+  "categoria": "Pensar para resolver",
+  "origen": "Viene del latín discurrere: «correr de un lado a otro», como la mente entre ideas",
+  "definicion": "Pensar hasta que se te ocurre una idea o una solución nueva.",
+  "img_dibujo": "1CFGB_U4_DISCURRIR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Fútbol",
+    "texto": "El entrenador discurre una jugada nueva para los córneres. El otro equipo no se la espera."
+   },
+   {
+    "ambito": "Otro significado",
+    "texto": "Discurrir también significa pasar o correr: el río discurre por el valle y la tarde discurre tranquila."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Idear",
+    "img": null
+   },
+   {
+    "texto": "Inventar",
+    "img": null
+   },
+   {
+    "texto": "Ingeniar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Copiar",
+    "img": null
+   },
+   {
+    "texto": "Atascarse",
+    "img": null
+   },
+   {
+    "texto": "Bloquearse",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD5 CFGB.pptx",
+  "palabra": "DOCUMENTAR",
+  "tipo": "D",
+  "categoria": "Gestión documental",
+  "origen": "Viene del latín documentum: «lo que sirve para probar algo»",
+  "definicion": "Dejar por escrito lo que se ha hecho, con datos y pruebas. Así queda constancia y otra persona lo puede comprobar.",
+  "img_dibujo": "1CFGB_U5_DOCUMENTAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Redes sociales",
+    "texto": "Si alguien te estafa en una venta por internet, documéntalo: haz capturas de los mensajes, con la fecha. Sin pruebas, es más difícil que te ayuden."
+   },
+   {
+    "ambito": "Biblioteca",
+    "texto": "La bibliotecaria cataloga cada libro nuevo: autor, tema y año. Lo coloca en su estantería y documenta cada préstamo en el ordenador."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Apuntar",
+    "img": null
+   },
+   {
+    "texto": "Registrar",
+    "img": null
+   },
+   {
+    "texto": "Justificar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ocultar",
+    "img": null
+   },
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Omitir",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD5 CFGB.pptx",
+  "palabra": "ARCHIVAR",
+  "tipo": "D",
+  "categoria": "Gestión documental",
+  "origen": "Viene del griego archeîon: «el lugar donde se guardan los papeles importantes»",
+  "definicion": "Guardar un documento en su sitio y en orden, en una carpeta de papel o del ordenador, para encontrarlo rápido cuando haga falta.",
+  "img_dibujo": "1CFGB_U5_ARCHIVAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Sanidad",
+    "texto": "En el centro de salud, el personal administrativo archiva los informes de cada paciente en el ordenador. Así, el médico los encuentra en segundos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Guardar",
+    "img": null
+   },
+   {
+    "texto": "Ordenar",
+    "img": null
+   },
+   {
+    "texto": "Almacenar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Perder",
+    "img": null
+   },
+   {
+    "texto": "Extraviar",
+    "img": null
+   },
+   {
+    "texto": "Traspapelar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD5 CFGB.pptx",
+  "palabra": "CATALOGAR",
+  "tipo": "D",
+  "categoria": "Gestión documental",
+  "origen": "Viene del griego katálogos: «lista»",
+  "definicion": "Poner a cada cosa sus datos (un código, el tipo, la fecha…) y apuntarla en una lista ordenada.",
+  "img_dibujo": "1CFGB_U5_CATALOGAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Comercio",
+    "texto": "En una tienda de ropa catalogan cada prenda: le ponen un código, la talla, el color y el precio. Así saben qué tienen en el almacén."
+   },
+   {
+    "ambito": "Biblioteca",
+    "texto": "La bibliotecaria cataloga cada libro nuevo: autor, tema y año. Lo coloca en su estantería y documenta cada préstamo en el ordenador."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Clasificar",
+    "img": null
+   },
+   {
+    "texto": "Etiquetar",
+    "img": null
+   },
+   {
+    "texto": "Inventariar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Mezclar",
+    "img": null
+   },
+   {
+    "texto": "Desordenar",
+    "img": null
+   },
+   {
+    "texto": "Revolver",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U6",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD6 CFGB.pptx",
+  "palabra": "ALMACÉN",
+  "tipo": "D",
+  "categoria": "Los espacios del trabajo",
+  "origen": "Viene del árabe andalusí almahzán: «depósito, lugar donde se guardan cosas»",
+  "definicion": "Lugar donde se guardan productos o materiales hasta que hacen falta. También, una tienda muy grande: los grandes almacenes.",
+  "img_dibujo": "1CFGB_U6_ALMACEN_img.webp",
+  "contextos": [
+   {
+    "ambito": "De compras",
+    "texto": "Los grandes almacenes son tiendas enormes, con ropa, perfumes y muebles en varias plantas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Depósito",
+    "img": null
+   },
+   {
+    "texto": "Bodega",
+    "img": null
+   },
+   {
+    "texto": "Trastero",
+    "img": null
+   }
+  ],
+  "antonimos": [],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U6",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD6 CFGB.pptx",
+  "palabra": "RECEPCIÓN",
+  "tipo": "D",
+  "categoria": "Los espacios del trabajo",
+  "origen": "Viene del latín receptio: «acción de recibir»",
+  "definicion": "Lugar a la entrada de un edificio donde se atiende a quien llega. También, la acción de recibir algo, como un paquete.",
+  "img_dibujo": "1CFGB_U6_RECEPCION_img.webp",
+  "contextos": [
+   {
+    "ambito": "Voleibol",
+    "texto": "La recepción es el primer toque: el equipo recibe el saque del rival y prepara su ataque."
+   },
+   {
+    "ambito": "Móvil",
+    "texto": "Dentro de un ascensor, la recepción de la señal del móvil puede empeorar. Por eso, a veces, se corta la llamada."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Entrada",
+    "img": null
+   },
+   {
+    "texto": "Mostrador",
+    "img": null
+   },
+   {
+    "texto": "Recibimiento",
+    "img": null
+   }
+  ],
+  "antonimos": [],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U6",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD6 CFGB.pptx",
+  "palabra": "PASILLO",
+  "tipo": "D",
+  "categoria": "Los espacios del trabajo",
+  "origen": "Viene de paso, del latín passus. Es un sitio hecho para pasar",
+  "definicion": "Espacio largo y estrecho por el que se pasa de un sitio a otro, en un edificio, una tienda o un avión.",
+  "img_dibujo": "1CFGB_U6_PASILLO_img.webp",
+  "contextos": [
+   {
+    "ambito": "En el avión",
+    "texto": "Al sacar el billete puedes elegir ventanilla o pasillo. Desde el pasillo es más fácil levantarse."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Corredor",
+    "img": null
+   },
+   {
+    "texto": "Galería",
+    "img": null
+   },
+   {
+    "texto": "Pasadizo",
+    "img": null
+   }
+  ],
+  "antonimos": [],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U7",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD7 CFGB.pptx",
+  "palabra": "COMPROMISO",
+  "tipo": "D",
+  "categoria": "Actitudes en el trabajo",
+  "origen": "Viene del latín compromissum: «promesa hecha entre varias personas»",
+  "definicion": "Palabra que das de hacer algo y esfuerzo por cumplirla. También, implicarte de verdad en un trabajo o en un grupo.",
+  "img_dibujo": "1CFGB_U7_COMPROMISO_img.webp",
+  "contextos": [
+   {
+    "ambito": "En tu agenda",
+    "texto": "«Esta tarde no puedo, tengo un compromiso.» Aquí, compromiso significa una cita que ya tienes."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Promesa",
+    "img": null
+   },
+   {
+    "texto": "Implicación",
+    "img": null
+   },
+   {
+    "texto": "Dedicación",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desinterés",
+    "img": null
+   },
+   {
+    "texto": "Abandono",
+    "img": null
+   },
+   {
+    "texto": "Indiferencia",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U7",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD7 CFGB.pptx",
+  "palabra": "INICIATIVA",
+  "tipo": "D",
+  "categoria": "Actitudes en el trabajo",
+  "origen": "Viene de iniciar, del latín initium: «comienzo»",
+  "definicion": "Capacidad de empezar algo por ti mismo, sin esperar a que te lo pidan. También, una idea para mejorar algo.",
+  "img_dibujo": "1CFGB_U7_INICIATIVA_img.webp",
+  "contextos": [
+   {
+    "ambito": "En el barrio",
+    "texto": "Unos vecinos tienen una iniciativa: plantar árboles en la plaza. Aquí, iniciativa significa proyecto."
+   },
+   {
+    "ambito": "Fútbol",
+    "texto": "El equipo lleva la iniciativa del partido: ataca más y decide cómo se juega."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Decisión",
+    "img": null
+   },
+   {
+    "texto": "Empuje",
+    "img": null
+   },
+   {
+    "texto": "Inventiva",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Pasividad",
+    "img": null
+   },
+   {
+    "texto": "Inacción",
+    "img": null
+   },
+   {
+    "texto": "Apatía",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U7",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD7 CFGB.pptx",
+  "palabra": "RESPONSABILIDAD",
+  "tipo": "D",
+  "categoria": "Actitudes en el trabajo",
+  "origen": "Viene de responder, del latín respondere: quien es responsable responde de lo que hace",
+  "definicion": "Cumplir con lo que te toca y aceptar las consecuencias de lo que haces. También, una tarea que está a tu cargo.",
+  "img_dibujo": "1CFGB_U7_RESPONSABILIDAD_img.webp",
+  "contextos": [
+   {
+    "ambito": "Seguros",
+    "texto": "El seguro de responsabilidad civil paga los daños que causes a otra persona, por ejemplo, con el coche."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Cumplimiento",
+    "img": null
+   },
+   {
+    "texto": "Seriedad",
+    "img": null
+   },
+   {
+    "texto": "Sensatez",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Irresponsabilidad",
+    "img": null
+   },
+   {
+    "texto": "Descuido",
+    "img": null
+   },
+   {
+    "texto": "Negligencia",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U8",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD8 CFGB.pptx",
+  "palabra": "NEGOCIAR",
+  "tipo": "D",
+  "categoria": "Llegar a acuerdos",
+  "origen": "Viene del latín negotiari: «hacer negocios, comerciar»",
+  "definicion": "Hablar con otra persona o grupo para llegar a un acuerdo en el que las dos partes ganan algo. También, comprar y vender para ganar dinero.",
+  "img_dibujo": "1CFGB_U8_NEGOCIAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "En el mercadillo",
+    "texto": "En algunos puestos se puede negociar el precio: el cliente ofrece menos y el vendedor rebaja un poco."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Tratar",
+    "img": null
+   },
+   {
+    "texto": "Pactar",
+    "img": null
+   },
+   {
+    "texto": "Regatear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Exigir",
+    "img": null
+   },
+   {
+    "texto": "Rechazar",
+    "img": null
+   },
+   {
+    "texto": "Imponer",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U8",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD8 CFGB.pptx",
+  "palabra": "MEDIAR",
+  "tipo": "D",
+  "categoria": "Llegar a acuerdos",
+  "origen": "Viene del latín mediare: «estar en medio»",
+  "definicion": "Ayudar a dos personas o grupos enfrentados a hablar y a llegar a un acuerdo, sin decidir por ellos. También, pasar el tiempo entre dos momentos.",
+  "img_dibujo": "1CFGB_U8_MEDIAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "En el instituto",
+    "texto": "Muchos institutos tienen alumnado mediador: chicos y chicas que ayudan a compañeros enfadados a hablar."
+   },
+   {
+    "ambito": "Entre dos fechas",
+    "texto": "«Entre el primer examen y el segundo media una semana.» Aquí, mediar significa pasar el tiempo entre dos cosas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Intervenir",
+    "img": null
+   },
+   {
+    "texto": "Ayudar",
+    "img": null
+   },
+   {
+    "texto": "Interceder",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Enfrentar",
+    "img": null
+   },
+   {
+    "texto": "Ignorar",
+    "img": null
+   },
+   {
+    "texto": "Desentenderse",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U8",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD8 CFGB.pptx",
+  "palabra": "CONSENSUAR",
+  "tipo": "D",
+  "categoria": "Llegar a acuerdos",
+  "origen": "Viene de consenso, del latín consensus: «sentir lo mismo, estar de acuerdo»",
+  "definicion": "Llegar a un acuerdo entre todas las personas de un grupo, después de escuchar todas las opiniones.",
+  "img_dibujo": "1CFGB_U8_CONSENSUAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "En política",
+    "texto": "A veces, los partidos consensúan una ley: la escriben entre todos para que la apoye casi todo el Parlamento."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Acordar",
+    "img": null
+   },
+   {
+    "texto": "Convenir",
+    "img": null
+   },
+   {
+    "texto": "Concertar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Discutir",
+    "img": null
+   },
+   {
+    "texto": "Discrepar",
+    "img": null
+   },
+   {
+    "texto": "Disentir",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U9",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD9 CFGB.pptx",
+  "palabra": "MANUFACTURAR",
+  "tipo": "D",
+  "categoria": "Del material al producto",
+  "origen": "Viene del latín manu factura: «hecho con la mano»",
+  "definicion": "Transformar materias primas en productos listos para usar, a mano o con máquinas. Por ejemplo, convertir el algodón en camisetas.",
+  "img_dibujo": "1CFGB_U9_MANUFACTURAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Moda",
+    "texto": "Algunas marcas de ropa no manufacturan sus prendas: encargan el trabajo a talleres de otros países."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Elaborar",
+    "img": null
+   },
+   {
+    "texto": "Transformar",
+    "img": null
+   },
+   {
+    "texto": "Confeccionar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Deshacer",
+    "img": null
+   },
+   {
+    "texto": "Desmontar",
+    "img": null
+   },
+   {
+    "texto": "Desarmar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U9",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD9 CFGB.pptx",
+  "palabra": "FABRICAR",
+  "tipo": "D",
+  "categoria": "Del material al producto",
+  "origen": "Viene del latín fabricare: «trabajar un material, construir»; de faber, «artesano»",
+  "definicion": "Hacer objetos con máquinas, muchas veces iguales y en gran cantidad. También, inventar algo que no es verdad: fabricar una excusa.",
+  "img_dibujo": "1CFGB_U9_FABRICAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Una excusa",
+    "texto": "«Se fabricó una excusa para no ir.» Aquí, fabricar significa inventar algo que no es verdad."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Hacer",
+    "img": null
+   },
+   {
+    "texto": "Construir",
+    "img": null
+   },
+   {
+    "texto": "Montar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Romper",
+    "img": null
+   },
+   {
+    "texto": "Destrozar",
+    "img": null
+   },
+   {
+    "texto": "Demoler",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U9",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD9 CFGB.pptx",
+  "palabra": "PRODUCIR",
+  "tipo": "D",
+  "categoria": "Del material al producto",
+  "origen": "Viene del latín producere: «llevar hacia delante, sacar a la luz»",
+  "definicion": "Hacer o dar algo útil, como alimentos, objetos o servicios. También, causar algo: el ruido produce dolor de cabeza.",
+  "img_dibujo": "1CFGB_U9_PRODUCIR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Cine",
+    "texto": "Una productora produce películas: busca el dinero, contrata a los actores y organiza el rodaje."
+   },
+   {
+    "ambito": "En el campo",
+    "texto": "Las abejas producen miel y los olivos producen aceitunas. Aquí, producir significa dar fruto."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Crear",
+    "img": null
+   },
+   {
+    "texto": "Generar",
+    "img": null
+   },
+   {
+    "texto": "Originar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Gastar",
+    "img": null
+   },
+   {
+    "texto": "Consumir",
+    "img": null
+   },
+   {
+    "texto": "Agotar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U10",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD10 CFGB.pptx",
+  "palabra": "SUBVENCIONAR",
+  "tipo": "D",
+  "categoria": "El dinero de un proyecto",
+  "origen": "Viene del latín subventio: «ayuda»; de subvenire, «venir en ayuda de alguien»",
+  "definicion": "Dar dinero, normalmente desde un organismo público, para ayudar a pagar una actividad o un proyecto. En general, ese dinero no se devuelve.",
+  "img_dibujo": "1CFGB_U10_SUBVENCIONAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Becas",
+    "texto": "Una beca es dinero para estudiar. Con las becas, el Estado subvenciona los estudios de muchos jóvenes."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ayudar",
+    "img": null
+   },
+   {
+    "texto": "Financiar",
+    "img": null
+   },
+   {
+    "texto": "Costear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Cobrar",
+    "img": null
+   },
+   {
+    "texto": "Recortar",
+    "img": null
+   },
+   {
+    "texto": "Gravar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U10",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD10 CFGB.pptx",
+  "palabra": "PATROCINAR",
+  "tipo": "D",
+  "categoria": "El dinero de un proyecto",
+  "origen": "Viene del latín patrocinium: «protección»; de patronus, «protector»",
+  "definicion": "Pagar parte de una actividad, como un equipo o una fiesta, a cambio de que salga tu nombre o tu marca. También, proteger o apoyar a alguien.",
+  "img_dibujo": "1CFGB_U10_PATROCINAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Carreras",
+    "texto": "Los coches de carreras van llenos de marcas: son las empresas que patrocinan al equipo."
+   },
+   {
+    "ambito": "Arte",
+    "texto": "Hace siglos, familias ricas patrocinaban a artistas: les pagaban para que pintaran o hicieran esculturas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Apoyar",
+    "img": null
+   },
+   {
+    "texto": "Respaldar",
+    "img": null
+   },
+   {
+    "texto": "Auspiciar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Abandonar",
+    "img": null
+   },
+   {
+    "texto": "Desatender",
+    "img": null
+   },
+   {
+    "texto": "Desamparar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1CFGB",
+  "curso_nombre": "1º CFGB",
+  "etapa": "cfgb",
+  "unidad": "U10",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD10 CFGB.pptx",
+  "palabra": "AVALAR",
+  "tipo": "D",
+  "categoria": "El dinero de un proyecto",
+  "origen": "Viene del francés aval: «firma que garantiza que se pagará una deuda»",
+  "definicion": "Comprometerse a pagar una deuda si la persona que la tiene no puede pagarla. También, demostrar que algo es bueno o verdad.",
+  "img_dibujo": "1CFGB_U10_AVALAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Ciencia",
+    "texto": "«Los estudios avalan que dormir bien ayuda a aprender.» Aquí, avalar significa demostrar que algo es verdad."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Garantizar",
+    "img": null
+   },
+   {
+    "texto": "Asegurar",
+    "img": null
+   },
+   {
+    "texto": "Responder por",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desconfiar",
+    "img": null
+   },
+   {
+    "texto": "Desmentir",
+    "img": null
+   },
+   {
+    "texto": "Desacreditar",
+    "img": null
+   }
+  ],
+  "frases": []
+ }
+]

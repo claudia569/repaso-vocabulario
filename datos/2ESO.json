@@ -1,0 +1,1514 @@
+[
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U1",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD1 2ESO.pptx",
+  "palabra": "AISLAR",
+  "tipo": "D",
+  "categoria": "Casa / Conservación",
+  "origen": "De isla (del latín insula): dejar algo solo, separado como una isla",
+  "definicion": "Separar algo o a alguien de lo que le rodea, para que no tenga contacto con ello ni le afecte.",
+  "img_dibujo": "2ESO_U1_AISLAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Química",
+    "texto": "En 1783, los hermanos Elhuyar consiguieron aislar un metal desconocido, el wolframio. En química, aislar una sustancia es separarla de las demás hasta obtenerla pura."
+   },
+   {
+    "ambito": "Obras en casa",
+    "texto": "Para que no entre agua en la ducha, el albañil sella las juntas con silicona. Y para que el piso no pierda el calor en invierno, aísla las paredes con placas de corcho o de lana de roca."
+   },
+   {
+    "ambito": "Cuerpo humano",
+    "texto": "El cuerpo regula su temperatura en torno a 37 °C: si hace calor, sudamos; si hace frío, tiritamos. Y cuando alguien tiene una enfermedad muy contagiosa, a veces hay que aislarlo."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Separar",
+    "img": null
+   },
+   {
+    "texto": "Apartar",
+    "img": null
+   },
+   {
+    "texto": "Incomunicar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Unir",
+    "img": null
+   },
+   {
+    "texto": "Juntar",
+    "img": null
+   },
+   {
+    "texto": "Comunicar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U1",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD1 2ESO.pptx",
+  "palabra": "SELLAR",
+  "tipo": "D",
+  "categoria": "Casa / Conservación",
+  "origen": "Del latín sigillum: sello, la marca de cera que cerraba las cartas",
+  "definicion": "Cerrar algo de forma hermética, de manera que no pueda entrar ni salir nada. También, poner un sello.",
+  "img_dibujo": "2ESO_U1_SELLAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Obras en casa",
+    "texto": "Para que no entre agua en la ducha, el albañil sella las juntas con silicona. Y para que el piso no pierda el calor en invierno, aísla las paredes con placas de corcho o de lana de roca."
+   },
+   {
+    "ambito": "Tecnología",
+    "texto": "Los móviles resistentes al agua llevan juntas que sellan cada abertura. Y muchos permiten regular el tiempo de pantalla para no pasar horas enganchados."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Cerrar",
+    "img": null
+   },
+   {
+    "texto": "Precintar",
+    "img": null
+   },
+   {
+    "texto": "Taponar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Abrir",
+    "img": null
+   },
+   {
+    "texto": "Destapar",
+    "img": null
+   },
+   {
+    "texto": "Desprecintar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U1",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD1 2ESO.pptx",
+  "palabra": "REGULAR",
+  "tipo": "D",
+  "categoria": "Casa / Conservación",
+  "origen": "Del latín regula: regla, la vara que servía para medir y trazar recto",
+  "definicion": "Ajustar el funcionamiento de algo para que se mantenga dentro de unos límites y funcione bien.",
+  "img_dibujo": "2ESO_U1_REGULAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Cuerpo humano",
+    "texto": "El cuerpo regula su temperatura en torno a 37 °C: si hace calor, sudamos; si hace frío, tiritamos. Y cuando alguien tiene una enfermedad muy contagiosa, a veces hay que aislarlo."
+   },
+   {
+    "ambito": "Tecnología",
+    "texto": "Los móviles resistentes al agua llevan juntas que sellan cada abertura. Y muchos permiten regular el tiempo de pantalla para no pasar horas enganchados."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ajustar",
+    "img": null
+   },
+   {
+    "texto": "Controlar",
+    "img": null
+   },
+   {
+    "texto": "Equilibrar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desajustar",
+    "img": null
+   },
+   {
+    "texto": "Descontrolar",
+    "img": null
+   },
+   {
+    "texto": "Desequilibrar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U2",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD2 2ESO.pptx",
+  "palabra": "TRACCIONAR",
+  "tipo": "D",
+  "categoria": "Movimiento / Fuerzas",
+  "origen": "Del latín trahere: «tirar de, arrastrar» (como tractor, atraer o extraer)",
+  "definicion": "Tirar de algo para moverlo o arrastrarlo. En un vehículo, hacer que las ruedas transmitan la fuerza del motor al suelo.",
+  "img_dibujo": "2ESO_U2_TRACCIONAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Campo",
+    "texto": "Un tractor tracciona el arado y lo arrastra por la tierra. Los todoterrenos tienen tracción en las cuatro ruedas para no quedarse atascados en el barro."
+   },
+   {
+    "ambito": "Medicina",
+    "texto": "Una escayola inmoviliza el hueso roto para que suelde bien. En cambio, el fisioterapeuta a veces tracciona suavemente el cuello o la espalda para aliviar el dolor."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Tirar",
+    "img": null
+   },
+   {
+    "texto": "Arrastrar",
+    "img": null
+   },
+   {
+    "texto": "Remolcar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Empujar",
+    "img": null
+   },
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Frenar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U2",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD2 2ESO.pptx",
+  "palabra": "PARALIZAR",
+  "tipo": "D",
+  "categoria": "Movimiento / Fuerzas",
+  "origen": "De parálisis, del griego parálysis: «aflojamiento», de lýein, «desatar»",
+  "definicion": "Detener el movimiento o la actividad de algo o de alguien, de forma que deja de moverse o de funcionar.",
+  "img_dibujo": "2ESO_U2_PARALIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Deporte",
+    "texto": "Una tormenta puede paralizar un partido durante media hora. Si un jugador se lesiona la rodilla, los sanitarios se la inmovilizan antes de sacarlo en camilla."
+   },
+   {
+    "ambito": "Emociones",
+    "texto": "El miedo escénico puede paralizarte: sabes la respuesta, pero no te salen las palabras. Respirar despacio ayuda a recuperar el control."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Detener",
+    "img": null
+   },
+   {
+    "texto": "Parar",
+    "img": null
+   },
+   {
+    "texto": "Bloquear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Activar",
+    "img": null
+   },
+   {
+    "texto": "Impulsar",
+    "img": null
+   },
+   {
+    "texto": "Reanudar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U2",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD2 2ESO.pptx",
+  "palabra": "INMOVILIZAR",
+  "tipo": "D",
+  "categoria": "Movimiento / Fuerzas",
+  "origen": "De inmóvil: in- («no») + móvil, del latín mobilis, «que se mueve»",
+  "definicion": "Sujetar algo o a alguien para que no pueda moverse, o dejarlo fijo en un sitio.",
+  "img_dibujo": "2ESO_U2_INMOVILIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Deporte",
+    "texto": "Una tormenta puede paralizar un partido durante media hora. Si un jugador se lesiona la rodilla, los sanitarios se la inmovilizan antes de sacarlo en camilla."
+   },
+   {
+    "ambito": "Medicina",
+    "texto": "Una escayola inmoviliza el hueso roto para que suelde bien. En cambio, el fisioterapeuta a veces tracciona suavemente el cuello o la espalda para aliviar el dolor."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Sujetar",
+    "img": null
+   },
+   {
+    "texto": "Fijar",
+    "img": null
+   },
+   {
+    "texto": "Asegurar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Liberar",
+    "img": null
+   },
+   {
+    "texto": "Mover",
+    "img": null
+   },
+   {
+    "texto": "Desatar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U3",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD3 2ESO.pptx",
+  "palabra": "DEGRADAR",
+  "tipo": "D",
+  "categoria": "Cuerpo / Salud",
+  "origen": "Del latín degradare: de- («hacia abajo») + gradus («escalón»), bajar de escalón",
+  "definicion": "Hacer que algo pierda calidad, fuerza o valor, desgastándolo poco a poco.",
+  "img_dibujo": "2ESO_U3_DEGRADAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Medio ambiente",
+    "texto": "El plástico tarda cientos de años en degradarse en el mar. Mientras tanto, se rompe en trozos diminutos que acaban en el estómago de peces y aves."
+   },
+   {
+    "ambito": "Patrimonio",
+    "texto": "La lluvia ácida degrada la piedra caliza de catedrales y monumentos. Los restauradores intentan remediar el daño limpiándola y protegiéndola con productos especiales."
+   },
+   {
+    "ambito": "Relaciones",
+    "texto": "Cuando un conflicto con un amigo se te va de las manos, pedir perdón a tiempo puede remediar la situación antes de que la amistad se degrade."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Deteriorar",
+    "img": null
+   },
+   {
+    "texto": "Desgastar",
+    "img": null
+   },
+   {
+    "texto": "Estropear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Mejorar",
+    "img": null
+   },
+   {
+    "texto": "Restaurar",
+    "img": null
+   },
+   {
+    "texto": "Conservar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U3",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD3 2ESO.pptx",
+  "palabra": "REMEDIAR",
+  "tipo": "D",
+  "categoria": "Cuerpo / Salud",
+  "origen": "Del latín remedium: «medicina», de mederi, «curar»",
+  "definicion": "Poner solución a un daño o a un problema, o reparar sus efectos.",
+  "img_dibujo": "2ESO_U3_REMEDIAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Patrimonio",
+    "texto": "La lluvia ácida degrada la piedra caliza de catedrales y monumentos. Los restauradores intentan remediar el daño limpiándola y protegiéndola con productos especiales."
+   },
+   {
+    "ambito": "Relaciones",
+    "texto": "Cuando un conflicto con un amigo se te va de las manos, pedir perdón a tiempo puede remediar la situación antes de que la amistad se degrade."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Solucionar",
+    "img": null
+   },
+   {
+    "texto": "Reparar",
+    "img": null
+   },
+   {
+    "texto": "Corregir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Empeorar",
+    "img": null
+   },
+   {
+    "texto": "Agravar",
+    "img": null
+   },
+   {
+    "texto": "Complicar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U3",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD3 2ESO.pptx",
+  "palabra": "ROBUSTECER",
+  "tipo": "D",
+  "categoria": "Cuerpo / Salud",
+  "origen": "De robusto, del latín robur: «roble», una madera muy dura",
+  "definicion": "Hacer más fuerte y resistente algo o a alguien.",
+  "img_dibujo": "2ESO_U3_ROBUSTECER_img.webp",
+  "contextos": [
+   {
+    "ambito": "Deporte",
+    "texto": "Entrenar la fuerza con constancia robustece músculos y huesos. Por eso los astronautas hacen ejercicio a diario en la estación espacial: sin gravedad, sus huesos se debilitan."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Fortalecer",
+    "img": null
+   },
+   {
+    "texto": "Reforzar",
+    "img": null
+   },
+   {
+    "texto": "Endurecer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Debilitar",
+    "img": null
+   },
+   {
+    "texto": "Ablandar",
+    "img": null
+   },
+   {
+    "texto": "Quebrantar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U4",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD4 2ESO.pptx",
+  "palabra": "YERMO",
+  "tipo": "D",
+  "categoria": "Naturaleza / Suelo",
+  "origen": "Del griego éremos: «desierto, solitario» (de ahí vienen también ermita y eremita)",
+  "definicion": "Dicho de un terreno: que no da fruto, porque no se cultiva o porque en él no puede crecer casi nada.",
+  "img_dibujo": "2ESO_U4_YERMO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Geografía",
+    "texto": "La tierra que rodea los volcanes suele ser muy fecunda, porque la ceniza aporta nutrientes. En Lanzarote se cultivan viñas sobre un paisaje de lava que parece yermo."
+   },
+   {
+    "ambito": "Clima",
+    "texto": "El cambio climático puede volver yermas tierras que hoy son fértiles: si llueve menos y hace más calor, el suelo se seca y se erosiona. Es la desertificación."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Estéril",
+    "img": null
+   },
+   {
+    "texto": "Árido",
+    "img": null
+   },
+   {
+    "texto": "Baldío",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Fértil",
+    "img": null
+   },
+   {
+    "texto": "Cultivado",
+    "img": null
+   },
+   {
+    "texto": "Productivo",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U4",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD4 2ESO.pptx",
+  "palabra": "FECUNDO",
+  "tipo": "D",
+  "categoria": "Naturaleza / Suelo",
+  "origen": "Del latín fecundus: «fértil, capaz de engendrar»",
+  "definicion": "Que es capaz de producir mucho: una tierra que puede dar muchas plantas, o una persona con muchas ideas.",
+  "img_dibujo": "2ESO_U4_FECUNDO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Literatura",
+    "texto": "Lope de Vega fue un autor muy fecundo: escribió cientos de obras de teatro. Por eso Cervantes lo llamó «monstruo de naturaleza»."
+   },
+   {
+    "ambito": "Geografía",
+    "texto": "La tierra que rodea los volcanes suele ser muy fecunda, porque la ceniza aporta nutrientes. En Lanzarote se cultivan viñas sobre un paisaje de lava que parece yermo."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Fértil",
+    "img": null
+   },
+   {
+    "texto": "Prolífico",
+    "img": null
+   },
+   {
+    "texto": "Feraz",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Infecundo",
+    "img": null
+   },
+   {
+    "texto": "Improductivo",
+    "img": null
+   },
+   {
+    "texto": "Agotado",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U4",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD4 2ESO.pptx",
+  "palabra": "FRUCTÍFERO",
+  "tipo": "D",
+  "categoria": "Naturaleza / Suelo",
+  "origen": "Del latín fructifer: fructus («fruto») + ferre («llevar»), «que lleva fruto»",
+  "definicion": "Que da fruto o produce buenos resultados.",
+  "img_dibujo": "2ESO_U4_FRUCTIFERO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Trabajo en equipo",
+    "texto": "Una lluvia de ideas es fructífera cuando todo el mundo participa y nadie se ríe de las propuestas de los demás."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Provechoso",
+    "img": null
+   },
+   {
+    "texto": "Beneficioso",
+    "img": null
+   },
+   {
+    "texto": "Útil",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Inútil",
+    "img": null
+   },
+   {
+    "texto": "Infructuoso",
+    "img": null
+   },
+   {
+    "texto": "Estéril",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD5 2ESO.pptx",
+  "palabra": "POLEMIZAR",
+  "tipo": "D",
+  "categoria": "Comunicación / Debate",
+  "origen": "De polémica, del griego polemikós: «de la guerra», de pólemos, «guerra»",
+  "definicion": "Discutir con alguien defendiendo opiniones enfrentadas, sobre todo en público.",
+  "img_dibujo": "2ESO_U5_POLEMIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Televisión",
+    "texto": "En algunos programas de debate, los invitados polemizan a gritos. Sube la audiencia, pero baja la calidad de los argumentos."
+   },
+   {
+    "ambito": "Redes sociales",
+    "texto": "En redes es fácil polemizar con desconocidos, pero casi nadie cambia de opinión. Antes de responder, conviene deliberar: ¿sirve de algo?"
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Discutir",
+    "img": null
+   },
+   {
+    "texto": "Debatir",
+    "img": null
+   },
+   {
+    "texto": "Rebatir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Coincidir",
+    "img": null
+   },
+   {
+    "texto": "Pactar",
+    "img": null
+   },
+   {
+    "texto": "Conciliar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD5 2ESO.pptx",
+  "palabra": "EJEMPLIFICAR",
+  "tipo": "D",
+  "categoria": "Comunicación / Debate",
+  "origen": "De ejemplo (latín exemplum, «muestra, modelo») + -ficar, de facere, «hacer»",
+  "definicion": "Explicar o demostrar una idea con ejemplos concretos para que se entienda mejor.",
+  "img_dibujo": "2ESO_U5_EJEMPLIFICAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "En clase",
+    "texto": "Un buen profesor ejemplifica cada concepto nuevo: la fracción 3/4 se entiende mejor con una pizza cortada en cuatro trozos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ilustrar",
+    "img": null
+   },
+   {
+    "texto": "Mostrar",
+    "img": null
+   },
+   {
+    "texto": "Concretar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Generalizar",
+    "img": null
+   },
+   {
+    "texto": "Abstraer",
+    "img": null
+   },
+   {
+    "texto": "Teorizar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD5 2ESO.pptx",
+  "palabra": "DELIBERAR",
+  "tipo": "D",
+  "categoria": "Comunicación / Debate",
+  "origen": "Del latín deliberare, de libra: «balanza», es decir, pesar las razones",
+  "definicion": "Pensar y hablar con calma las razones a favor y en contra de algo antes de tomar una decisión.",
+  "img_dibujo": "2ESO_U5_DELIBERAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Justicia",
+    "texto": "En un juicio con jurado, sus miembros se reúnen a solas para deliberar. No salen de la sala hasta decidir si la persona acusada es culpable o inocente."
+   },
+   {
+    "ambito": "Redes sociales",
+    "texto": "En redes es fácil polemizar con desconocidos, pero casi nadie cambia de opinión. Antes de responder, conviene deliberar: ¿sirve de algo?"
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Reflexionar",
+    "img": null
+   },
+   {
+    "texto": "Sopesar",
+    "img": null
+   },
+   {
+    "texto": "Considerar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Improvisar",
+    "img": null
+   },
+   {
+    "texto": "Precipitarse",
+    "img": null
+   },
+   {
+    "texto": "Sortear",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U6",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD6 2ESO.pptx",
+  "palabra": "SUBTERRÁNEO",
+  "tipo": "D",
+  "categoria": "Espacio / Lugar",
+  "origen": "Del latín subterraneus, de sub, «debajo», y terra, «tierra»",
+  "definicion": "Que está o sucede debajo de la superficie de la tierra.",
+  "img_dibujo": "2ESO_U6_SUBTERRANEO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Ciudad",
+    "texto": "Bajo las calles hay otra ciudad: líneas de metro, aparcamientos y tuberías. Todo ese mundo subterráneo funciona sin que lo veamos."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "Los animales terrestres viven sobre tierra firme. El topo vive en galerías subterráneas y el águila caza con ataques aéreos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Soterrado",
+    "img": null
+   },
+   {
+    "texto": "Enterrado",
+    "img": null
+   },
+   {
+    "texto": "Profundo",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Superficial",
+    "img": null
+   },
+   {
+    "texto": "Exterior",
+    "img": null
+   },
+   {
+    "texto": "Aéreo",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U6",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD6 2ESO.pptx",
+  "palabra": "TERRESTRE",
+  "tipo": "D",
+  "categoria": "Espacio / Lugar",
+  "origen": "Del latín terrestris, de terra, «tierra»",
+  "definicion": "Que pertenece a la Tierra, o que está o se mueve sobre tierra firme, y no en el agua ni en el aire.",
+  "img_dibujo": "2ESO_U6_TERRESTRE_img.webp",
+  "contextos": [
+   {
+    "ambito": "Planeta",
+    "texto": "La corteza terrestre es la capa exterior de la Tierra. Comparada con todo el planeta, es tan fina como la piel de una manzana."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "Los animales terrestres viven sobre tierra firme. El topo vive en galerías subterráneas y el águila caza con ataques aéreos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Terrenal",
+    "img": null
+   },
+   {
+    "texto": "Telúrico",
+    "img": null
+   },
+   {
+    "texto": "Continental",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Marítimo",
+    "img": null
+   },
+   {
+    "texto": "Celeste",
+    "img": null
+   },
+   {
+    "texto": "Aéreo",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U6",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD6 2ESO.pptx",
+  "palabra": "AÉREO",
+  "tipo": "D",
+  "categoria": "Espacio / Lugar",
+  "origen": "Del latín aerius, y este del griego aḗr, «aire»",
+  "definicion": "Que pertenece al aire, o que está, se hace o se mueve por el aire.",
+  "img_dibujo": "2ESO_U6_AEREO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Aeropuerto",
+    "texto": "Los controladores aéreos dirigen a los aviones desde la torre. Gracias a ellos, cada avión sigue su ruta sin acercarse a los demás."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "Los animales terrestres viven sobre tierra firme. El topo vive en galerías subterráneas y el águila caza con ataques aéreos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Atmosférico",
+    "img": null
+   },
+   {
+    "texto": "Volador",
+    "img": null
+   },
+   {
+    "texto": "Elevado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Terrestre",
+    "img": null
+   },
+   {
+    "texto": "Marítimo",
+    "img": null
+   },
+   {
+    "texto": "Subterráneo",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U7",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD7 2ESO.pptx",
+  "palabra": "PRECURSOR",
+  "tipo": "D",
+  "categoria": "Tiempo / Cambio",
+  "origen": "Del latín praecursor, «el que corre delante», de prae, «antes», y currere, «correr»",
+  "definicion": "Persona o cosa que empieza o anuncia algo que otros continúan después.",
+  "img_dibujo": "2ESO_U7_PRECURSOR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Arte",
+    "texto": "Los impresionistas fueron precursores de la pintura moderna. Se rieron de ellos, pero muchos artistas siguieron después su camino."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Pionero",
+    "img": null
+   },
+   {
+    "texto": "Predecesor",
+    "img": null
+   },
+   {
+    "texto": "Antecesor",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Sucesor",
+    "img": null
+   },
+   {
+    "texto": "Seguidor",
+    "img": null
+   },
+   {
+    "texto": "Continuador",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U7",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD7 2ESO.pptx",
+  "palabra": "DESCENDENTE",
+  "tipo": "D",
+  "categoria": "Tiempo / Cambio",
+  "origen": "Del latín descendens, de descendere, «bajar», de de-, «hacia abajo», y scandere, «subir»",
+  "definicion": "Que baja, o que va de más a menos.",
+  "img_dibujo": "2ESO_U7_DESCENDENTE_img.webp",
+  "contextos": [
+   {
+    "ambito": "Gráficas",
+    "texto": "Cuando las ventas bajan mes tras mes, la gráfica dibuja una línea descendente. Basta un vistazo para saber que el negocio va mal."
+   },
+   {
+    "ambito": "Espacio",
+    "texto": "Una nave que regresa a la Tierra sigue una trayectoria descendente. Sus datos sirven para preparar las misiones venideras."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Decreciente",
+    "img": null
+   },
+   {
+    "texto": "Menguante",
+    "img": null
+   },
+   {
+    "texto": "En bajada",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ascendente",
+    "img": null
+   },
+   {
+    "texto": "Creciente",
+    "img": null
+   },
+   {
+    "texto": "En subida",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U7",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD7 2ESO.pptx",
+  "palabra": "VENIDERO",
+  "tipo": "D",
+  "categoria": "Tiempo / Cambio",
+  "origen": "De venir, del latín venire, con el sufijo -dero: «lo que ha de venir»",
+  "definicion": "Que está por venir; que sucederá en el futuro.",
+  "img_dibujo": "2ESO_U7_VENIDERO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Planeta",
+    "texto": "Las decisiones que tomamos hoy afectan a los años venideros. Lo que hagamos con el agua y el clima lo notarán nuestros nietos."
+   },
+   {
+    "ambito": "Espacio",
+    "texto": "Una nave que regresa a la Tierra sigue una trayectoria descendente. Sus datos sirven para preparar las misiones venideras."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Futuro",
+    "img": null
+   },
+   {
+    "texto": "Próximo",
+    "img": null
+   },
+   {
+    "texto": "Posterior",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Pasado",
+    "img": null
+   },
+   {
+    "texto": "Anterior",
+    "img": null
+   },
+   {
+    "texto": "Pretérito",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U8",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD8 2ESO.pptx",
+  "palabra": "MAYORITARIO",
+  "tipo": "D",
+  "categoria": "Cantidad / Proporción",
+  "origen": "De mayoría, y esta del latín maior, «más grande»",
+  "definicion": "Que forma la mayor parte de un conjunto, o que tiene más apoyos que los demás.",
+  "img_dibujo": "2ESO_U8_MAYORITARIO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Política",
+    "texto": "En unas elecciones, el partido mayoritario es el que consigue más votos. Si no tiene mayoría absoluta, necesita pactar con otros."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Predominante",
+    "img": null
+   },
+   {
+    "texto": "Dominante",
+    "img": null
+   },
+   {
+    "texto": "Principal",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Minoritario",
+    "img": null
+   },
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Secundario",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U8",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD8 2ESO.pptx",
+  "palabra": "MINORITARIO",
+  "tipo": "D",
+  "categoria": "Cantidad / Proporción",
+  "origen": "De minoría, y esta del latín minor, «más pequeño»",
+  "definicion": "Que forma la parte más pequeña de un conjunto, o que tiene menos apoyos que los demás.",
+  "img_dibujo": "2ESO_U8_MINORITARIO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Música",
+    "texto": "Muchos grupos empiezan con un público minoritario, de unos pocos fans. Con los años, alguno llega a llenar estadios."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Reducido",
+    "img": null
+   },
+   {
+    "texto": "Residual",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Mayoritario",
+    "img": null
+   },
+   {
+    "texto": "Predominante",
+    "img": null
+   },
+   {
+    "texto": "Generalizado",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U8",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD8 2ESO.pptx",
+  "palabra": "ÍNTEGRO",
+  "tipo": "D",
+  "categoria": "Cantidad / Proporción",
+  "origen": "Del latín integer, «entero, intacto», de in-, «no», y tangere, «tocar»: «no tocado»",
+  "definicion": "Que está completo, sin que le falte nada. También se dice de la persona honrada.",
+  "img_dibujo": "2ESO_U8_INTEGRO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Personas",
+    "texto": "Una persona íntegra es honrada: actúa bien aunque nadie la vea y no se deja comprar por dinero ni por favores."
+   },
+   {
+    "ambito": "Libros",
+    "texto": "Esta edición recoge la obra íntegra de la autora, sin cortes ni capítulos resumidos. Es más larga, pero está completa."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Completo",
+    "img": null
+   },
+   {
+    "texto": "Entero",
+    "img": null
+   },
+   {
+    "texto": "Intacto",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Incompleto",
+    "img": null
+   },
+   {
+    "texto": "Parcial",
+    "img": null
+   },
+   {
+    "texto": "Mermado",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U9",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD9 2ESO.pptx",
+  "palabra": "INFERIR",
+  "tipo": "D",
+  "categoria": "Pensamiento / Razonamiento",
+  "origen": "Del latín inferre, «llevar hacia dentro», de in-, «en», y ferre, «llevar»",
+  "definicion": "Sacar una conclusión a partir de pistas o datos, aunque nadie la diga de forma directa.",
+  "img_dibujo": "2ESO_U9_INFERIR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Lectura",
+    "texto": "Al leer, inferimos lo que el autor no dice: si un personaje tiembla y mira la puerta, sabemos que tiene miedo."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Extraer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ignorar",
+    "img": null
+   },
+   {
+    "texto": "Omitir",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U9",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD9 2ESO.pptx",
+  "palabra": "DEDUCIR",
+  "tipo": "D",
+  "categoria": "Pensamiento / Razonamiento",
+  "origen": "Del latín deducere, «sacar de, conducir desde», de de-, «desde», y ducere, «llevar»",
+  "definicion": "Sacar una conclusión segura aplicando una regla o algo que ya se sabe.",
+  "img_dibujo": "2ESO_U9_DEDUCIR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Detectives",
+    "texto": "Los detectives infieren a partir de pistas: una huella, una mancha o una hora. De ellas deducen quién estuvo en el lugar."
+   },
+   {
+    "ambito": "Matemáticas",
+    "texto": "En geometría, deducimos propiedades nuevas a partir de otras que ya están demostradas, paso a paso."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Concluir",
+    "img": null
+   },
+   {
+    "texto": "Razonar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Suponer",
+    "img": null
+   },
+   {
+    "texto": "Adivinar",
+    "img": null
+   },
+   {
+    "texto": "Improvisar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U9",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD9 2ESO.pptx",
+  "palabra": "EXTRAPOLAR",
+  "tipo": "D",
+  "categoria": "Pensamiento / Razonamiento",
+  "origen": "De extra-, «fuera de», formada a imitación de interpolar",
+  "definicion": "Aplicar una conclusión o una regla a casos distintos de aquellos en los que se comprobó.",
+  "img_dibujo": "2ESO_U9_EXTRAPOLAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Encuestas",
+    "texto": "Los resultados de una encuesta a mil personas se extrapolan a todo el país. Si la muestra está mal elegida, la conclusión falla."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Generalizar",
+    "img": null
+   },
+   {
+    "texto": "Trasladar",
+    "img": null
+   },
+   {
+    "texto": "Proyectar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Limitar",
+    "img": null
+   },
+   {
+    "texto": "Restringir",
+    "img": null
+   },
+   {
+    "texto": "Ceñirse",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U10",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD10 2ESO.pptx",
+  "palabra": "PARLAMENTAR",
+  "tipo": "D",
+  "categoria": "Diálogo / Acuerdo",
+  "origen": "De parlamento, del francés parlement, y este de parler, «hablar»",
+  "definicion": "Hablar dos o más partes entre sí para intentar llegar a un acuerdo.",
+  "img_dibujo": "2ESO_U10_PARLAMENTAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Política",
+    "texto": "En el Congreso, los grupos parlamentan durante semanas antes de votar una ley importante. Así intentan sumar apoyos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Negociar",
+    "img": null
+   },
+   {
+    "texto": "Dialogar",
+    "img": null
+   },
+   {
+    "texto": "Conferenciar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Enfrentarse",
+    "img": null
+   },
+   {
+    "texto": "Romper",
+    "img": null
+   },
+   {
+    "texto": "Callar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U10",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD10 2ESO.pptx",
+  "palabra": "CONSENSUAR",
+  "tipo": "D",
+  "categoria": "Diálogo / Acuerdo",
+  "origen": "De consenso, del latín consensus, «acuerdo», de cum, «con», y sentire, «sentir»",
+  "definicion": "Llegar a un acuerdo con el que están conformes todas las partes.",
+  "img_dibujo": "2ESO_U10_CONSENSUAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Trabajo",
+    "texto": "La empresa y los trabajadores consensuaron un nuevo horario: entrar antes los viernes a cambio de salir a mediodía."
+   },
+   {
+    "ambito": "Instituto",
+    "texto": "Al empezar el curso, las normas de convivencia del aula se pueden consensuar entre todos. Así es más fácil cumplirlas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Acordar",
+    "img": null
+   },
+   {
+    "texto": "Pactar",
+    "img": null
+   },
+   {
+    "texto": "Convenir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Imponer",
+    "img": null
+   },
+   {
+    "texto": "Discrepar",
+    "img": null
+   },
+   {
+    "texto": "Disentir",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "2ESO",
+  "curso_nombre": "2º ESO",
+  "etapa": "eso",
+  "unidad": "U10",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD10 2ESO.pptx",
+  "palabra": "ARGÜIR",
+  "tipo": "D",
+  "categoria": "Diálogo / Acuerdo",
+  "origen": "Del latín arguere, «aclarar, demostrar»",
+  "definicion": "Dar razones a favor o en contra de algo para defender una idea.",
+  "img_dibujo": "2ESO_U10_ARGUIR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Justicia",
+    "texto": "En un juicio, la abogada arguye que no hay pruebas suficientes para condenar a su cliente y pide que lo dejen libre."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Argumentar",
+    "img": null
+   },
+   {
+    "texto": "Alegar",
+    "img": null
+   },
+   {
+    "texto": "Razonar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Asentir",
+    "img": null
+   },
+   {
+    "texto": "Acatar",
+    "img": null
+   },
+   {
+    "texto": "Admitir",
+    "img": null
+   }
+  ],
+  "frases": []
+ }
+]

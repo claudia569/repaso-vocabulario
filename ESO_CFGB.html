@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso de vocabulario · ESO y CFGB</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --azul:#1268b3; --cian:#00b0f0; --verde:#00a94f; --verdeclaro:#92d050;
+  --rojo:#e8112d; --rojoosc:#b00020; --ambar:#f5a800;
+  --gris:#f1f2f4; --borde:#d8dbe0; --texto:#22262b;
+}
+html,body{margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--texto);
+     background:#e9ecef;display:flex;min-height:100vh}
+
+/* ---------- índice lateral ---------- */
+#indice{width:270px;flex:0 0 270px;background:#fff;border-right:1px solid var(--borde);
+        display:flex;flex-direction:column;height:100vh;position:sticky;top:0}
+#indice h1{font-size:17px;margin:0;padding:16px 16px 10px;line-height:1.25}
+#indice h1 small{display:block;font-weight:400;font-size:12px;color:#6b7280;margin-top:3px}
+#buscar{margin:0 16px 10px;padding:8px 10px;border:1px solid var(--borde);
+        border-radius:8px;font-size:14px;width:calc(100% - 32px)}
+#lista{overflow-y:auto;flex:1;padding-bottom:24px}
+.grupo{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+       color:#6b7280;background:#f6f7f9;padding:7px 16px;position:sticky;top:0;
+       border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
+.item{display:flex;justify-content:space-between;gap:8px;align-items:baseline;
+      padding:8px 16px;cursor:pointer;font-size:14px;border-bottom:1px solid #f0f1f3}
+.item:hover{background:#eef5fc}
+.item.activo{background:var(--azul);color:#fff}
+.item .u{font-size:11px;color:#9ca3af}
+.item.activo .u{color:#cfe3f7}
+
+/* ---------- ficha ---------- */
+#panel{flex:1;padding:22px 26px 40px;min-width:0}
+.cabecera{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.cabecera .titulo{font-size:26px;font-weight:700;margin:0}
+.cabecera .meta{font-size:13px;color:#5b6472}
+.botones{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+button.acc{border:1px solid var(--borde);background:#fff;border-radius:8px;
+      padding:8px 13px;font-size:13px;cursor:pointer;font-family:inherit;color:var(--texto)}
+button.acc:hover{background:#f3f6f9}
+button.acc:disabled{opacity:.4;cursor:default}
+
+.ficha{display:grid;gap:10px;
+       grid-template-columns:1fr 1fr 1.05fr;
+       grid-template-areas:"fon fon esc" "def def dib" "sin ant fra"}
+.b-fon{grid-area:fon}.b-esc{grid-area:esc}.b-def{grid-area:def}
+.b-dib{grid-area:dib}.b-sin{grid-area:sin}.b-ant{grid-area:ant}.b-fra{grid-area:fra}
+
+.bloque{background:#fff;border:1px solid var(--borde);border-radius:10px;overflow:hidden;
+        display:flex;flex-direction:column;min-width:0;
+        box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.bloque > h2{margin:0;font-size:14px;font-weight:700;letter-spacing:.02em;color:#fff;
+             padding:8px 12px;text-align:center}
+.b-fon>h2{background:var(--azul)}.b-esc>h2{background:var(--cian)}
+.b-def>h2{background:var(--verde)}.b-dib>h2{background:var(--verdeclaro)}
+.b-sin>h2{background:var(--rojo)}.b-ant>h2{background:var(--rojoosc)}
+.b-fra>h2{background:var(--ambar)}
+
+.cuerpo{position:relative;flex:1;min-height:132px;display:flex;align-items:center;
+        justify-content:center;padding:14px;background:var(--gris)}
+.contenido{width:100%;display:flex;align-items:center;justify-content:center;
+           flex-direction:column;gap:10px}
+.tapa{position:absolute;inset:0;background:var(--gris);display:flex;align-items:center;
+      justify-content:center;gap:9px;cursor:pointer;color:#7b8494;font-size:14px;
+      font-weight:600;user-select:none;transition:background .15s}
+.tapa:hover{background:#e6e9ee;color:#4b5563}
+.tapa svg{width:19px;height:19px;flex:0 0 19px}
+.bloque.abierto .tapa{display:none}
+.bloque.abierto .cuerpo{cursor:pointer}
+
+/* contenidos concretos */
+.fonemas{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.fonemas img{height:78px;width:auto;border-radius:5px}
+.silabas{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-top:2px}
+.silabas span{background:#fff;border:1px solid var(--borde);border-radius:7px;
+              padding:4px 11px;font-size:15px;font-weight:600}
+.palabra{font-size:34px;font-weight:700;letter-spacing:.01em;text-align:center;
+         line-height:1.15;word-break:break-word}
+.definicion{font-size:19px;line-height:1.45;text-align:center;max-width:64ch}
+.frase{font-size:18px;line-height:1.45;text-align:center}
+.ilustra{max-width:100%;max-height:210px;border-radius:8px;display:block}
+.b-fra .ilustra{max-height:150px}
+.lista-sa{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;width:100%}
+.sa{display:flex;flex-direction:column;align-items:center;gap:5px;width:92px}
+.sa img{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:7px;
+        border:1px solid var(--borde)}
+.sa span{font-size:13px;font-weight:700;text-align:center;line-height:1.15;
+         word-break:break-word}
+.altavoz{border:none;background:transparent;cursor:pointer;font-size:20px;padding:2px 6px;
+         line-height:1;opacity:.55}
+.altavoz:hover{opacity:1}
+.vacio{color:#9aa2ad;font-size:14px;font-style:italic}
+.creditos{margin-top:18px;font-size:12px;color:#79828f;line-height:1.5;max-width:80ch}
+.creditos a{color:#5b6472}
+
+@media (max-width:1100px){
+  .ficha{grid-template-columns:1fr 1fr;
+         grid-template-areas:"fon fon" "esc dib" "def def" "sin ant" "fra fra"}
+}
+@media (max-width:760px){
+  body{flex-direction:column}
+  #indice{width:100%;flex:none;height:auto;position:static;border-right:none;
+          border-bottom:1px solid var(--borde)}
+  #lista{max-height:230px}
+  .ficha{grid-template-columns:1fr;
+         grid-template-areas:"fon" "esc" "def" "dib" "sin" "ant" "fra"}
+  #panel{padding:16px}
+  .cabecera .titulo{font-size:22px}
+  .botones{margin-left:0;width:100%}
+  .botones button.acc{flex:1 1 auto}
+  .palabra{font-size:28px}
+  .definicion{font-size:17px}
+}
+
+/* ===== Versión visual 2 (prueba): más color, letra redonda, tarjetas suaves ===== */
+:root{
+  --azul:#2b6cb0; --cian:#0ea5e9; --verde:#16a34a; --verdeclaro:#a3e635;
+  --rojo:#f43f5e; --rojoosc:#be185d; --ambar:#f59e0b;
+  --gris:#f5f7fb; --borde:#e2e8f0; --texto:#1e293b;
+}
+body{font-family:"Nunito","Segoe UI",system-ui,sans-serif;
+     background:linear-gradient(160deg,#eef4ff 0%,#faf7ff 100%);background-attachment:fixed}
+#indice{background:#fff;border-right:none;box-shadow:4px 0 18px rgba(30,41,59,.06)}
+#indice h1{font-size:19px;font-weight:800;color:#1e3a5f}
+#indice h1 small{font-weight:600;color:#64748b;font-size:13px}
+#buscar{border:2px solid #e2e8f0;border-radius:999px;padding:9px 16px;font-family:inherit;
+        font-size:14px;outline:none}
+#buscar:focus{border-color:var(--cian)}
+.grupo{background:#f8fafc;color:#475569;font-weight:800;letter-spacing:.08em;border-color:#eef2f7}
+.item{border-bottom:none;margin:2px 10px;border-radius:10px;padding:9px 12px;
+      font-weight:600;font-size:15px;color:#334155}
+.item:hover{background:#eef6ff}
+.item.activo{background:linear-gradient(135deg,#2b6cb0,#0ea5e9);color:#fff;
+             box-shadow:0 4px 10px rgba(43,108,176,.25)}
+.item .u{font-weight:700;font-size:11px;background:#eef2f7;color:#475569;
+         border-radius:999px;padding:2px 8px}
+.item.activo .u{background:rgba(255,255,255,.25);color:#fff}
+#panel{padding:28px 34px 44px}
+.cabecera{margin-bottom:20px}
+.cabecera .titulo{font-size:38px;font-weight:800;color:#1e3a5f}
+.cabecera .meta{font-size:14px;font-weight:700;color:#2b6cb0;background:#e0efff;
+                padding:5px 12px;border-radius:999px}
+button.acc{border:none;background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;
+           color:#334155;box-shadow:0 1px 3px rgba(15,23,42,.12);transition:transform .1s}
+button.acc:hover{background:#f1f5f9;transform:translateY(-1px)}
+#abrir{background:#2b6cb0;color:#fff}
+#abrir:hover{background:#245d99}
+.ficha{gap:14px}
+.bloque{border:none;border-radius:18px;background:#fff;
+        box-shadow:0 6px 18px rgba(30,58,95,.08)}
+.bloque > h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;
+             padding:10px 14px}
+.b-fon>h2{background:linear-gradient(135deg,#2b6cb0,#3b82f6)}
+.b-esc>h2{background:linear-gradient(135deg,#0ea5e9,#22d3ee)}
+.b-def>h2{background:linear-gradient(135deg,#16a34a,#22c55e)}
+.b-dib>h2{background:linear-gradient(135deg,#84cc16,#bef264);color:#1a2e05}
+.b-sin>h2{background:linear-gradient(135deg,#f43f5e,#fb7185)}
+.b-ant>h2{background:linear-gradient(135deg,#be185d,#db2777)}
+.b-fra>h2{background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#451a03}
+.cuerpo{background:#fbfcfe}
+.tapa{background:repeating-linear-gradient(45deg,#f8fafc 0 10px,#f1f5f9 10px 20px);
+      color:#475569;font-weight:700;font-size:15px}
+.tapa:hover{background:repeating-linear-gradient(45deg,#eef6ff 0 10px,#e0efff 10px 20px);
+            color:#2b6cb0}
+.palabra{font-size:46px;font-weight:800;color:#1e3a5f}
+.definicion{font-size:21px;color:#334155}
+.frase{font-size:20px;color:#334155;font-style:italic}
+.silabas span{background:#eef6ff;border:none;color:#1e3a5f;border-radius:999px;
+              padding:5px 14px;font-weight:700}
+.fonemas img{border-radius:12px;box-shadow:0 2px 6px rgba(15,23,42,.10)}
+.ilustra{border-radius:14px;box-shadow:0 2px 8px rgba(15,23,42,.10)}
+.sa{width:104px}
+.sa img{width:84px;height:84px;border-radius:14px;border:none;
+        box-shadow:0 2px 6px rgba(15,23,42,.10)}
+.sa span{font-size:14px;font-weight:800;color:#334155}
+.altavoz{font-size:22px;opacity:.7}
+.creditos{font-size:12px;color:#64748b}
+@media (max-width:760px){
+  .cabecera .titulo{font-size:30px}
+  .palabra{font-size:36px}
+}
+
+/* ===== Menú lateral plegable: por defecto oculto, para ver solo el repaso ===== */
+body{display:block}
+#indice{position:fixed;top:0;left:0;bottom:0;width:300px;max-width:88vw;height:auto;z-index:30;
+        transform:translateX(-105%);transition:transform .25s ease;
+        box-shadow:6px 0 28px rgba(15,23,42,.18);border-bottom:none}
+body.menu-abierto #indice{transform:none}
+#velo{position:fixed;inset:0;background:rgba(15,23,42,.35);z-index:20;display:none}
+body.menu-abierto #velo{display:block}
+#lista{max-height:none}
+#btn-menu{font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;
+          border:none;border-radius:999px;padding:8px 16px;color:#fff;background:var(--azul);
+          box-shadow:0 2px 6px rgba(15,23,42,.15)}
+#btn-menu:hover{filter:brightness(1.08)}
+#cerrar-menu{position:absolute;top:10px;right:12px;border:none;background:#f1f5f9;
+             border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;color:#475569}
+/* ===== Ficha de 4º-6º EP: texto de contexto, transferencias y frases ===== */
+.ficha.tipoB{grid-template-areas:"esc ctx ctx" "def def tra" "sin ant fra"}
+.b-ctx{grid-area:ctx}.b-tra{grid-area:tra}
+.b-ctx>h2{background:var(--azul)}.b-tra>h2{background:var(--verdeclaro);color:#14341f}
+.ctx-texto{font-size:18px;line-height:1.5;text-align:left;max-width:70ch}
+.ctx-texto.largo{font-size:16px}
+.ejemplos{display:flex;flex-direction:column;gap:12px;width:100%}
+.ejemplo{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--borde);
+         border-radius:10px;padding:8px 10px}
+.ejemplo img{width:86px;height:86px;object-fit:contain;border-radius:8px;flex:0 0 86px}
+.ejemplo p{margin:0;font-size:16px;line-height:1.4;text-align:left}
+.frases-lista{margin:0;padding-left:20px;font-size:17px;line-height:1.45;text-align:left;
+              display:flex;flex-direction:column;gap:8px}
+.tipoB .b-fra .ilustra{max-height:none}
+@media (max-width:1100px){
+  .ficha.tipoB{grid-template-areas:"esc esc" "ctx ctx" "def tra" "sin ant" "fra fra"}
+}
+@media (max-width:760px){
+  .ficha.tipoB{grid-template-areas:"esc" "ctx" "def" "tra" "sin" "ant" "fra"}
+}
+/* ===== Ficha de ESO/CFGB (tipo D): origen, definición con imagen y usos en otros contextos ===== */
+.ficha.tipoD{grid-template-areas:"esc def dib" "ctx ctx ctx" "sin ant ant"}
+.tipoD .b-ctx>h2{background:var(--verdeclaro);color:#14341f}
+.origen{font-size:15px;line-height:1.4;color:#475569;font-style:italic;margin-top:8px;text-align:center}
+.categoria{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#64748b;margin-bottom:4px;text-align:center}
+.ctx-lista{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;width:100%}
+.ctx-lista li{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:10px 12px;
+              font-size:16px;line-height:1.45;text-align:left}
+.ctx-lista .ambito{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#15803d;margin-bottom:3px}
+@media (max-width:1100px){
+  .ficha.tipoD{grid-template-areas:"esc esc" "def dib" "ctx ctx" "sin ant"}
+}
+@media (max-width:760px){
+  .ficha.tipoD{grid-template-areas:"esc" "def" "dib" "ctx" "sin" "ant"}
+}
+#btn-inicio{font-family:inherit;font-weight:800;font-size:15px;text-decoration:none;
+            border:2px solid var(--azul);border-radius:999px;padding:6px 14px;color:var(--azul);
+            background:#fff;display:inline-flex;align-items:center;white-space:nowrap}
+#btn-inicio:hover{background:var(--azul);color:#fff}
+#sel-curso{font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;
+          border:2px solid var(--azul);border-radius:999px;padding:6px 12px;color:var(--azul);
+          background:#fff}
+#sel-curso:focus{outline:3px solid rgba(37,99,235,.25)}
+@media (max-width:760px){
+  #indice{width:300px;height:auto;position:fixed;border-bottom:none}
+}
+</style>
+</head>
+<body>
+<div id="velo"></div>
+<aside id="indice">
+  <button id="cerrar-menu" title="Cerrar el menú">✕</button>
+  <h1>Repaso de vocabulario<small>ESO y CFGB · 60 palabras</small></h1>
+  <input id="buscar" type="search" placeholder="Buscar palabra o unidad…" autocomplete="off">
+  <div id="lista"></div>
+</aside>
+
+<main id="panel">
+  <div class="cabecera">
+    <h2 class="titulo" id="titulo"></h2>
+    <span class="meta" id="meta"></span>
+    <div class="botones">
+      <a id="btn-inicio" href="index.html" title="Volver a la página de inicio">⌂ Inicio</a>
+      <select id="sel-curso" title="Elegir curso"><option value="">Todos los cursos</option><option value="2ESO">2º ESO</option><option value="1CFGB">1º CFGB</option></select>
+      <button id="btn-menu" title="Ver la lista de palabras">☰ Palabras</button>
+      <button class="acc" id="prev">← Anterior</button>
+      <button class="acc" id="next">Siguiente →</button>
+      <button class="acc" id="abrir">Destapar todo</button>
+      <button class="acc" id="cerrar">Tapar todo</button>
+    </div>
+  </div>
+  <div class="ficha" id="ficha"></div>
+  <p class="creditos">Contenidos didácticos: material propio del centro.</p>
+</main>
+
+<script>const FICHAS=[{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U1","palabra":"AISLAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Casa / Conservación","origen":"De isla (del latín insula): dejar algo solo, separado como una isla","contextos":[{"ambito":"Química","texto":"En 1783, los hermanos Elhuyar consiguieron aislar un metal desconocido, el wolframio. En química, aislar una sustancia es separarla de las demás hasta obtenerla pura."},{"ambito":"Obras en casa","texto":"Para que no entre agua en la ducha, el albañil sella las juntas con silicona. Y para que el piso no pierda el calor en invierno, aísla las paredes con placas de corcho o de lana de roca."},{"ambito":"Cuerpo humano","texto":"El cuerpo regula su temperatura en torno a 37 °C: si hace calor, sudamos; si hace frío, tiritamos. Y cuando alguien tiene una enfermedad muy contagiosa, a veces hay que aislarlo."}],"definicion":"Separar algo o a alguien de lo que le rodea, para que no tenga contacto con ello ni le afecte.","dibujo":"assets/img/2ESO/2ESO_U1_AISLAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Separar","src":""},{"texto":"Apartar","src":""},{"texto":"Incomunicar","src":""}],"antonimos":[{"texto":"Unir","src":""},{"texto":"Juntar","src":""},{"texto":"Comunicar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U1","palabra":"SELLAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Casa / Conservación","origen":"Del latín sigillum: sello, la marca de cera que cerraba las cartas","contextos":[{"ambito":"Obras en casa","texto":"Para que no entre agua en la ducha, el albañil sella las juntas con silicona. Y para que el piso no pierda el calor en invierno, aísla las paredes con placas de corcho o de lana de roca."},{"ambito":"Tecnología","texto":"Los móviles resistentes al agua llevan juntas que sellan cada abertura. Y muchos permiten regular el tiempo de pantalla para no pasar horas enganchados."}],"definicion":"Cerrar algo de forma hermética, de manera que no pueda entrar ni salir nada. También, poner un sello.","dibujo":"assets/img/2ESO/2ESO_U1_SELLAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Cerrar","src":""},{"texto":"Precintar","src":""},{"texto":"Taponar","src":""}],"antonimos":[{"texto":"Abrir","src":""},{"texto":"Destapar","src":""},{"texto":"Desprecintar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U1","palabra":"REGULAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Casa / Conservación","origen":"Del latín regula: regla, la vara que servía para medir y trazar recto","contextos":[{"ambito":"Cuerpo humano","texto":"El cuerpo regula su temperatura en torno a 37 °C: si hace calor, sudamos; si hace frío, tiritamos. Y cuando alguien tiene una enfermedad muy contagiosa, a veces hay que aislarlo."},{"ambito":"Tecnología","texto":"Los móviles resistentes al agua llevan juntas que sellan cada abertura. Y muchos permiten regular el tiempo de pantalla para no pasar horas enganchados."}],"definicion":"Ajustar el funcionamiento de algo para que se mantenga dentro de unos límites y funcione bien.","dibujo":"assets/img/2ESO/2ESO_U1_REGULAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Ajustar","src":""},{"texto":"Controlar","src":""},{"texto":"Equilibrar","src":""}],"antonimos":[{"texto":"Desajustar","src":""},{"texto":"Descontrolar","src":""},{"texto":"Desequilibrar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U2","palabra":"TRACCIONAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Movimiento / Fuerzas","origen":"Del latín trahere: «tirar de, arrastrar» (como tractor, atraer o extraer)","contextos":[{"ambito":"Campo","texto":"Un tractor tracciona el arado y lo arrastra por la tierra. Los todoterrenos tienen tracción en las cuatro ruedas para no quedarse atascados en el barro."},{"ambito":"Medicina","texto":"Una escayola inmoviliza el hueso roto para que suelde bien. En cambio, el fisioterapeuta a veces tracciona suavemente el cuello o la espalda para aliviar el dolor."}],"definicion":"Tirar de algo para moverlo o arrastrarlo. En un vehículo, hacer que las ruedas transmitan la fuerza del motor al suelo.","dibujo":"assets/img/2ESO/2ESO_U2_TRACCIONAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Tirar","src":""},{"texto":"Arrastrar","src":""},{"texto":"Remolcar","src":""}],"antonimos":[{"texto":"Empujar","src":""},{"texto":"Soltar","src":""},{"texto":"Frenar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U2","palabra":"PARALIZAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Movimiento / Fuerzas","origen":"De parálisis, del griego parálysis: «aflojamiento», de lýein, «desatar»","contextos":[{"ambito":"Deporte","texto":"Una tormenta puede paralizar un partido durante media hora. Si un jugador se lesiona la rodilla, los sanitarios se la inmovilizan antes de sacarlo en camilla."},{"ambito":"Emociones","texto":"El miedo escénico puede paralizarte: sabes la respuesta, pero no te salen las palabras. Respirar despacio ayuda a recuperar el control."}],"definicion":"Detener el movimiento o la actividad de algo o de alguien, de forma que deja de moverse o de funcionar.","dibujo":"assets/img/2ESO/2ESO_U2_PARALIZAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Detener","src":""},{"texto":"Parar","src":""},{"texto":"Bloquear","src":""}],"antonimos":[{"texto":"Activar","src":""},{"texto":"Impulsar","src":""},{"texto":"Reanudar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U2","palabra":"INMOVILIZAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Movimiento / Fuerzas","origen":"De inmóvil: in- («no») + móvil, del latín mobilis, «que se mueve»","contextos":[{"ambito":"Deporte","texto":"Una tormenta puede paralizar un partido durante media hora. Si un jugador se lesiona la rodilla, los sanitarios se la inmovilizan antes de sacarlo en camilla."},{"ambito":"Medicina","texto":"Una escayola inmoviliza el hueso roto para que suelde bien. En cambio, el fisioterapeuta a veces tracciona suavemente el cuello o la espalda para aliviar el dolor."}],"definicion":"Sujetar algo o a alguien para que no pueda moverse, o dejarlo fijo en un sitio.","dibujo":"assets/img/2ESO/2ESO_U2_INMOVILIZAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Sujetar","src":""},{"texto":"Fijar","src":""},{"texto":"Asegurar","src":""}],"antonimos":[{"texto":"Liberar","src":""},{"texto":"Mover","src":""},{"texto":"Desatar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U3","palabra":"DEGRADAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Cuerpo / Salud","origen":"Del latín degradare: de- («hacia abajo») + gradus («escalón»), bajar de escalón","contextos":[{"ambito":"Medio ambiente","texto":"El plástico tarda cientos de años en degradarse en el mar. Mientras tanto, se rompe en trozos diminutos que acaban en el estómago de peces y aves."},{"ambito":"Patrimonio","texto":"La lluvia ácida degrada la piedra caliza de catedrales y monumentos. Los restauradores intentan remediar el daño limpiándola y protegiéndola con productos especiales."},{"ambito":"Relaciones","texto":"Cuando un conflicto con un amigo se te va de las manos, pedir perdón a tiempo puede remediar la situación antes de que la amistad se degrade."}],"definicion":"Hacer que algo pierda calidad, fuerza o valor, desgastándolo poco a poco.","dibujo":"assets/img/2ESO/2ESO_U3_DEGRADAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Deteriorar","src":""},{"texto":"Desgastar","src":""},{"texto":"Estropear","src":""}],"antonimos":[{"texto":"Mejorar","src":""},{"texto":"Restaurar","src":""},{"texto":"Conservar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U3","palabra":"REMEDIAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Cuerpo / Salud","origen":"Del latín remedium: «medicina», de mederi, «curar»","contextos":[{"ambito":"Patrimonio","texto":"La lluvia ácida degrada la piedra caliza de catedrales y monumentos. Los restauradores intentan remediar el daño limpiándola y protegiéndola con productos especiales."},{"ambito":"Relaciones","texto":"Cuando un conflicto con un amigo se te va de las manos, pedir perdón a tiempo puede remediar la situación antes de que la amistad se degrade."}],"definicion":"Poner solución a un daño o a un problema, o reparar sus efectos.","dibujo":"assets/img/2ESO/2ESO_U3_REMEDIAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Solucionar","src":""},{"texto":"Reparar","src":""},{"texto":"Corregir","src":""}],"antonimos":[{"texto":"Empeorar","src":""},{"texto":"Agravar","src":""},{"texto":"Complicar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U3","palabra":"ROBUSTECER","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Cuerpo / Salud","origen":"De robusto, del latín robur: «roble», una madera muy dura","contextos":[{"ambito":"Deporte","texto":"Entrenar la fuerza con constancia robustece músculos y huesos. Por eso los astronautas hacen ejercicio a diario en la estación espacial: sin gravedad, sus huesos se debilitan."}],"definicion":"Hacer más fuerte y resistente algo o a alguien.","dibujo":"assets/img/2ESO/2ESO_U3_ROBUSTECER_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Fortalecer","src":""},{"texto":"Reforzar","src":""},{"texto":"Endurecer","src":""}],"antonimos":[{"texto":"Debilitar","src":""},{"texto":"Ablandar","src":""},{"texto":"Quebrantar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U4","palabra":"YERMO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Naturaleza / Suelo","origen":"Del griego éremos: «desierto, solitario» (de ahí vienen también ermita y eremita)","contextos":[{"ambito":"Geografía","texto":"La tierra que rodea los volcanes suele ser muy fecunda, porque la ceniza aporta nutrientes. En Lanzarote se cultivan viñas sobre un paisaje de lava que parece yermo."},{"ambito":"Clima","texto":"El cambio climático puede volver yermas tierras que hoy son fértiles: si llueve menos y hace más calor, el suelo se seca y se erosiona. Es la desertificación."}],"definicion":"Dicho de un terreno: que no da fruto, porque no se cultiva o porque en él no puede crecer casi nada.","dibujo":"assets/img/2ESO/2ESO_U4_YERMO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Estéril","src":""},{"texto":"Árido","src":""},{"texto":"Baldío","src":""}],"antonimos":[{"texto":"Fértil","src":""},{"texto":"Cultivado","src":""},{"texto":"Productivo","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U4","palabra":"FECUNDO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Naturaleza / Suelo","origen":"Del latín fecundus: «fértil, capaz de engendrar»","contextos":[{"ambito":"Literatura","texto":"Lope de Vega fue un autor muy fecundo: escribió cientos de obras de teatro. Por eso Cervantes lo llamó «monstruo de naturaleza»."},{"ambito":"Geografía","texto":"La tierra que rodea los volcanes suele ser muy fecunda, porque la ceniza aporta nutrientes. En Lanzarote se cultivan viñas sobre un paisaje de lava que parece yermo."}],"definicion":"Que es capaz de producir mucho: una tierra que puede dar muchas plantas, o una persona con muchas ideas.","dibujo":"assets/img/2ESO/2ESO_U4_FECUNDO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Fértil","src":""},{"texto":"Prolífico","src":""},{"texto":"Feraz","src":""}],"antonimos":[{"texto":"Infecundo","src":""},{"texto":"Improductivo","src":""},{"texto":"Agotado","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U4","palabra":"FRUCTÍFERO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Naturaleza / Suelo","origen":"Del latín fructifer: fructus («fruto») + ferre («llevar»), «que lleva fruto»","contextos":[{"ambito":"Trabajo en equipo","texto":"Una lluvia de ideas es fructífera cuando todo el mundo participa y nadie se ríe de las propuestas de los demás."}],"definicion":"Que da fruto o produce buenos resultados.","dibujo":"assets/img/2ESO/2ESO_U4_FRUCTIFERO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Provechoso","src":""},{"texto":"Beneficioso","src":""},{"texto":"Útil","src":""}],"antonimos":[{"texto":"Inútil","src":""},{"texto":"Infructuoso","src":""},{"texto":"Estéril","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U5","palabra":"POLEMIZAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Comunicación / Debate","origen":"De polémica, del griego polemikós: «de la guerra», de pólemos, «guerra»","contextos":[{"ambito":"Televisión","texto":"En algunos programas de debate, los invitados polemizan a gritos. Sube la audiencia, pero baja la calidad de los argumentos."},{"ambito":"Redes sociales","texto":"En redes es fácil polemizar con desconocidos, pero casi nadie cambia de opinión. Antes de responder, conviene deliberar: ¿sirve de algo?"}],"definicion":"Discutir con alguien defendiendo opiniones enfrentadas, sobre todo en público.","dibujo":"assets/img/2ESO/2ESO_U5_POLEMIZAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Discutir","src":""},{"texto":"Debatir","src":""},{"texto":"Rebatir","src":""}],"antonimos":[{"texto":"Coincidir","src":""},{"texto":"Pactar","src":""},{"texto":"Conciliar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U5","palabra":"EJEMPLIFICAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Comunicación / Debate","origen":"De ejemplo (latín exemplum, «muestra, modelo») + -ficar, de facere, «hacer»","contextos":[{"ambito":"En clase","texto":"Un buen profesor ejemplifica cada concepto nuevo: la fracción 3/4 se entiende mejor con una pizza cortada en cuatro trozos."}],"definicion":"Explicar o demostrar una idea con ejemplos concretos para que se entienda mejor.","dibujo":"assets/img/2ESO/2ESO_U5_EJEMPLIFICAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Ilustrar","src":""},{"texto":"Mostrar","src":""},{"texto":"Concretar","src":""}],"antonimos":[{"texto":"Generalizar","src":""},{"texto":"Abstraer","src":""},{"texto":"Teorizar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U5","palabra":"DELIBERAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Comunicación / Debate","origen":"Del latín deliberare, de libra: «balanza», es decir, pesar las razones","contextos":[{"ambito":"Justicia","texto":"En un juicio con jurado, sus miembros se reúnen a solas para deliberar. No salen de la sala hasta decidir si la persona acusada es culpable o inocente."},{"ambito":"Redes sociales","texto":"En redes es fácil polemizar con desconocidos, pero casi nadie cambia de opinión. Antes de responder, conviene deliberar: ¿sirve de algo?"}],"definicion":"Pensar y hablar con calma las razones a favor y en contra de algo antes de tomar una decisión.","dibujo":"assets/img/2ESO/2ESO_U5_DELIBERAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Reflexionar","src":""},{"texto":"Sopesar","src":""},{"texto":"Considerar","src":""}],"antonimos":[{"texto":"Improvisar","src":""},{"texto":"Precipitarse","src":""},{"texto":"Sortear","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U6","palabra":"SUBTERRÁNEO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Espacio / Lugar","origen":"Del latín subterraneus, de sub, «debajo», y terra, «tierra»","contextos":[{"ambito":"Ciudad","texto":"Bajo las calles hay otra ciudad: líneas de metro, aparcamientos y tuberías. Todo ese mundo subterráneo funciona sin que lo veamos."},{"ambito":"Naturaleza","texto":"Los animales terrestres viven sobre tierra firme. El topo vive en galerías subterráneas y el águila caza con ataques aéreos."}],"definicion":"Que está o sucede debajo de la superficie de la tierra.","dibujo":"assets/img/2ESO/2ESO_U6_SUBTERRANEO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Soterrado","src":""},{"texto":"Enterrado","src":""},{"texto":"Profundo","src":""}],"antonimos":[{"texto":"Superficial","src":""},{"texto":"Exterior","src":""},{"texto":"Aéreo","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U6","palabra":"TERRESTRE","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Espacio / Lugar","origen":"Del latín terrestris, de terra, «tierra»","contextos":[{"ambito":"Planeta","texto":"La corteza terrestre es la capa exterior de la Tierra. Comparada con todo el planeta, es tan fina como la piel de una manzana."},{"ambito":"Naturaleza","texto":"Los animales terrestres viven sobre tierra firme. El topo vive en galerías subterráneas y el águila caza con ataques aéreos."}],"definicion":"Que pertenece a la Tierra, o que está o se mueve sobre tierra firme, y no en el agua ni en el aire.","dibujo":"assets/img/2ESO/2ESO_U6_TERRESTRE_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Terrenal","src":""},{"texto":"Telúrico","src":""},{"texto":"Continental","src":""}],"antonimos":[{"texto":"Marítimo","src":""},{"texto":"Celeste","src":""},{"texto":"Aéreo","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U6","palabra":"AÉREO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Espacio / Lugar","origen":"Del latín aerius, y este del griego aḗr, «aire»","contextos":[{"ambito":"Aeropuerto","texto":"Los controladores aéreos dirigen a los aviones desde la torre. Gracias a ellos, cada avión sigue su ruta sin acercarse a los demás."},{"ambito":"Naturaleza","texto":"Los animales terrestres viven sobre tierra firme. El topo vive en galerías subterráneas y el águila caza con ataques aéreos."}],"definicion":"Que pertenece al aire, o que está, se hace o se mueve por el aire.","dibujo":"assets/img/2ESO/2ESO_U6_AEREO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Atmosférico","src":""},{"texto":"Volador","src":""},{"texto":"Elevado","src":""}],"antonimos":[{"texto":"Terrestre","src":""},{"texto":"Marítimo","src":""},{"texto":"Subterráneo","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U7","palabra":"PRECURSOR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Tiempo / Cambio","origen":"Del latín praecursor, «el que corre delante», de prae, «antes», y currere, «correr»","contextos":[{"ambito":"Arte","texto":"Los impresionistas fueron precursores de la pintura moderna. Se rieron de ellos, pero muchos artistas siguieron después su camino."}],"definicion":"Persona o cosa que empieza o anuncia algo que otros continúan después.","dibujo":"assets/img/2ESO/2ESO_U7_PRECURSOR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Pionero","src":""},{"texto":"Predecesor","src":""},{"texto":"Antecesor","src":""}],"antonimos":[{"texto":"Sucesor","src":""},{"texto":"Seguidor","src":""},{"texto":"Continuador","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U7","palabra":"DESCENDENTE","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Tiempo / Cambio","origen":"Del latín descendens, de descendere, «bajar», de de-, «hacia abajo», y scandere, «subir»","contextos":[{"ambito":"Gráficas","texto":"Cuando las ventas bajan mes tras mes, la gráfica dibuja una línea descendente. Basta un vistazo para saber que el negocio va mal."},{"ambito":"Espacio","texto":"Una nave que regresa a la Tierra sigue una trayectoria descendente. Sus datos sirven para preparar las misiones venideras."}],"definicion":"Que baja, o que va de más a menos.","dibujo":"assets/img/2ESO/2ESO_U7_DESCENDENTE_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Decreciente","src":""},{"texto":"Menguante","src":""},{"texto":"En bajada","src":""}],"antonimos":[{"texto":"Ascendente","src":""},{"texto":"Creciente","src":""},{"texto":"En subida","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U7","palabra":"VENIDERO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Tiempo / Cambio","origen":"De venir, del latín venire, con el sufijo -dero: «lo que ha de venir»","contextos":[{"ambito":"Planeta","texto":"Las decisiones que tomamos hoy afectan a los años venideros. Lo que hagamos con el agua y el clima lo notarán nuestros nietos."},{"ambito":"Espacio","texto":"Una nave que regresa a la Tierra sigue una trayectoria descendente. Sus datos sirven para preparar las misiones venideras."}],"definicion":"Que está por venir; que sucederá en el futuro.","dibujo":"assets/img/2ESO/2ESO_U7_VENIDERO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Futuro","src":""},{"texto":"Próximo","src":""},{"texto":"Posterior","src":""}],"antonimos":[{"texto":"Pasado","src":""},{"texto":"Anterior","src":""},{"texto":"Pretérito","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U8","palabra":"MAYORITARIO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Cantidad / Proporción","origen":"De mayoría, y esta del latín maior, «más grande»","contextos":[{"ambito":"Política","texto":"En unas elecciones, el partido mayoritario es el que consigue más votos. Si no tiene mayoría absoluta, necesita pactar con otros."}],"definicion":"Que forma la mayor parte de un conjunto, o que tiene más apoyos que los demás.","dibujo":"assets/img/2ESO/2ESO_U8_MAYORITARIO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Predominante","src":""},{"texto":"Dominante","src":""},{"texto":"Principal","src":""}],"antonimos":[{"texto":"Minoritario","src":""},{"texto":"Escaso","src":""},{"texto":"Secundario","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U8","palabra":"MINORITARIO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Cantidad / Proporción","origen":"De minoría, y esta del latín minor, «más pequeño»","contextos":[{"ambito":"Música","texto":"Muchos grupos empiezan con un público minoritario, de unos pocos fans. Con los años, alguno llega a llenar estadios."}],"definicion":"Que forma la parte más pequeña de un conjunto, o que tiene menos apoyos que los demás.","dibujo":"assets/img/2ESO/2ESO_U8_MINORITARIO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Escaso","src":""},{"texto":"Reducido","src":""},{"texto":"Residual","src":""}],"antonimos":[{"texto":"Mayoritario","src":""},{"texto":"Predominante","src":""},{"texto":"Generalizado","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U8","palabra":"ÍNTEGRO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Cantidad / Proporción","origen":"Del latín integer, «entero, intacto», de in-, «no», y tangere, «tocar»: «no tocado»","contextos":[{"ambito":"Personas","texto":"Una persona íntegra es honrada: actúa bien aunque nadie la vea y no se deja comprar por dinero ni por favores."},{"ambito":"Libros","texto":"Esta edición recoge la obra íntegra de la autora, sin cortes ni capítulos resumidos. Es más larga, pero está completa."}],"definicion":"Que está completo, sin que le falte nada. También se dice de la persona honrada.","dibujo":"assets/img/2ESO/2ESO_U8_INTEGRO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Completo","src":""},{"texto":"Entero","src":""},{"texto":"Intacto","src":""}],"antonimos":[{"texto":"Incompleto","src":""},{"texto":"Parcial","src":""},{"texto":"Mermado","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U9","palabra":"INFERIR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Pensamiento / Razonamiento","origen":"Del latín inferre, «llevar hacia dentro», de in-, «en», y ferre, «llevar»","contextos":[{"ambito":"Lectura","texto":"Al leer, inferimos lo que el autor no dice: si un personaje tiembla y mira la puerta, sabemos que tiene miedo."}],"definicion":"Sacar una conclusión a partir de pistas o datos, aunque nadie la diga de forma directa.","dibujo":"assets/img/2ESO/2ESO_U9_INFERIR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Extraer","src":""}],"antonimos":[{"texto":"Ignorar","src":""},{"texto":"Omitir","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U9","palabra":"DEDUCIR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Pensamiento / Razonamiento","origen":"Del latín deducere, «sacar de, conducir desde», de de-, «desde», y ducere, «llevar»","contextos":[{"ambito":"Detectives","texto":"Los detectives infieren a partir de pistas: una huella, una mancha o una hora. De ellas deducen quién estuvo en el lugar."},{"ambito":"Matemáticas","texto":"En geometría, deducimos propiedades nuevas a partir de otras que ya están demostradas, paso a paso."}],"definicion":"Sacar una conclusión segura aplicando una regla o algo que ya se sabe.","dibujo":"assets/img/2ESO/2ESO_U9_DEDUCIR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Concluir","src":""},{"texto":"Razonar","src":""}],"antonimos":[{"texto":"Suponer","src":""},{"texto":"Adivinar","src":""},{"texto":"Improvisar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U9","palabra":"EXTRAPOLAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Pensamiento / Razonamiento","origen":"De extra-, «fuera de», formada a imitación de interpolar","contextos":[{"ambito":"Encuestas","texto":"Los resultados de una encuesta a mil personas se extrapolan a todo el país. Si la muestra está mal elegida, la conclusión falla."}],"definicion":"Aplicar una conclusión o una regla a casos distintos de aquellos en los que se comprobó.","dibujo":"assets/img/2ESO/2ESO_U9_EXTRAPOLAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Generalizar","src":""},{"texto":"Trasladar","src":""},{"texto":"Proyectar","src":""}],"antonimos":[{"texto":"Limitar","src":""},{"texto":"Restringir","src":""},{"texto":"Ceñirse","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U10","palabra":"PARLAMENTAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Diálogo / Acuerdo","origen":"De parlamento, del francés parlement, y este de parler, «hablar»","contextos":[{"ambito":"Política","texto":"En el Congreso, los grupos parlamentan durante semanas antes de votar una ley importante. Así intentan sumar apoyos."}],"definicion":"Hablar dos o más partes entre sí para intentar llegar a un acuerdo.","dibujo":"assets/img/2ESO/2ESO_U10_PARLAMENTAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Negociar","src":""},{"texto":"Dialogar","src":""},{"texto":"Conferenciar","src":""}],"antonimos":[{"texto":"Enfrentarse","src":""},{"texto":"Romper","src":""},{"texto":"Callar","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U10","palabra":"CONSENSUAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Diálogo / Acuerdo","origen":"De consenso, del latín consensus, «acuerdo», de cum, «con», y sentire, «sentir»","contextos":[{"ambito":"Trabajo","texto":"La empresa y los trabajadores consensuaron un nuevo horario: entrar antes los viernes a cambio de salir a mediodía."},{"ambito":"Instituto","texto":"Al empezar el curso, las normas de convivencia del aula se pueden consensuar entre todos. Así es más fácil cumplirlas."}],"definicion":"Llegar a un acuerdo con el que están conformes todas las partes.","dibujo":"assets/img/2ESO/2ESO_U10_CONSENSUAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Acordar","src":""},{"texto":"Pactar","src":""},{"texto":"Convenir","src":""}],"antonimos":[{"texto":"Imponer","src":""},{"texto":"Discrepar","src":""},{"texto":"Disentir","src":""}]},{"curso":"2ESO","cursoNombre":"2º ESO","unidad":"U10","palabra":"ARGÜIR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Diálogo / Acuerdo","origen":"Del latín arguere, «aclarar, demostrar»","contextos":[{"ambito":"Justicia","texto":"En un juicio, la abogada arguye que no hay pruebas suficientes para condenar a su cliente y pide que lo dejen libre."}],"definicion":"Dar razones a favor o en contra de algo para defender una idea.","dibujo":"assets/img/2ESO/2ESO_U10_ARGUIR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Argumentar","src":""},{"texto":"Alegar","src":""},{"texto":"Razonar","src":""}],"antonimos":[{"texto":"Asentir","src":""},{"texto":"Acatar","src":""},{"texto":"Admitir","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U1","palabra":"REDACTAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Escribir en el trabajo","origen":"Viene del latín redactus: «puesto en orden»","contextos":[{"ambito":"Trámites","texto":"Para pedir una beca o una ayuda, hay que redactar una solicitud. Si está clara y bien escrita, la entienden antes."},{"ambito":"Música","texto":"Un rapero redacta sus letras muchas veces hasta que suenan bien. Estructura la canción: estrofa, estribillo y otra estrofa."}],"definicion":"Escribir un texto pensando bien lo que quieres decir y cómo decirlo, para que quien lo lea lo entienda.","dibujo":"assets/img/1CFGB/1CFGB_U1_REDACTAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Escribir","src":""},{"texto":"Elaborar","src":""},{"texto":"Formular","src":""}],"antonimos":[{"texto":"Borrar","src":""},{"texto":"Tachar","src":""},{"texto":"Improvisar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U1","palabra":"SINTETIZAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Escribir en el trabajo","origen":"Viene del griego sýnthesis: «juntar varias cosas en una»","contextos":[{"ambito":"Redes sociales","texto":"En un mensaje de redes sociales hay poco espacio. Tienes que sintetizar: decir lo importante con pocas palabras."}],"definicion":"Decir lo más importante de un texto o de una idea con pocas palabras.","dibujo":"assets/img/1CFGB/1CFGB_U1_SINTETIZAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Resumir","src":""},{"texto":"Abreviar","src":""},{"texto":"Condensar","src":""}],"antonimos":[{"texto":"Alargar","src":""},{"texto":"Ampliar","src":""},{"texto":"Detallar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U1","palabra":"ESTRUCTURAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Escribir en el trabajo","origen":"Viene del latín structura: «la forma en que se construye algo»","contextos":[{"ambito":"Cocina","texto":"Una receta está bien estructurada: primero los ingredientes y después los pasos en orden. Si se mezcla todo, el plato sale mal."},{"ambito":"Música","texto":"Un rapero redacta sus letras muchas veces hasta que suenan bien. Estructura la canción: estrofa, estribillo y otra estrofa."}],"definicion":"Organizar las partes de algo en un orden claro: qué va primero, qué va después y qué va al final.","dibujo":"assets/img/1CFGB/1CFGB_U1_ESTRUCTURAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Organizar","src":""},{"texto":"Ordenar","src":""},{"texto":"Planificar","src":""}],"antonimos":[{"texto":"Mezclar","src":""},{"texto":"Desordenar","src":""},{"texto":"Desorganizar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U2","palabra":"PLANIFICAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Gestión del tiempo","origen":"Viene de plan: «el dibujo o esquema de un proyecto»","contextos":[{"ambito":"Viaje de fin de curso","texto":"Para un viaje de fin de curso hay que planificar las fechas, el transporte, el dinero y el alojamiento. Si no, pueden surgir problemas."},{"ambito":"Videojuegos","texto":"Antes de una partida en equipo, los jugadores planifican: quién ataca, quién defiende y por dónde va cada uno."}],"definicion":"Pensar antes qué vas a hacer, cuándo y cómo, y apuntarlo en un plan.","dibujo":"assets/img/1CFGB/1CFGB_U2_PLANIFICAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Preparar","src":""},{"texto":"Programar","src":""},{"texto":"Prever","src":""}],"antonimos":[{"texto":"Improvisar","src":""},{"texto":"Descuidar","src":""},{"texto":"Precipitarse","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U2","palabra":"ORGANIZAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Gestión del tiempo","origen":"Viene del griego órganon: «herramienta, pieza que hace un trabajo»","contextos":[{"ambito":"En casa","texto":"En casa se pueden organizar las tareas: una persona cocina, otra pone la lavadora y otra hace la compra. Así nadie lo hace todo."}],"definicion":"Repartir el tiempo, las tareas y las cosas para que cada una tenga su momento y su sitio.","dibujo":"assets/img/1CFGB/1CFGB_U2_ORGANIZAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Ordenar","src":""},{"texto":"Repartir","src":""},{"texto":"Coordinar","src":""}],"antonimos":[{"texto":"Liar","src":""},{"texto":"Descontrolar","src":""},{"texto":"Embrollar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U2","palabra":"PRIORIZAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Gestión del tiempo","origen":"Viene del latín prior: «el primero, el que va delante»","contextos":[{"ambito":"Urgencias","texto":"En urgencias de un hospital priorizan a los pacientes: primero atienden a quien está más grave, aunque haya llegado después."}],"definicion":"Decidir qué es lo más importante o lo más urgente y hacerlo primero.","dibujo":"assets/img/1CFGB/1CFGB_U2_PRIORIZAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Elegir","src":""},{"texto":"Destacar","src":""},{"texto":"Anteponer","src":""}],"antonimos":[{"texto":"Aplazar","src":""},{"texto":"Posponer","src":""},{"texto":"Relegar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U3","palabra":"ÍNDICE","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Números en el trabajo","origen":"Viene del latín index: «el que señala» (por eso el dedo índice se llama así)","contextos":[{"ambito":"Noticias","texto":"En las noticias hablan del índice de precios. Si sube, la compra del supermercado suele costar más."}],"definicion":"Lista de los apartados de un documento con su página. También, un número que sirve para medir algo, como el índice de precios.","dibujo":"assets/img/1CFGB/1CFGB_U3_INDICE_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Lista","src":""},{"texto":"Sumario","src":""},{"texto":"Indicador","src":""}],"antonimos":[]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U3","palabra":"RATIO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Números en el trabajo","origen":"Viene del latín ratio: «cálculo, cuenta»","contextos":[{"ambito":"Instituto","texto":"En muchos institutos la ratio es de unos veinticinco alumnos por clase. Si es más baja, el profesor puede ayudar más a cada uno."},{"ambito":"Videojuegos","texto":"En muchos videojuegos aparece tu ratio de victorias: cuántas partidas ganas por cada una que pierdes."}],"definicion":"Relación entre dos cantidades. Por ejemplo, cuántos alumnos hay por cada profesor.","dibujo":"assets/img/1CFGB/1CFGB_U3_RATIO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Proporción","src":""},{"texto":"Relación","src":""},{"texto":"Razón","src":""}],"antonimos":[]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U3","palabra":"MARGEN","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Números en el trabajo","origen":"Viene del latín margo: «borde, orilla»","contextos":[{"ambito":"Fútbol","texto":"El equipo ganó por un margen de tres goles: 4 a 1. Esta vez, la diferencia fue clara."}],"definicion":"Espacio en blanco alrededor de un texto. En un negocio, lo que se gana al vender algo: la diferencia entre lo que cuesta y su precio.","dibujo":"assets/img/1CFGB/1CFGB_U3_MARGEN_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Borde","src":""},{"texto":"Orilla","src":""},{"texto":"Ganancia","src":""}],"antonimos":[]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U4","palabra":"CAVILAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Pensar para resolver","origen":"Viene del latín cavillari: «buscar pegas, darle vueltas a algo»","contextos":[{"ambito":"Antes de un examen","texto":"La noche antes de un examen, mucha gente cavila en la cama y no puede dormir. Apuntar lo que te preocupa puede ayudar."}],"definicion":"Pensar mucho en algo que te preocupa, dándole vueltas una y otra vez.","dibujo":"assets/img/1CFGB/1CFGB_U4_CAVILAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Reflexionar","src":""},{"texto":"Meditar","src":""},{"texto":"Rumiar","src":""}],"antonimos":[{"texto":"Olvidar","src":""},{"texto":"Despreocuparse","src":""},{"texto":"Desentenderse","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U4","palabra":"RAZONAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Pensar para resolver","origen":"Viene de razón, del latín ratio: «cálculo». Es la misma raíz que ratio (UD 3)","contextos":[{"ambito":"En un juicio","texto":"Una abogada razona delante del juez: presenta las pruebas una a una para demostrar lo que dice."}],"definicion":"Pensar paso a paso, con datos y con lógica, para llegar a una conclusión. También, explicar las razones de algo.","dibujo":"assets/img/1CFGB/1CFGB_U4_RAZONAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Pensar","src":""},{"texto":"Deducir","src":""},{"texto":"Argumentar","src":""}],"antonimos":[{"texto":"Adivinar","src":""},{"texto":"Desvariar","src":""},{"texto":"Disparatar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U4","palabra":"DISCURRIR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Pensar para resolver","origen":"Viene del latín discurrere: «correr de un lado a otro», como la mente entre ideas","contextos":[{"ambito":"Fútbol","texto":"El entrenador discurre una jugada nueva para los córneres. El otro equipo no se la espera."},{"ambito":"Otro significado","texto":"Discurrir también significa pasar o correr: el río discurre por el valle y la tarde discurre tranquila."}],"definicion":"Pensar hasta que se te ocurre una idea o una solución nueva.","dibujo":"assets/img/1CFGB/1CFGB_U4_DISCURRIR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Idear","src":""},{"texto":"Inventar","src":""},{"texto":"Ingeniar","src":""}],"antonimos":[{"texto":"Copiar","src":""},{"texto":"Atascarse","src":""},{"texto":"Bloquearse","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U5","palabra":"DOCUMENTAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Gestión documental","origen":"Viene del latín documentum: «lo que sirve para probar algo»","contextos":[{"ambito":"Redes sociales","texto":"Si alguien te estafa en una venta por internet, documéntalo: haz capturas de los mensajes, con la fecha. Sin pruebas, es más difícil que te ayuden."},{"ambito":"Biblioteca","texto":"La bibliotecaria cataloga cada libro nuevo: autor, tema y año. Lo coloca en su estantería y documenta cada préstamo en el ordenador."}],"definicion":"Dejar por escrito lo que se ha hecho, con datos y pruebas. Así queda constancia y otra persona lo puede comprobar.","dibujo":"assets/img/1CFGB/1CFGB_U5_DOCUMENTAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Apuntar","src":""},{"texto":"Registrar","src":""},{"texto":"Justificar","src":""}],"antonimos":[{"texto":"Ocultar","src":""},{"texto":"Callar","src":""},{"texto":"Omitir","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U5","palabra":"ARCHIVAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Gestión documental","origen":"Viene del griego archeîon: «el lugar donde se guardan los papeles importantes»","contextos":[{"ambito":"Sanidad","texto":"En el centro de salud, el personal administrativo archiva los informes de cada paciente en el ordenador. Así, el médico los encuentra en segundos."}],"definicion":"Guardar un documento en su sitio y en orden, en una carpeta de papel o del ordenador, para encontrarlo rápido cuando haga falta.","dibujo":"assets/img/1CFGB/1CFGB_U5_ARCHIVAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Guardar","src":""},{"texto":"Ordenar","src":""},{"texto":"Almacenar","src":""}],"antonimos":[{"texto":"Perder","src":""},{"texto":"Extraviar","src":""},{"texto":"Traspapelar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U5","palabra":"CATALOGAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Gestión documental","origen":"Viene del griego katálogos: «lista»","contextos":[{"ambito":"Comercio","texto":"En una tienda de ropa catalogan cada prenda: le ponen un código, la talla, el color y el precio. Así saben qué tienen en el almacén."},{"ambito":"Biblioteca","texto":"La bibliotecaria cataloga cada libro nuevo: autor, tema y año. Lo coloca en su estantería y documenta cada préstamo en el ordenador."}],"definicion":"Poner a cada cosa sus datos (un código, el tipo, la fecha…) y apuntarla en una lista ordenada.","dibujo":"assets/img/1CFGB/1CFGB_U5_CATALOGAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Clasificar","src":""},{"texto":"Etiquetar","src":""},{"texto":"Inventariar","src":""}],"antonimos":[{"texto":"Mezclar","src":""},{"texto":"Desordenar","src":""},{"texto":"Revolver","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U6","palabra":"ALMACÉN","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Los espacios del trabajo","origen":"Viene del árabe andalusí almahzán: «depósito, lugar donde se guardan cosas»","contextos":[{"ambito":"De compras","texto":"Los grandes almacenes son tiendas enormes, con ropa, perfumes y muebles en varias plantas."}],"definicion":"Lugar donde se guardan productos o materiales hasta que hacen falta. También, una tienda muy grande: los grandes almacenes.","dibujo":"assets/img/1CFGB/1CFGB_U6_ALMACEN_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Depósito","src":""},{"texto":"Bodega","src":""},{"texto":"Trastero","src":""}],"antonimos":[]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U6","palabra":"RECEPCIÓN","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Los espacios del trabajo","origen":"Viene del latín receptio: «acción de recibir»","contextos":[{"ambito":"Voleibol","texto":"La recepción es el primer toque: el equipo recibe el saque del rival y prepara su ataque."},{"ambito":"Móvil","texto":"Dentro de un ascensor, la recepción de la señal del móvil puede empeorar. Por eso, a veces, se corta la llamada."}],"definicion":"Lugar a la entrada de un edificio donde se atiende a quien llega. También, la acción de recibir algo, como un paquete.","dibujo":"assets/img/1CFGB/1CFGB_U6_RECEPCION_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Entrada","src":""},{"texto":"Mostrador","src":""},{"texto":"Recibimiento","src":""}],"antonimos":[]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U6","palabra":"PASILLO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Los espacios del trabajo","origen":"Viene de paso, del latín passus. Es un sitio hecho para pasar","contextos":[{"ambito":"En el avión","texto":"Al sacar el billete puedes elegir ventanilla o pasillo. Desde el pasillo es más fácil levantarse."}],"definicion":"Espacio largo y estrecho por el que se pasa de un sitio a otro, en un edificio, una tienda o un avión.","dibujo":"assets/img/1CFGB/1CFGB_U6_PASILLO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Corredor","src":""},{"texto":"Galería","src":""},{"texto":"Pasadizo","src":""}],"antonimos":[]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U7","palabra":"COMPROMISO","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Actitudes en el trabajo","origen":"Viene del latín compromissum: «promesa hecha entre varias personas»","contextos":[{"ambito":"En tu agenda","texto":"«Esta tarde no puedo, tengo un compromiso.» Aquí, compromiso significa una cita que ya tienes."}],"definicion":"Palabra que das de hacer algo y esfuerzo por cumplirla. También, implicarte de verdad en un trabajo o en un grupo.","dibujo":"assets/img/1CFGB/1CFGB_U7_COMPROMISO_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Promesa","src":""},{"texto":"Implicación","src":""},{"texto":"Dedicación","src":""}],"antonimos":[{"texto":"Desinterés","src":""},{"texto":"Abandono","src":""},{"texto":"Indiferencia","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U7","palabra":"INICIATIVA","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Actitudes en el trabajo","origen":"Viene de iniciar, del latín initium: «comienzo»","contextos":[{"ambito":"En el barrio","texto":"Unos vecinos tienen una iniciativa: plantar árboles en la plaza. Aquí, iniciativa significa proyecto."},{"ambito":"Fútbol","texto":"El equipo lleva la iniciativa del partido: ataca más y decide cómo se juega."}],"definicion":"Capacidad de empezar algo por ti mismo, sin esperar a que te lo pidan. También, una idea para mejorar algo.","dibujo":"assets/img/1CFGB/1CFGB_U7_INICIATIVA_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Decisión","src":""},{"texto":"Empuje","src":""},{"texto":"Inventiva","src":""}],"antonimos":[{"texto":"Pasividad","src":""},{"texto":"Inacción","src":""},{"texto":"Apatía","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U7","palabra":"RESPONSABILIDAD","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Actitudes en el trabajo","origen":"Viene de responder, del latín respondere: quien es responsable responde de lo que hace","contextos":[{"ambito":"Seguros","texto":"El seguro de responsabilidad civil paga los daños que causes a otra persona, por ejemplo, con el coche."}],"definicion":"Cumplir con lo que te toca y aceptar las consecuencias de lo que haces. También, una tarea que está a tu cargo.","dibujo":"assets/img/1CFGB/1CFGB_U7_RESPONSABILIDAD_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Cumplimiento","src":""},{"texto":"Seriedad","src":""},{"texto":"Sensatez","src":""}],"antonimos":[{"texto":"Irresponsabilidad","src":""},{"texto":"Descuido","src":""},{"texto":"Negligencia","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U8","palabra":"NEGOCIAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Llegar a acuerdos","origen":"Viene del latín negotiari: «hacer negocios, comerciar»","contextos":[{"ambito":"En el mercadillo","texto":"En algunos puestos se puede negociar el precio: el cliente ofrece menos y el vendedor rebaja un poco."}],"definicion":"Hablar con otra persona o grupo para llegar a un acuerdo en el que las dos partes ganan algo. También, comprar y vender para ganar dinero.","dibujo":"assets/img/1CFGB/1CFGB_U8_NEGOCIAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Tratar","src":""},{"texto":"Pactar","src":""},{"texto":"Regatear","src":""}],"antonimos":[{"texto":"Exigir","src":""},{"texto":"Rechazar","src":""},{"texto":"Imponer","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U8","palabra":"MEDIAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Llegar a acuerdos","origen":"Viene del latín mediare: «estar en medio»","contextos":[{"ambito":"En el instituto","texto":"Muchos institutos tienen alumnado mediador: chicos y chicas que ayudan a compañeros enfadados a hablar."},{"ambito":"Entre dos fechas","texto":"«Entre el primer examen y el segundo media una semana.» Aquí, mediar significa pasar el tiempo entre dos cosas."}],"definicion":"Ayudar a dos personas o grupos enfrentados a hablar y a llegar a un acuerdo, sin decidir por ellos. También, pasar el tiempo entre dos momentos.","dibujo":"assets/img/1CFGB/1CFGB_U8_MEDIAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Intervenir","src":""},{"texto":"Ayudar","src":""},{"texto":"Interceder","src":""}],"antonimos":[{"texto":"Enfrentar","src":""},{"texto":"Ignorar","src":""},{"texto":"Desentenderse","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U8","palabra":"CONSENSUAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Llegar a acuerdos","origen":"Viene de consenso, del latín consensus: «sentir lo mismo, estar de acuerdo»","contextos":[{"ambito":"En política","texto":"A veces, los partidos consensúan una ley: la escriben entre todos para que la apoye casi todo el Parlamento."}],"definicion":"Llegar a un acuerdo entre todas las personas de un grupo, después de escuchar todas las opiniones.","dibujo":"assets/img/1CFGB/1CFGB_U8_CONSENSUAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Acordar","src":""},{"texto":"Convenir","src":""},{"texto":"Concertar","src":""}],"antonimos":[{"texto":"Discutir","src":""},{"texto":"Discrepar","src":""},{"texto":"Disentir","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U9","palabra":"MANUFACTURAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Del material al producto","origen":"Viene del latín manu factura: «hecho con la mano»","contextos":[{"ambito":"Moda","texto":"Algunas marcas de ropa no manufacturan sus prendas: encargan el trabajo a talleres de otros países."}],"definicion":"Transformar materias primas en productos listos para usar, a mano o con máquinas. Por ejemplo, convertir el algodón en camisetas.","dibujo":"assets/img/1CFGB/1CFGB_U9_MANUFACTURAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Elaborar","src":""},{"texto":"Transformar","src":""},{"texto":"Confeccionar","src":""}],"antonimos":[{"texto":"Deshacer","src":""},{"texto":"Desmontar","src":""},{"texto":"Desarmar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U9","palabra":"FABRICAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Del material al producto","origen":"Viene del latín fabricare: «trabajar un material, construir»; de faber, «artesano»","contextos":[{"ambito":"Una excusa","texto":"«Se fabricó una excusa para no ir.» Aquí, fabricar significa inventar algo que no es verdad."}],"definicion":"Hacer objetos con máquinas, muchas veces iguales y en gran cantidad. También, inventar algo que no es verdad: fabricar una excusa.","dibujo":"assets/img/1CFGB/1CFGB_U9_FABRICAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Hacer","src":""},{"texto":"Construir","src":""},{"texto":"Montar","src":""}],"antonimos":[{"texto":"Romper","src":""},{"texto":"Destrozar","src":""},{"texto":"Demoler","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U9","palabra":"PRODUCIR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"Del material al producto","origen":"Viene del latín producere: «llevar hacia delante, sacar a la luz»","contextos":[{"ambito":"Cine","texto":"Una productora produce películas: busca el dinero, contrata a los actores y organiza el rodaje."},{"ambito":"En el campo","texto":"Las abejas producen miel y los olivos producen aceitunas. Aquí, producir significa dar fruto."}],"definicion":"Hacer o dar algo útil, como alimentos, objetos o servicios. También, causar algo: el ruido produce dolor de cabeza.","dibujo":"assets/img/1CFGB/1CFGB_U9_PRODUCIR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Crear","src":""},{"texto":"Generar","src":""},{"texto":"Originar","src":""}],"antonimos":[{"texto":"Gastar","src":""},{"texto":"Consumir","src":""},{"texto":"Agotar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U10","palabra":"SUBVENCIONAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"El dinero de un proyecto","origen":"Viene del latín subventio: «ayuda»; de subvenire, «venir en ayuda de alguien»","contextos":[{"ambito":"Becas","texto":"Una beca es dinero para estudiar. Con las becas, el Estado subvenciona los estudios de muchos jóvenes."}],"definicion":"Dar dinero, normalmente desde un organismo público, para ayudar a pagar una actividad o un proyecto. En general, ese dinero no se devuelve.","dibujo":"assets/img/1CFGB/1CFGB_U10_SUBVENCIONAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Ayudar","src":""},{"texto":"Financiar","src":""},{"texto":"Costear","src":""}],"antonimos":[{"texto":"Cobrar","src":""},{"texto":"Recortar","src":""},{"texto":"Gravar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U10","palabra":"PATROCINAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"El dinero de un proyecto","origen":"Viene del latín patrocinium: «protección»; de patronus, «protector»","contextos":[{"ambito":"Carreras","texto":"Los coches de carreras van llenos de marcas: son las empresas que patrocinan al equipo."},{"ambito":"Arte","texto":"Hace siglos, familias ricas patrocinaban a artistas: les pagaban para que pintaran o hicieran esculturas."}],"definicion":"Pagar parte de una actividad, como un equipo o una fiesta, a cambio de que salga tu nombre o tu marca. También, proteger o apoyar a alguien.","dibujo":"assets/img/1CFGB/1CFGB_U10_PATROCINAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Apoyar","src":""},{"texto":"Respaldar","src":""},{"texto":"Auspiciar","src":""}],"antonimos":[{"texto":"Abandonar","src":""},{"texto":"Desatender","src":""},{"texto":"Desamparar","src":""}]},{"curso":"1CFGB","cursoNombre":"1º CFGB","unidad":"U10","palabra":"AVALAR","fonemas":[],"silabas":[],"tipo":"D","contexto":"","imgContexto":null,"transferencias":[],"frases":[],"categoria":"El dinero de un proyecto","origen":"Viene del francés aval: «firma que garantiza que se pagará una deuda»","contextos":[{"ambito":"Ciencia","texto":"«Los estudios avalan que dormir bien ayuda a aprender.» Aquí, avalar significa demostrar que algo es verdad."}],"definicion":"Comprometerse a pagar una deuda si la persona que la tiene no puede pagarla. También, demostrar que algo es bueno o verdad.","dibujo":"assets/img/1CFGB/1CFGB_U10_AVALAR_img.webp","frase":"","fraseImg":"","sinonimos":[{"texto":"Garantizar","src":""},{"texto":"Asegurar","src":""},{"texto":"Responder por","src":""}],"antonimos":[{"texto":"Desconfiar","src":""},{"texto":"Desmentir","src":""},{"texto":"Desacreditar","src":""}]}];</script>
+<script>
+const $ = (s, r=document) => r.querySelector(s);
+let actual = 0;
+let abrirPorDefecto = false;
+
+/* La URL admite  #PALABRA  ,  #abrir  o  #PALABRA,abrir  */
+function leerHash(){
+  const partes = decodeURIComponent(location.hash.replace(/^#/, ""))
+                 .split(",").map(s => s.trim()).filter(Boolean);
+  abrirPorDefecto = partes.some(p => p.toLowerCase() === "abrir");
+  const pal = partes.find(p => p.toLowerCase() !== "abrir");
+  if (!pal) return 0;
+  const i = FICHAS.findIndex(f => f.palabra.toLowerCase() === pal.toLowerCase());
+  return i >= 0 ? i : 0;
+}
+
+function claveGrupo(f){ return f.cursoNombre + " · " + f.unidad; }
+
+/* Curso elegido en el desplegable ("" = todos los cursos) */
+let cursoSel = "";
+const visible = i => !cursoSel || FICHAS[i].curso === cursoSel;
+function vecina(i, paso){
+  for (let j = i + paso; j >= 0 && j < FICHAS.length; j += paso) if (visible(j)) return j;
+  return -1;
+}
+function actualizarFlechas(){
+  $("#prev").disabled = vecina(actual, -1) < 0;
+  $("#next").disabled = vecina(actual, 1) < 0;
+}
+
+function pintarIndice(filtro=""){
+  const lista = $("#lista"); lista.innerHTML = "";
+  const f = filtro.trim().toLowerCase();
+  let grupo = null;
+  FICHAS.forEach((ficha, i) => {
+    if (!visible(i)) return;
+    if (f && !ficha.palabra.toLowerCase().includes(f)
+          && !ficha.cursoNombre.toLowerCase().includes(f)
+          && !ficha.unidad.toLowerCase().includes(f)) return;
+    const g = claveGrupo(ficha);
+    if (g !== grupo){
+      grupo = g;
+      const h = document.createElement("div");
+      h.className = "grupo"; h.textContent = g;
+      lista.appendChild(h);
+    }
+    const el = document.createElement("div");
+    el.className = "item" + (i === actual ? " activo" : "");
+    el.innerHTML = `<span>${ficha.palabra}</span><span class="u">${ficha.unidad}</span>`;
+    el.onclick = () => mostrar(i);
+    lista.appendChild(el);
+  });
+  if (!lista.children.length){
+    lista.innerHTML = '<div class="grupo">Sin resultados</div>';
+  }
+}
+
+const OJO = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+  stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7
+  -3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>`;
+
+function bloque(clase, titulo, htmlContenido){
+  return `<section class="bloque ${clase}">
+    <h2>${titulo}</h2>
+    <div class="cuerpo">
+      <div class="contenido">${htmlContenido}</div>
+      <div class="tapa">${OJO}<span>Pulsa para ver</span></div>
+    </div>
+  </section>`;
+}
+
+/* Pone en negrita la palabra de la ficha dentro de un texto, con sus formas
+   (airear -> aireamos, airearme; elevado -> elevada, elevados), sin distinguir tildes */
+const PLANO = "áàâäéèêëíìîïóòôöúùûüñ", BASE = "aaaaeeeeiiiioooouuuun";
+function plano(s){ return s.toLowerCase().replace(/[áàâäéèêëíìîïóòôöúùûüñ]/g, c => BASE[PLANO.indexOf(c)]); }
+function raiz(palabra){
+  let p = plano(palabra).replace(/se$/, "");          // agacharse -> agachar
+  const r = /(ar|er|ir)$/.test(p) ? p.slice(0, -2) : /[aeo]$/.test(p) ? p.slice(0, -1) : p;
+  return r.length >= 4 ? r : p;                        // raíces cortas: palabra entera
+}
+function resaltar(texto, palabra){
+  if (!texto) return texto;
+  const tp = plano(texto);
+  const re = new RegExp("(^|[^a-z0-9])(" + raiz(palabra).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+                        + "[a-z]{0,8})(?![a-z])", "g");
+  let out = "", ultimo = 0, m;
+  while ((m = re.exec(tp))){
+    const ini = m.index + m[1].length, fin = ini + m[2].length;
+    out += texto.slice(ultimo, ini) + "<b>" + texto.slice(ini, fin) + "</b>";
+    ultimo = fin;
+  }
+  return out + texto.slice(ultimo);
+}
+
+function listaSA(items){
+  if (!items.length) return '<span class="vacio">Sin datos</span>';
+  return '<div class="lista-sa">' + items.map(x =>
+    `<div class="sa">${x.src ? `<img src="${x.src}" alt="">` : ""}<span>${x.texto}</span></div>`
+  ).join("") + "</div>";
+}
+
+function mostrar(i){
+  actual = i;
+  const f = FICHAS[i];
+  const R = t => resaltar(t, f.palabra);               // negrita de la palabra en los textos
+
+  $("#titulo").textContent = f.palabra;
+  $("#meta").textContent = `${f.cursoNombre} · Unidad ${f.unidad.replace("U","")}`;
+
+  const fon = (f.fonemas.length
+      ? `<div class="fonemas">${f.fonemas.map(x =>
+          x.src ? `<img src="${x.src}" alt="${x.letra}">` : `<span>${x.letra}</span>`).join("")}</div>`
+      : "")
+    + (f.silabas.length
+        ? `<div class="silabas">${f.silabas.map(s => `<span>👏 ${s}</span>`).join("")}</div>`
+        : "");
+
+  const esc = `<div class="palabra">${f.palabra}</div>
+    <button class="altavoz" title="Escuchar la palabra"
+      onclick="event.stopPropagation();decir('${f.palabra.replace(/'/g,"\\'")}')">🔊</button>`;
+
+  const ficha = $("#ficha");
+  ficha.classList.toggle("tipoB", f.tipo === "B");
+  ficha.classList.toggle("tipoD", f.tipo === "D");
+
+  if (f.tipo === "B"){
+    const ctx = (f.contexto ? `<div class="ctx-texto${f.contexto.length > 380 ? " largo" : ""}">${R(f.contexto)}</div>` : "")
+              + (f.imgContexto ? `<img class="ilustra" src="${f.imgContexto}" alt="">` : "");
+    const tra = f.transferencias.length
+      ? '<div class="ejemplos">' + f.transferencias.map(t =>
+          `<div class="ejemplo">${t.src ? `<img src="${t.src}" alt="">` : ""}<p>${R(t.texto)}</p></div>`).join("") + "</div>"
+      : '<span class="vacio">Sin ejemplos en el power</span>';
+    const fra = f.frases.length
+      ? '<ul class="frases-lista">' + f.frases.map(x => `<li>${R(x)}</li>`).join("") + "</ul>"
+      : '<span class="vacio">Sin frases</span>';
+    ficha.innerHTML =
+        bloque("b-esc", "Palabra", esc)
+      + bloque("b-ctx", "Texto", ctx || '<span class="vacio">Sin texto</span>')
+      + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
+      + bloque("b-tra", "Transferencia a otros contextos", tra)
+      + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
+      + bloque("b-ant", "Antónimos", listaSA(f.antonimos))
+      + bloque("b-fra", "Frases", fra);
+  } else if (f.tipo === "D"){
+    const escD = (f.categoria ? `<div class="categoria">${f.categoria}</div>` : "") + esc
+               + (f.origen ? `<div class="origen">${f.origen}</div>` : "");
+    const ctxD = f.contextos.length
+      ? '<ul class="ctx-lista">' + f.contextos.map(c =>
+          `<li>${c.ambito ? `<span class="ambito">${c.ambito}</span>` : ""}${R(c.texto)}</li>`).join("") + "</ul>"
+      : '<span class="vacio">Sin ejemplos</span>';
+    ficha.innerHTML =
+        bloque("b-esc", "Palabra", escD)
+      + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
+      + bloque("b-dib", "Imagen", f.dibujo
+          ? `<img class="ilustra" src="${f.dibujo}" alt="">`
+          : '<span class="vacio">Sin imagen</span>')
+      + bloque("b-ctx", "La palabra en otros contextos", ctxD)
+      + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
+      + bloque("b-ant", "Antónimos", listaSA(f.antonimos));
+  } else
+  ficha.innerHTML =
+      bloque("b-fon", f.fonemas.length ? "Conciencia fonémica" : "Sílabas", fon)
+    + bloque("b-esc", "Escritura", esc)
+    + bloque("b-def", "Definición", `<div class="definicion">${R(f.definicion || "")}</div>`)
+    + (f.tipo === "C"
+        ? bloque("b-dib", "Texto",
+            (f.contexto ? `<div class="ctx-texto largo">${R(f.contexto)}</div>` : "")
+            + (f.imgContexto ? `<img class="ilustra" src="${f.imgContexto}" alt="">` : "")
+            || '<span class="vacio">Sin texto</span>')
+        : bloque("b-dib", "Dibujo", f.dibujo
+            ? `<img class="ilustra" src="${f.dibujo}" alt="">`
+            : '<span class="vacio">Sin imagen</span>'))
+    + bloque("b-sin", "Sinónimos", listaSA(f.sinonimos))
+    + bloque("b-ant", "Antónimos", listaSA(f.antonimos))
+    + bloque("b-fra", "Frase", `<div class="frase">${R(f.frase || "")}</div>`
+        + (f.fraseImg ? `<img class="ilustra" src="${f.fraseImg}" alt="">` : ""));
+
+  document.querySelectorAll(".bloque").forEach(b => {
+    b.querySelector(".cuerpo").onclick = () => b.classList.toggle("abierto");
+  });
+
+  // #abrir en la URL -> la ficha sale destapada (para proyectar o imprimir)
+  if (abrirPorDefecto) todos(true);
+
+  const h = "#" + encodeURIComponent(f.palabra) + (abrirPorDefecto ? ",abrir" : "");
+  history.replaceState(null, "", h);
+
+  if ($("#sel-curso") && cursoSel && FICHAS[i].curso !== cursoSel){
+    cursoSel = ""; $("#sel-curso").value = "";   // se abrió por URL una palabra de otro curso
+  }
+  actualizarFlechas();
+  pintarIndice($("#buscar").value);
+  document.querySelector(".item.activo")?.scrollIntoView({block:"nearest"});
+}
+
+function decir(texto){
+  if (!window.speechSynthesis) return;
+  const u = new SpeechSynthesisUtterance(texto);
+  u.lang = "es-ES"; u.rate = .85;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+
+function todos(abrir){
+  document.querySelectorAll(".bloque").forEach(b => b.classList.toggle("abierto", abrir));
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  $("#buscar").addEventListener("input", e => pintarIndice(e.target.value));
+  const menu = abrir => {
+    document.body.classList.toggle("menu-abierto", abrir);
+    if (abrir) setTimeout(() => $("#buscar").focus(), 260);
+  };
+  $("#btn-menu").onclick = () => menu(!document.body.classList.contains("menu-abierto"));
+  $("#cerrar-menu").onclick = () => menu(false);
+  $("#velo").onclick = () => menu(false);
+  // al elegir una palabra del índice, el menú se esconde solo
+  $("#lista").addEventListener("click", e => { if (e.target.closest(".item")) menu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
+  const sel = $("#sel-curso");
+  if (sel) sel.onchange = () => {
+    cursoSel = sel.value;
+    // salta a la primera palabra del curso elegido (si ya estás en él, te quedas)
+    const j = visible(actual) ? actual : FICHAS.findIndex((_, k) => visible(k));
+    mostrar(j);
+  };
+  $("#prev").onclick = () => { const j = vecina(actual, -1); if (j >= 0) mostrar(j); };
+  $("#next").onclick = () => { const j = vecina(actual, 1); if (j >= 0) mostrar(j); };
+  $("#abrir").onclick = () => todos(true);
+  $("#cerrar").onclick = () => { abrirPorDefecto = false; todos(false); };
+  document.addEventListener("keydown", e => {
+    if (e.target.tagName === "INPUT") return;
+    if (e.target.tagName === "SELECT") return;
+    if (e.key === "ArrowLeft"  && vecina(actual, -1) >= 0) mostrar(vecina(actual, -1));
+    if (e.key === "ArrowRight" && vecina(actual, 1)  >= 0) mostrar(vecina(actual, 1));
+  });
+  mostrar(leerHash());
+});
+</script>
+</body>
+</html>
