@@ -57,19 +57,72 @@ def es_palabra(t):
 def raiz(palabra):
     """Prefijo para localizar la palabra (y sus formas) en un texto."""
     p = sin_tildes(palabra.lower())
-    return p[:max(4, len(p) - 3)]
+    return p[:max(4, len(p) - 4)]
+
+
+def extraer_ud_largo(prs, ruta, unidad, codigo, nombre_curso, etapa, salida_img):
+    """Formato de 1º ESO UD3 (18 slides): por palabra, un bloque de 5 slides:
+    definición (+ sinónimos/antónimos en una línea), texto, otros contextos, inferencias, imagen."""
+    sl = list(prs.slides)
+    av, fichas = [], []
+    for k in range(3):
+        a = 2 + 5 * k
+        if a + 4 >= len(sl):
+            av.append(f"{unidad}: faltan slides de la palabra {k+1}")
+            break
+        textos = [t for _, t in cajas(sl[a])]
+        palabra = next((t for t in textos if es_palabra(t)), None)
+        if not palabra:
+            av.append(f"{unidad} slide {a+1}: sin palabra")
+            continue
+        i_def = next((i for i, t in enumerate(textos) if sin_tildes(t).upper().startswith("DEFINICION")), None)
+        definicion = textos[i_def + 1] if i_def is not None and i_def + 1 < len(textos) else ""
+        categoria = textos[1] if len(textos) > 1 else ""
+
+        def lista(etq):
+            for i, t in enumerate(textos):
+                if sin_tildes(t).upper().startswith(etq) and i + 1 < len(textos):
+                    return [{"texto": x.strip(" .")[0].upper() + x.strip(" .")[1:], "img": None}
+                            for x in re.split(r"[,;]", textos[i + 1]) if x.strip(" .")]
+            return []
+        # otros contextos
+        ctxs, etiqueta = [], ""
+        for _, t in cajas(sl[a + 2]):
+            if "otros contextos" in t or t.startswith("UD"):
+                continue
+            if len(t) < 40 and not t.endswith("."):
+                etiqueta = t
+            else:
+                ctxs.append({"ambito": etiqueta, "texto": t})
+                etiqueta = ""
+        pics = sorted([p for p in sl[a + 4].shapes if p.shape_type == 13],
+                      key=lambda p: -((p.width or 0) * (p.height or 0)))
+        pre = f"{codigo}_{unidad}_{slug(palabra)}"
+        img = base.guardar_img(pics[0], salida_img / f"{pre}_img.webp") if pics else None
+        fichas.append({
+            "curso": codigo, "curso_nombre": nombre_curso, "etapa": etapa, "unidad": unidad,
+            "archivo": ruta.name, "palabra": palabra, "tipo": "D", "categoria": categoria,
+            "origen": "", "definicion": definicion, "img_dibujo": img, "contextos": ctxs,
+            "sinonimos": lista("SINONIMO"), "antonimos": lista("ANTONIMO"), "frases": [],
+        })
+        for campo in ("definicion", "img_dibujo", "contextos", "sinonimos", "antonimos"):
+            if not fichas[-1][campo]:
+                av.append(f"{unidad} {palabra}: sin {campo}")
+    return fichas, av
 
 
 def extraer_ud(ruta, unidad, codigo, nombre_curso, etapa, salida_img):
     prs = Presentation(str(ruta))
     sl = list(prs.slides)
     av = []
+    if len(sl) > 12 and any("vamos a aprender" in t for _, t in cajas(sl[1])):
+        return extraer_ud_largo(prs, ruta, unidad, codigo, nombre_curso, etapa, salida_img)
     if len(sl) < 8:
         return [], [f"{unidad}: solo {len(sl)} slides"]
 
     # --- palabras: slides con «DEFINICIÓN» y una imagen
     fichas = []
-    for i, s in enumerate(sl[:4]):
+    for i, s in enumerate(sl[:5]):
         cs = cajas(s)
         textos = [t for _, t in cs]
         if not any(sin_tildes(t).upper().startswith("DEFINICION") for t in textos):
@@ -100,7 +153,12 @@ def extraer_ud(ruta, unidad, codigo, nombre_curso, etapa, salida_img):
 
     # --- slide 7: otros contextos (ámbito + texto)
     ctxs, etiqueta = [], []
-    for _, t in cajas(sl[6])[1:]:
+    def slide_titulo(ini):
+        return next((s for s in sl if (cajas(s) and sin_tildes(cajas(s)[0][1]).lower().startswith(ini))), None)
+
+    s_ctx = slide_titulo("la palabra en otros contextos") or sl[6]
+    s_sa = slide_titulo("sinonimos y antonimos") or sl[7]
+    for _, t in cajas(s_ctx)[1:]:
         if len(t) < 45 and not t.endswith(".") and not t.endswith("?"):
             etiqueta.append(quitar_emoji(t))
         else:
@@ -117,7 +175,7 @@ def extraer_ud(ruta, unidad, codigo, nombre_curso, etapa, salida_img):
     # --- slide 8: sinónimos y antónimos
     actual, modo = None, None
     por_palabra = {f["palabra"]: f for f in fichas}
-    for _, t in cajas(sl[7])[1:]:
+    for _, t in cajas(s_sa)[1:]:
         if es_palabra(t) and t in por_palabra:
             actual, modo = por_palabra[t], None
         elif sin_tildes(t).upper().startswith("SINONIMO"):
@@ -151,6 +209,9 @@ def main():
     for ud in uds:
         unidad = "U" + re.match(r"UD\s*(\d+)", ud.name).group(1)
         pptx = sorted(ud.glob("*.pptx"))
+        if not pptx:   # 1º ESO UD1: el power está guardado sin extensión
+            pptx = sorted(p for p in ud.iterdir() if p.is_file() and "ntroducci" in p.name
+                          and p.suffix.lower() not in (".docx", ".pdf", ".png", ".gdoc", ".gslides"))
         if not pptx:
             incid.append(f"{unidad}: sin pptx")
             continue

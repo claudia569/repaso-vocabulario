@@ -1,0 +1,1414 @@
+[
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U1",
+  "archivo": "1. Sesión Introducción de vocabulario UD 1",
+  "palabra": "PERPENDICULAR",
+  "tipo": "D",
+  "categoria": "Geometría / Espacio",
+  "origen": "📐 Del latín perpendiculum: plomada vertical",
+  "definicion": "Dicho de una línea o plano que forma un ángulo recto (90°) con otra línea o plano.",
+  "img_dibujo": "1ESO_U1_PERPENDICULAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Arquitectura",
+    "texto": "Un rascacielos es perpendicular al suelo. Si no lo fuera, se caería. Los ingenieros comprueban ese ángulo de 90° antes de construir."
+   },
+   {
+    "ambito": "Física / Fuerzas",
+    "texto": "La fuerza que empuja hacia abajo (peso) y la superficie de una mesa son perpendiculares entre sí. Por eso los objetos no resbalan. Cuando una mesa se inclina, y resbalan los objetos, ya no son perpendiculares la superficie y el peso."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ortogonal",
+    "img": null
+   },
+   {
+    "texto": "Normal (a una superficie)",
+    "img": null
+   },
+   {
+    "texto": "En ángulo recto",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Paralelo",
+    "img": null
+   },
+   {
+    "texto": "Oblicuo",
+    "img": null
+   },
+   {
+    "texto": "Inclinado",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U1",
+  "archivo": "1. Sesión Introducción de vocabulario UD 1",
+  "palabra": "COINCIDENTE",
+  "tipo": "D",
+  "categoria": "Geometría / Espacio",
+  "origen": "📐 Del latín coincidere: caer en el mismo punto",
+  "definicion": "Que ocupa el mismo lugar o tiene las mismas características que otra cosa al mismo tiempo.",
+  "img_dibujo": "1ESO_U1_COINCIDENTE_img.webp",
+  "contextos": [
+   {
+    "ambito": "Biología / Genética",
+    "texto": "Dos gemelos idénticos tienen un ADN coincidente: la misma secuencia genética los hace prácticamente iguales a ese nivel."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Superpuesto",
+    "img": null
+   },
+   {
+    "texto": "Idéntico en posición",
+    "img": null
+   },
+   {
+    "texto": "Concurrente",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Divergente",
+    "img": null
+   },
+   {
+    "texto": "Distinto",
+    "img": null
+   },
+   {
+    "texto": "Separado",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U1",
+  "archivo": "1. Sesión Introducción de vocabulario UD 1",
+  "palabra": "INTERSECCIÓN",
+  "tipo": "D",
+  "categoria": "Geometría / Espacio",
+  "origen": "📐 Del latín intersectus: cortado entre sí",
+  "definicion": "Que se cruza con otra línea, plano o figura compartiendo uno o más puntos en común.",
+  "img_dibujo": "1ESO_U1_INTERSECCION_img.webp",
+  "contextos": [
+   {
+    "ambito": "Geografía / Urbanismo",
+    "texto": "Las calles de una ciudad se intersectan en cruces. Un semáforo señaliza ese punto de encuentro entre dos rectas de tráfico."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Secante",
+    "img": null
+   },
+   {
+    "texto": "Cruce",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Paralelo",
+    "img": null
+   },
+   {
+    "texto": "No secante",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U2",
+  "archivo": "Sesión 1 introducción de vocabulario UD 2.pptx",
+  "palabra": "PREVIO",
+  "tipo": "D",
+  "categoria": "Tiempo / Cronología",
+  "origen": "⏳ Del latín praevius: el que va delante",
+  "definicion": "Que ocurre o existe antes que otra cosa en el tiempo. Que antecede a algo.",
+  "img_dibujo": "1ESO_U2_PREVIO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Medicina",
+    "texto": "Antes de una operación, el médico pide análisis previos. Sin esas pruebas anteriores, no puede saber en qué estado está el paciente."
+   },
+   {
+    "ambito": "Cine / Arte",
+    "texto": "En el montaje de una película, el director decide qué escena va previa y cuál es posterior. Ese orden construye la historia que ve el espectador."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Anterior",
+    "img": null
+   },
+   {
+    "texto": "Precedente",
+    "img": null
+   },
+   {
+    "texto": "Antecedente",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Posterior",
+    "img": null
+   },
+   {
+    "texto": "Siguiente",
+    "img": null
+   },
+   {
+    "texto": "Consecuente",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U2",
+  "archivo": "Sesión 1 introducción de vocabulario UD 2.pptx",
+  "palabra": "POSTERIOR",
+  "tipo": "D",
+  "categoria": "Tiempo / Cronología",
+  "origen": "⏳ Del latín posterius: lo que viene detrás",
+  "definicion": "Que viene o sucede después de otra cosa. Que sigue en el tiempo a algo anterior.",
+  "img_dibujo": "1ESO_U2_POSTERIOR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Historia",
+    "texto": "La Edad Media fue posterior a la Antigüedad Clásica. Los historiadores ordenan los períodos según cuál vino antes y cuál después."
+   },
+   {
+    "ambito": "Cine / Arte",
+    "texto": "En el montaje de una película, el director decide qué escena va previa y cuál es posterior. Ese orden construye la historia que ve el espectador."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Siguiente",
+    "img": null
+   },
+   {
+    "texto": "Ulterior",
+    "img": null
+   },
+   {
+    "texto": "Subsiguiente",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Previo",
+    "img": null
+   },
+   {
+    "texto": "Anterior",
+    "img": null
+   },
+   {
+    "texto": "Precedente",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U2",
+  "archivo": "Sesión 1 introducción de vocabulario UD 2.pptx",
+  "palabra": "SINCRÓNICO",
+  "tipo": "D",
+  "categoria": "Tiempo / Cronología",
+  "origen": "⏳ Del griego sýnkhronos: syn (junto) + khrónos (tiempo)",
+  "definicion": "Que ocurre al mismo tiempo que otra cosa o que existe simultáneamente con otro hecho.",
+  "img_dibujo": "1ESO_U2_SINCRONICO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Tecnología / Comunicación",
+    "texto": "Una videollamada es una comunicación sincrónica: las dos personas hablan al mismo tiempo. Un correo electrónico, en cambio, no lo es."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Simultáneo",
+    "img": null
+   },
+   {
+    "texto": "Concurrente",
+    "img": null
+   },
+   {
+    "texto": "Coetáneo",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Asincrónico",
+    "img": null
+   },
+   {
+    "texto": "Sucesivo",
+    "img": null
+   },
+   {
+    "texto": "Diferido",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U3",
+  "archivo": "SESIÓN 1  PRESENTACIÓN Duplicar, Triplicar, Mermar.pptx",
+  "palabra": "DUPLICAR",
+  "tipo": "D",
+  "categoria": "Verbo · términos cuantitativos",
+  "origen": "",
+  "definicion": "Hacer que algo pase a ser el doble de lo que era; multiplicar por dos.",
+  "img_dibujo": "1ESO_U3_DUPLICAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Biología",
+    "texto": "Una célula se duplica al dividirse en dos (mitosis)."
+   },
+   {
+    "ambito": "Economía",
+    "texto": "Una empresa duplica sus beneficios cuando gana el doble que antes."
+   },
+   {
+    "ambito": "Vida cotidiana",
+    "texto": "Si duplicas una receta, usas el doble de cada ingrediente."
+   },
+   {
+    "ambito": "Tecnología",
+    "texto": "La capacidad de los ordenadores se ha duplicado varias veces en pocos años."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Doblar",
+    "img": null
+   },
+   {
+    "texto": "Multiplicar por dos",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Reducir a la mitad",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U3",
+  "archivo": "SESIÓN 1  PRESENTACIÓN Duplicar, Triplicar, Mermar.pptx",
+  "palabra": "TRIPLICAR",
+  "tipo": "D",
+  "categoria": "Verbo · términos cuantitativos",
+  "origen": "",
+  "definicion": "Multiplicar por tres; hacer que algo pase a ser tres veces mayor.",
+  "img_dibujo": "1ESO_U3_TRIPLICAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Deporte",
+    "texto": "Un club puede triplicar sus socios con una buena campaña."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "Algunas plantas triplican su tamaño en una sola estación de crecimiento."
+   },
+   {
+    "ambito": "Vida cotidiana",
+    "texto": "Si triplicas los ingredientes de una receta, obtienes tres veces más raciones."
+   },
+   {
+    "ambito": "Historia/población",
+    "texto": "La población de una ciudad puede triplicarse en pocas décadas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Multiplicar por tres",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Reducir a la tercera parte",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U3",
+  "archivo": "SESIÓN 1  PRESENTACIÓN Duplicar, Triplicar, Mermar.pptx",
+  "palabra": "MERMAR",
+  "tipo": "D",
+  "categoria": "Verbo · términos cuantitativos",
+  "origen": "",
+  "definicion": "Disminuir o reducirse una cantidad; perder parte de su tamaño, cantidad o fuerza.",
+  "img_dibujo": "1ESO_U3_MERMAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Naturaleza/clima",
+    "texto": "La sequía merma el caudal de los ríos y los embalses."
+   },
+   {
+    "ambito": "Economía",
+    "texto": "Una crisis puede mermar los ingresos de una familia o una empresa."
+   },
+   {
+    "ambito": "Salud",
+    "texto": "Una enfermedad prolongada puede mermar las fuerzas de una persona."
+   },
+   {
+    "ambito": "Deporte",
+    "texto": "Una lesión merma el rendimiento de un jugador durante semanas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Disminuir Reducirse Menguar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Aumentar crecer",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U4",
+  "archivo": "Sesión 1. Introducción de vocabulario UD4 Verbos Cognitivos Presentacion.pptx",
+  "palabra": "DESGLOSAR",
+  "tipo": "D",
+  "categoria": "",
+  "origen": "Del latín glossa + prefijo des-: separar las partes que forman algo",
+  "definicion": "Dividir algo complejo en partes más pequeñas y claras para entenderlo mejor. Explicar o analizar algo paso a paso.",
+  "img_dibujo": "1ESO_U4_DESGLOSAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Videojuegos / Tecnología",
+    "texto": "Los streamers desglosan sus partidas al terminar: cuántas bajas, cuánto daño, qué errores cometieron. Esa revisión detallada les ayuda a mejorar. Escudriñar las estadísticas es clave para subir de rango."
+   },
+   {
+    "ambito": "Ciencias naturales",
+    "texto": "En biología se disecciona un ratón para estudiar sus órganos. Pero también se desglosa el ADN humano en fragmentos para entender qué parte causa una enfermedad. La ciencia trabaja siempre analizando por partes."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Descomponer",
+    "img": null
+   },
+   {
+    "texto": "Detallar",
+    "img": null
+   },
+   {
+    "texto": "Pormenorizar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Agrupar",
+    "img": null
+   },
+   {
+    "texto": "Sintetizar",
+    "img": null
+   },
+   {
+    "texto": "Resumir",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U4",
+  "archivo": "Sesión 1. Introducción de vocabulario UD4 Verbos Cognitivos Presentacion.pptx",
+  "palabra": "ESCUDRIÑAR",
+  "tipo": "D",
+  "categoria": "",
+  "origen": "Del latín scrutinare: examinar minuciosamente, registrar con cuidado",
+  "definicion": "Examinar, observar o investigar algo con mucho detalle y atención para descubrir lo que no se ve a primera vista.",
+  "img_dibujo": "1ESO_U4_ESCUDRINAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Música / Redes sociales",
+    "texto": "Cuando a un fan le encanta una canción, escudriña cada verso buscando mensajes ocultos. Muchos youtubers dedican vídeos enteros a diseccionar letras de trap o reggaetón para entender qué quiere decir realmente el artista."
+   },
+   {
+    "ambito": "Videojuegos / Tecnología",
+    "texto": "Los streamers desglosan sus partidas al terminar: cuántas bajas, cuánto daño, qué errores cometieron. Esa revisión detallada les ayuda a mejorar. Escudriñar las estadísticas es clave para subir de rango."
+   },
+   {
+    "ambito": "Noticias / Sociedad",
+    "texto": "Los periodistas escudriñan los discursos políticos para detectar contradicciones o mentiras. Diseccionar un discurso significa separar los datos reales de las opiniones o de la manipulación."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Examinar",
+    "img": null
+   },
+   {
+    "texto": "Indagar",
+    "img": null
+   },
+   {
+    "texto": "Inspeccionar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ignorar",
+    "img": null
+   },
+   {
+    "texto": "Pasar por alto",
+    "img": null
+   },
+   {
+    "texto": "Descuidar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U4",
+  "archivo": "Sesión 1. Introducción de vocabulario UD4 Verbos Cognitivos Presentacion.pptx",
+  "palabra": "DISECCIONAR",
+  "tipo": "D",
+  "categoria": "",
+  "origen": "Del latín dissecare: cortar, dividir en partes para estudiarlas",
+  "definicion": "Analizar algo muy detalladamente separando sus partes para estudiar cómo funciona cada una. También: separar físicamente un ser vivo para estudiar su interior.",
+  "img_dibujo": "1ESO_U4_DISECCIONAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Música / Redes sociales",
+    "texto": "Cuando a un fan le encanta una canción, escudriña cada verso buscando mensajes ocultos. Muchos youtubers dedican vídeos enteros a diseccionar letras de trap o reggaetón para entender qué quiere decir realmente el artista."
+   },
+   {
+    "ambito": "Ciencias naturales",
+    "texto": "En biología se disecciona un ratón para estudiar sus órganos. Pero también se desglosa el ADN humano en fragmentos para entender qué parte causa una enfermedad. La ciencia trabaja siempre analizando por partes."
+   },
+   {
+    "ambito": "Noticias / Sociedad",
+    "texto": "Los periodistas escudriñan los discursos políticos para detectar contradicciones o mentiras. Diseccionar un discurso significa separar los datos reales de las opiniones o de la manipulación."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Analizar",
+    "img": null
+   },
+   {
+    "texto": "Seccionar",
+    "img": null
+   },
+   {
+    "texto": "Fragmentar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Integrar",
+    "img": null
+   },
+   {
+    "texto": "Unir",
+    "img": null
+   },
+   {
+    "texto": "Totalizar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD 5.pptx",
+  "palabra": "METODIZAR",
+  "tipo": "D",
+  "categoria": "Método / Proceso",
+  "origen": "Del griego méthodos: camino hacia un fin",
+  "definicion": "Organizar algo siguiendo un método o un orden concreto. Poner en sistema pasos o acciones para hacerlas de forma eficaz.",
+  "img_dibujo": "1ESO_U5_METODIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Música / Arte",
+    "texto": "Un compositor metodiza su proceso creativo: primero escribe la melodía principal, luego la armonía y por último el arreglo. Sin ese orden, la creación se vuelve caótica."
+   },
+   {
+    "ambito": "Cine / Fotografía",
+    "texto": "Encuadrar una escena es decidir qué entra y qué queda fuera del plano. El director metodiza los planos y fundamenta cada elección estética con una razón narrativa."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ordenar",
+    "img": null
+   },
+   {
+    "texto": "Sistematizar",
+    "img": null
+   },
+   {
+    "texto": "Organizar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desorganizar",
+    "img": null
+   },
+   {
+    "texto": "Improvisar",
+    "img": null
+   },
+   {
+    "texto": "Desordenar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD 5.pptx",
+  "palabra": "FUNDAMENTAR",
+  "tipo": "D",
+  "categoria": "Método / Proceso",
+  "origen": "Del latín fundamentum: base o cimiento",
+  "definicion": "Apoyar una idea, una afirmación o un proyecto en razones, pruebas o argumentos sólidos. Dar base firme a algo.",
+  "img_dibujo": "1ESO_U5_FUNDAMENTAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Redes sociales / Adolescencia",
+    "texto": "Cuando publicas un hilo explicando una polémica en TikTok o Twitter, tienes que fundamentar lo que dices: si no aportas pruebas o argumentos, nadie te creerá."
+   },
+   {
+    "ambito": "Cine / Fotografía",
+    "texto": "Encuadrar una escena es decidir qué entra y qué queda fuera del plano. El director metodiza los planos y fundamenta cada elección estética con una razón narrativa."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Argumentar",
+    "img": null
+   },
+   {
+    "texto": "Cimentar",
+    "img": null
+   },
+   {
+    "texto": "Justificar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Refutar",
+    "img": null
+   },
+   {
+    "texto": "Invalidar",
+    "img": null
+   },
+   {
+    "texto": "Rebatir",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U5",
+  "archivo": "Sesión 1 Introducción de Vocabulario UD 5.pptx",
+  "palabra": "ENCUADRAR",
+  "tipo": "D",
+  "categoria": "Método / Proceso",
+  "origen": "Del latín quadrare: hacer cuadrado, ajustar",
+  "definicion": "Situar algo dentro de un marco, contexto o categoría. Incluir o fijar un objeto, una idea o un tema dentro de un conjunto más amplio.",
+  "img_dibujo": "1ESO_U5_ENCUADRAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Deporte",
+    "texto": "Un entrenador encuadra a los jugadores dentro de un sistema táctico concreto. Cada jugador sabe cuál es su rol en ese marco general."
+   },
+   {
+    "ambito": "Cine / Fotografía",
+    "texto": "Encuadrar una escena es decidir qué entra y qué queda fuera del plano. El director metodiza los planos y fundamenta cada elección estética con una razón narrativa."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Enmarcar",
+    "img": null
+   },
+   {
+    "texto": "Contextualizar",
+    "img": null
+   },
+   {
+    "texto": "Situar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Descontextualizar",
+    "img": null
+   },
+   {
+    "texto": "Excluir",
+    "img": null
+   },
+   {
+    "texto": "Desmarcar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U6",
+  "archivo": "UD6 Introduccion Vocabulario.pptx",
+  "palabra": "ESTRATOSFÉRICO",
+  "tipo": "D",
+  "categoria": "Tamaño / Magnitud",
+  "origen": "⏳ De la estratosfera: capa muy alta de la atmósfera terrestre",
+  "definicion": "Que es muchísimo más grande, alto o numeroso de lo normal; que resulta desmesurado o fuera de lo común.",
+  "img_dibujo": "1ESO_U6_ESTRATOSFERICO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Tamaño / Magnitud · Deporte",
+    "texto": "En baloncesto profesional hay jugadores con una altura estratosférica, que superan los dos metros diez. Otros tienen una estatura intermedia, y muchos compiten con una estatura regular, similar a la media de la población."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "El Everest alcanza una altitud estratosférica, casi 9.000 metros. Otras montañas tienen una altura intermedia entre las grandes cumbres y las colinas. Una colina normal tiene una altura regular, la habitual en el paisaje."
+   },
+   {
+    "ambito": "Alimentación",
+    "texto": "Algunas hamburguesas de concurso alcanzan un tamaño estratosférico, con varias capas de carne. Los menús infantiles ofrecen raciones intermedias, y una ración regular es la que suele pedir un adulto en un restaurante normal."
+   },
+   {
+    "ambito": "Redes sociales",
+    "texto": "Algunos vídeos alcanzan cifras estratosféricas de visualizaciones, millones en pocas horas. Otros logran un alcance intermedio, y la mayoría se queda en cifras regulares, las habituales entre usuarios normales."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Descomunal",
+    "img": null
+   },
+   {
+    "texto": "Colosal",
+    "img": null
+   },
+   {
+    "texto": "Desorbitado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ínfimo",
+    "img": null
+   },
+   {
+    "texto": "Minúsculo",
+    "img": null
+   },
+   {
+    "texto": "Insignificante",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U6",
+  "archivo": "UD6 Introduccion Vocabulario.pptx",
+  "palabra": "INTERMEDIO",
+  "tipo": "D",
+  "categoria": "Tamaño / Magnitud",
+  "origen": "⏳ Del latín intermedius: inter (entre) + medius (medio)",
+  "definicion": "Que está en medio de dos cosas, ni muy grande ni muy pequeño; que ocupa una posición central entre dos extremos.",
+  "img_dibujo": "1ESO_U6_INTERMEDIO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Tamaño / Magnitud · Deporte",
+    "texto": "En baloncesto profesional hay jugadores con una altura estratosférica, que superan los dos metros diez. Otros tienen una estatura intermedia, y muchos compiten con una estatura regular, similar a la media de la población."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "El Everest alcanza una altitud estratosférica, casi 9.000 metros. Otras montañas tienen una altura intermedia entre las grandes cumbres y las colinas. Una colina normal tiene una altura regular, la habitual en el paisaje."
+   },
+   {
+    "ambito": "Alimentación",
+    "texto": "Algunas hamburguesas de concurso alcanzan un tamaño estratosférico, con varias capas de carne. Los menús infantiles ofrecen raciones intermedias, y una ración regular es la que suele pedir un adulto en un restaurante normal."
+   },
+   {
+    "ambito": "Redes sociales",
+    "texto": "Algunos vídeos alcanzan cifras estratosféricas de visualizaciones, millones en pocas horas. Otros logran un alcance intermedio, y la mayoría se queda en cifras regulares, las habituales entre usuarios normales."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Medio",
+    "img": null
+   },
+   {
+    "texto": "Mediano",
+    "img": null
+   },
+   {
+    "texto": "Central",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Extremo",
+    "img": null
+   },
+   {
+    "texto": "Límite",
+    "img": null
+   },
+   {
+    "texto": "Radical",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U6",
+  "archivo": "UD6 Introduccion Vocabulario.pptx",
+  "palabra": "REGULAR",
+  "tipo": "D",
+  "categoria": "Tamaño / Magnitud",
+  "origen": "⏳ Del latín regularis: regula (regla, norma, medida)",
+  "definicion": "De tamaño o cantidad normal, ajustado a lo habitual; ni por encima ni por debajo de lo que se espera.",
+  "img_dibujo": "1ESO_U6_REGULAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Tamaño / Magnitud · Deporte",
+    "texto": "En baloncesto profesional hay jugadores con una altura estratosférica, que superan los dos metros diez. Otros tienen una estatura intermedia, y muchos compiten con una estatura regular, similar a la media de la población."
+   },
+   {
+    "ambito": "Naturaleza",
+    "texto": "El Everest alcanza una altitud estratosférica, casi 9.000 metros. Otras montañas tienen una altura intermedia entre las grandes cumbres y las colinas. Una colina normal tiene una altura regular, la habitual en el paisaje."
+   },
+   {
+    "ambito": "Alimentación",
+    "texto": "Algunas hamburguesas de concurso alcanzan un tamaño estratosférico, con varias capas de carne. Los menús infantiles ofrecen raciones intermedias, y una ración regular es la que suele pedir un adulto en un restaurante normal."
+   },
+   {
+    "ambito": "Redes sociales",
+    "texto": "Algunos vídeos alcanzan cifras estratosféricas de visualizaciones, millones en pocas horas. Otros logran un alcance intermedio, y la mayoría se queda en cifras regulares, las habituales entre usuarios normales."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Normal",
+    "img": null
+   },
+   {
+    "texto": "Estándar",
+    "img": null
+   },
+   {
+    "texto": "Corriente",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Extraordinario",
+    "img": null
+   },
+   {
+    "texto": "Irregular",
+    "img": null
+   },
+   {
+    "texto": "Anómalo",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U7",
+  "archivo": "UD7_Emociones_Sesion_Introduccion_Vocabulario.pptx",
+  "palabra": "OPTIMISMO",
+  "tipo": "D",
+  "categoria": "Emociones",
+  "origen": "⏳ Del latín optimus: lo mejor de lo mejor",
+  "definicion": "Actitud de confiar en que las cosas van a salir bien y de ver el lado positivo de lo que pasa.",
+  "img_dibujo": "1ESO_U7_OPTIMISMO_img.webp",
+  "contextos": [
+   {
+    "ambito": "Deporte",
+    "texto": "Antes de una competición importante, muchos deportistas sienten optimismo: confían en su preparación y creen que pueden ganar."
+   },
+   {
+    "ambito": "Amistad",
+    "texto": "Cuando discutes con un amigo y no sabes cómo arreglar las cosas, sientes impotencia; hablarlo suele devolver el optimismo."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Confianza",
+    "img": null
+   },
+   {
+    "texto": "Ilusión",
+    "img": null
+   },
+   {
+    "texto": "Esperanza",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Pesimismo",
+    "img": null
+   },
+   {
+    "texto": "Desánimo",
+    "img": null
+   },
+   {
+    "texto": "Desesperanza",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U7",
+  "archivo": "UD7_Emociones_Sesion_Introduccion_Vocabulario.pptx",
+  "palabra": "DESGANA",
+  "tipo": "D",
+  "categoria": "Emociones",
+  "origen": "⏳ De des- (falta de) + gana: deseo, voluntad",
+  "definicion": "Falta de ánimo o de ganas para hacer algo, aunque sepas que deberías hacerlo.",
+  "img_dibujo": "1ESO_U7_DESGANA_img.webp",
+  "contextos": [
+   {
+    "ambito": "Estudios",
+    "texto": "Cuando un examen se acerca y no has estudiado nada, es fácil sentir desgana para ponerte a repasar en el último momento."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Apatía",
+    "img": null
+   },
+   {
+    "texto": "Desinterés",
+    "img": null
+   },
+   {
+    "texto": "Indiferencia",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Motivación",
+    "img": null
+   },
+   {
+    "texto": "Entusiasmo",
+    "img": null
+   },
+   {
+    "texto": "Ilusión",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U7",
+  "archivo": "UD7_Emociones_Sesion_Introduccion_Vocabulario.pptx",
+  "palabra": "IMPOTENCIA",
+  "tipo": "D",
+  "categoria": "Emociones",
+  "origen": "⏳ Del latín impotentia: in- (sin) + potentia (poder, fuerza)",
+  "definicion": "Sensación de no poder hacer nada para cambiar o arreglar una situación que te afecta.",
+  "img_dibujo": "1ESO_U7_IMPOTENCIA_img.webp",
+  "contextos": [
+   {
+    "ambito": "Redes sociales",
+    "texto": "Ver que un comentario ofensivo se hace viral y no poder borrarlo genera una sensación de impotencia en quien lo sufre."
+   },
+   {
+    "ambito": "Amistad",
+    "texto": "Cuando discutes con un amigo y no sabes cómo arreglar las cosas, sientes impotencia; hablarlo suele devolver el optimismo."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Frustración",
+    "img": null
+   },
+   {
+    "texto": "Indefensión",
+    "img": null
+   },
+   {
+    "texto": "Incapacidad",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Poder",
+    "img": null
+   },
+   {
+    "texto": "Control",
+    "img": null
+   },
+   {
+    "texto": "Capacidad",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U8",
+  "archivo": "Sesión Introducción de vocabulario.pptx",
+  "palabra": "CARICATURIZAR",
+  "tipo": "D",
+  "categoria": "Arte / Expresión",
+  "origen": "⏳ Del italiano caricare: “cargar, exagerar”",
+  "definicion": "Dibujar o representar a alguien exagerando mucho sus rasgos físicos o su forma de ser, normalmente para hacer gracia o para criticar algo.",
+  "img_dibujo": "1ESO_U8_CARICATURIZAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Redes sociales",
+    "texto": "Los memes suelen caricaturizar a famosos o situaciones cotidianas, exagerando un gesto o una frase para hacer reír en segundos."
+   },
+   {
+    "ambito": "Cómic / Humor gráfico",
+    "texto": "En las viñetas de humor, los dibujantes caricaturizan a los políticos exagerando algún rasgo físico conocido de todos."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ridiculizar",
+    "img": null
+   },
+   {
+    "texto": "Parodiar",
+    "img": null
+   },
+   {
+    "texto": "Exagerar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Idealizar",
+    "img": null
+   },
+   {
+    "texto": "Embellecer",
+    "img": null
+   },
+   {
+    "texto": "Favorecer",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U8",
+  "archivo": "Sesión Introducción de vocabulario.pptx",
+  "palabra": "DIFUMINAR",
+  "tipo": "D",
+  "categoria": "Arte / Expresión",
+  "origen": "⏳ Del latín fumus: “humo”, como si se disolviera en el aire",
+  "definicion": "Suavizar o desdibujar los contornos de algo hasta que se ven borrosos y poco definidos, sin límites claros.",
+  "img_dibujo": "1ESO_U8_DIFUMINAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Maquillaje",
+    "texto": "En los tutoriales de belleza se difumina la sombra de ojos con una brocha para que no se note el límite entre colores."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Esfumar",
+    "img": null
+   },
+   {
+    "texto": "Desdibujar",
+    "img": null
+   },
+   {
+    "texto": "Suavizar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Definir",
+    "img": null
+   },
+   {
+    "texto": "Perfilar",
+    "img": null
+   },
+   {
+    "texto": "Precisar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U8",
+  "archivo": "Sesión Introducción de vocabulario.pptx",
+  "palabra": "SOMBREAR",
+  "tipo": "D",
+  "categoria": "Arte / Expresión",
+  "origen": "⏳ De sombra + -ear: “dar sombra a algo”",
+  "definicion": "Oscurecer una zona de un dibujo o una superficie para representar sombras y dar sensación de volumen o profundidad.",
+  "img_dibujo": "1ESO_U8_SOMBREAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Maquillaje",
+    "texto": "En los tutoriales de belleza se difumina la sombra de ojos con una brocha para que no se note el límite entre colores."
+   },
+   {
+    "ambito": "Videojuegos / Diseño 3D",
+    "texto": "Los diseñadores sombrean los personajes en 3D con luces y sombras para que parezcan reales y no figuras planas."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Oscurecer",
+    "img": null
+   },
+   {
+    "texto": "Matizar",
+    "img": null
+   },
+   {
+    "texto": "Rayar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Iluminar",
+    "img": null
+   },
+   {
+    "texto": "Aclarar",
+    "img": null
+   },
+   {
+    "texto": "Blanquear",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U9",
+  "archivo": "Sesión introducción Vocabulario.pptx",
+  "palabra": "CONFIGURAR",
+  "tipo": "D",
+  "categoria": "Tecnología / Procesos",
+  "origen": "Del latín configurare: con- (junto) + figura (forma)",
+  "definicion": "Dar forma, organizar o establecer cómo debe funcionar o aparecer algo.",
+  "img_dibujo": "1ESO_U9_CONFIGURAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Medicina",
+    "texto": "Antes de operar a un paciente, el equipo médico debe configurar cada instrumento del quirófano y evacuar cualquier objeto innecesario de la sala."
+   },
+   {
+    "ambito": "Tecnología",
+    "texto": "Cuando configuras un ordenador nuevo, el sistema opera en segundo plano; si algo falla gravemente, a veces hay que evacuar (vaciar) la memoria y reiniciar."
+   },
+   {
+    "ambito": "Emergencias y naturaleza",
+    "texto": "Antes de que llegue un huracán, protección civil configura los protocolos de aviso, opera las alarmas por megafonía y ordena evacuar las zonas costeras."
+   },
+   {
+    "ambito": "Vida cotidiana y ocio",
+    "texto": "En un concierto, el equipo técnico configura el sonido y las luces, opera los controles durante el espectáculo y, si surge una emergencia, ayuda a evacuar el recinto con calma."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Ajustar",
+    "img": null
+   },
+   {
+    "texto": "Programar",
+    "img": null
+   },
+   {
+    "texto": "Establecer",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desconfigurar",
+    "img": null
+   },
+   {
+    "texto": "Desordenar",
+    "img": null
+   },
+   {
+    "texto": "Desajustar",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U9",
+  "archivo": "Sesión introducción Vocabulario.pptx",
+  "palabra": "OPERAR",
+  "tipo": "D",
+  "categoria": "Acción / Proceso",
+  "origen": "Del latín operari: trabajar, producir un efecto",
+  "definicion": "Hacer funcionar algo o realizar una acción sobre algo para conseguir un resultado.",
+  "img_dibujo": "1ESO_U9_OPERAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Medicina",
+    "texto": "Antes de operar a un paciente, el equipo médico debe configurar cada instrumento del quirófano y evacuar cualquier objeto innecesario de la sala."
+   },
+   {
+    "ambito": "Tecnología",
+    "texto": "Cuando configuras un ordenador nuevo, el sistema opera en segundo plano; si algo falla gravemente, a veces hay que evacuar (vaciar) la memoria y reiniciar."
+   },
+   {
+    "ambito": "Emergencias y naturaleza",
+    "texto": "Antes de que llegue un huracán, protección civil configura los protocolos de aviso, opera las alarmas por megafonía y ordena evacuar las zonas costeras."
+   },
+   {
+    "ambito": "Vida cotidiana y ocio",
+    "texto": "En un concierto, el equipo técnico configura el sonido y las luces, opera los controles durante el espectáculo y, si surge una emergencia, ayuda a evacuar el recinto con calma."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Manejar",
+    "img": null
+   },
+   {
+    "texto": "Accionar",
+    "img": null
+   },
+   {
+    "texto": "Intervenir",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Paralizar",
+    "img": null
+   },
+   {
+    "texto": "Desactivar",
+    "img": null
+   },
+   {
+    "texto": "Detener",
+    "img": null
+   }
+  ],
+  "frases": []
+ },
+ {
+  "curso": "1ESO",
+  "curso_nombre": "1º ESO",
+  "etapa": "eso",
+  "unidad": "U9",
+  "archivo": "Sesión introducción Vocabulario.pptx",
+  "palabra": "EVACUAR",
+  "tipo": "D",
+  "categoria": "Seguridad / Espacio",
+  "origen": "Del latín evacuare: e- (fuera) + vacuus (vacío)",
+  "definicion": "Vaciar o desalojar un lugar, sacando de él a personas o cosas, generalmente por seguridad.",
+  "img_dibujo": "1ESO_U9_EVACUAR_img.webp",
+  "contextos": [
+   {
+    "ambito": "Medicina",
+    "texto": "Antes de operar a un paciente, el equipo médico debe configurar cada instrumento del quirófano y evacuar cualquier objeto innecesario de la sala."
+   },
+   {
+    "ambito": "Tecnología",
+    "texto": "Cuando configuras un ordenador nuevo, el sistema opera en segundo plano; si algo falla gravemente, a veces hay que evacuar (vaciar) la memoria y reiniciar."
+   },
+   {
+    "ambito": "Emergencias y naturaleza",
+    "texto": "Antes de que llegue un huracán, protección civil configura los protocolos de aviso, opera las alarmas por megafonía y ordena evacuar las zonas costeras."
+   },
+   {
+    "ambito": "Vida cotidiana y ocio",
+    "texto": "En un concierto, el equipo técnico configura el sonido y las luces, opera los controles durante el espectáculo y, si surge una emergencia, ayuda a evacuar el recinto con calma."
+   }
+  ],
+  "sinonimos": [
+   {
+    "texto": "Desalojar",
+    "img": null
+   },
+   {
+    "texto": "Vaciar",
+    "img": null
+   },
+   {
+    "texto": "Desocupar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ocupar",
+    "img": null
+   },
+   {
+    "texto": "Llenar",
+    "img": null
+   },
+   {
+    "texto": "Permanecer",
+    "img": null
+   }
+  ],
+  "frases": []
+ }
+]
