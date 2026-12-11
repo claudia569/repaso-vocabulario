@@ -3,6 +3,1678 @@
   "curso": "3EP",
   "curso_nombre": "3º Primaria",
   "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "MASIVO",
+  "tipo": "B",
+  "contexto": "El sábado pasado hubo un concierto masivo en el parque principal de la ciudad. Miles de personas se reunieron con globos de colores para cantar y bailar al ritmo de la música. Desde arriba, el público parecía un mar gigante de gente feliz saltando al mismo tiempo. Fue tan emocionante ver a tantas personas juntas compartiendo una misma sonrisa. ¡Nadie quería que esa divertida tarde terminara nunca!",
+  "img_contexto": "3EP_U1_MASIVO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis pensado alguna vez el turrón que se come en Navidad? En los días previos, las fábricas realizan una producción masiva de turrones.",
+    "img": "3EP_U1_MASIVO_tr1.webp"
+   },
+   {
+    "texto": "También, en los días de mucho calor, hay una afluencia masiva a la playa y los ríos.",
+    "img": "3EP_U1_MASIVO_tr2.webp"
+   }
+  ],
+  "definicion": "Masivo es una palabra que usamos cuando algo es ¡gigante, enorme o que junta a muchísima gente a la vez!",
+  "sinonimos": [
+   {
+    "texto": "Multitudinario",
+    "img": null
+   },
+   {
+    "texto": "Numeroso",
+    "img": null
+   },
+   {
+    "texto": "Abundante",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Individual",
+    "img": null
+   },
+   {
+    "texto": "Escaso",
+    "img": null
+   },
+   {
+    "texto": "Minoritario",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El estreno de la nueva película de dinosaurios fue un éxito masivo y el cine se llenó por completo.",
+   "En la playa hicimos un castillo de arena masivo que era más alto que mi hermano menor.",
+   "Hubo un aplauso masivo en el colegio cuando el director anunció que tendríamos diez minutos más de recreo.."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "VOLUMINOSO",
+  "tipo": "B",
+  "contexto": "El pequeño Tomás encontró un voluminoso paquete envuelto en papel brillante al pie de su cama. Era tan grande y pesado que tuvo que arrastrarlo por el suelo con todas sus fuerzas. Al romper el lazo, la caja se abrió de golpe y un enorme oso de peluche saltó hacia él. El muñeco cobró vida con una sonrisa gigante y, desde ese día, se convirtió en su mejor compañero de aventuras secretas.",
+  "img_contexto": "3EP_U1_VOLUMINOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Conocéis a los elefantes o los hipopótamos? Son animales muy voluminosos, porque su tamaño es muy grande, mucho más que otros animales.",
+    "img": "3EP_U1_VOLUMINOSO_tr1.webp"
+   },
+   {
+    "texto": "Cuando a veces vemos un camión muy grande, también es un vehículo muy voluminoso.",
+    "img": "3EP_U1_VOLUMINOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo es voluminoso cuando es muy grande, gordo o abultado, y ocupa muchísimo espacio a su alrededor.",
+  "sinonimos": [
+   {
+    "texto": "Grande",
+    "img": null
+   },
+   {
+    "texto": "Extenso",
+    "img": null
+   },
+   {
+    "texto": "Abultado",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Pequeño",
+    "img": null
+   },
+   {
+    "texto": "Diminuto",
+    "img": null
+   },
+   {
+    "texto": "Reducido",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El mago sacó un conejo blanco de su voluminoso sombrero de copa.",
+   "Mi mochila está tan voluminosa hoy que parezco un astronauta con su traje espacial.",
+   "El elefante del zoológico se comió un voluminoso montón de hojas en un abrir y cerrar de ojos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U1",
+  "palabra": "ÍNFIMO",
+  "tipo": "B",
+  "contexto": "En el rincón más alto de una vieja librería vivía un ínfimo duendecillo del tamaño de un grano de arroz. A pesar de ser tan pequeñito, tenía la gran misión de cuidar las letras doradas de los cuentos más hermosos. Una noche, una ráfaga de viento sopló tan fuerte que casi borra el título de un libro mágico. Con un pincel diminuto y mucha astucia, el duende saltó entre las páginas y salvó la historia justo a tiempo",
+  "img_contexto": "3EP_U1_INFIMO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que habéis buscado en la nevera ese trozo de pastel que sobró ayer y habéis visto que apenas quedaban miguitas? Quedaba un trozo ínfimo de pastel!",
+    "img": "3EP_U1_INFIMO_tr1.webp"
+   },
+   {
+    "texto": "Cuando vemos a una hormiga al lado de un elefante parece un animal ínfimo.",
+    "img": "3EP_U1_INFIMO_tr2.webp"
+   }
+  ],
+  "definicion": "Ínfimo significa algo que es tan, tan, tan pequeño, o que tiene tan poco valor, que casi ni se nota o parece que no importa nada.",
+  "sinonimos": [
+   {
+    "texto": "Diminuto",
+    "img": null
+   },
+   {
+    "texto": "Microscópico",
+    "img": null
+   },
+   {
+    "texto": "Mínimo",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Gigante",
+    "img": null
+   },
+   {
+    "texto": "Máximo",
+    "img": null
+   },
+   {
+    "texto": "Importante",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Para un dinosaurio gigante, una hormiga es un bicho ínfimo.",
+   "Alguien se comio mi tarta y solo dejó un trozo ínfimo, ¡así que me quedé con hambre!\"",
+   "En el videojuego me quedaba una barra de vida ínfima, ¡casi pierdo la partida!\""
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "APATÍA",
+  "tipo": "B",
+  "contexto": "La pequeña Sofía sintió hoy una profunda apatía. Afuera brillaba un sol precioso y su habitación estaba llena de juguetes de colores, pero ella no tenía ganas de hacer nada. Sentada en su alfombra, miraba sus trenes de juguete sin pizca de interés. Su mamá le propuso ir al parque a jugar, pero Sofía solo suspiró con desgana. Esa extraña sensación de falta de energía y motivación era la apatía.",
+  "img_contexto": "3EP_U2_APATIA_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Conocéis a los perezosos? son animales adorables que pasan horas y horas inmóviles en las copas de los árboles, sin reaccionar apenas a nada de lo que ocurre a su alrededor. Aunque en ellos es una conducta natural, nos recuerdan mucho a la apatía humana, ya que actúan como si no tuvieran ningún tipo de interés, energía o motivación para moverse o jugar.",
+    "img": "3EP_U2_APATIA_tr1.webp"
+   },
+   {
+    "texto": "Imagina una tarde de tormenta donde llevas horas encerrado en casa. Ya has jugado a la consola, leído tus cómics preferidos y construido con tus bloques de construcción. De repente, llega ese momento donde nada te apetece, todo te resulta aburrido y prefieres quedarte tumbado en el sillón mirando al techo. ¡Esa es la apatía de una tarde lluviosa!",
+    "img": null
+   }
+  ],
+  "definicion": "La apatía es un estado de ánimo en el que sentimos una gran falta de ganas, entusiasmo, energía o interés por las actividades que nos rodean.",
+  "sinonimos": [
+   {
+    "texto": "Desgana",
+    "img": null
+   },
+   {
+    "texto": "Desinterés",
+    "img": null
+   },
+   {
+    "texto": "Aburrimiento",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Entusiasmo",
+    "img": null
+   },
+   {
+    "texto": "Motivación",
+    "img": null
+   },
+   {
+    "texto": "Interés",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La lluvia provocó una gran apatía en los niños de la clase.",
+   "Para vencer la apatía de la tarde de domingo, la tía Lucía nos propuso pintar un hermoso mural.",
+   "El maestro notó la apatía del grupo por el cansancio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "ASOMBRO",
+  "tipo": "B",
+  "contexto": "El pequeño Tomás con asombro un destello de luz multicolor que venía de su jardín. Al acercarse con curiosidad, de entre las flores saltó un diminuto dragón de escamas brillantes que flotaba alegremente. Aquella criatura mágica iluminaba la noche entera con chispas mágicas. Desde ese asombroso instante, Tomás supo que sus tardes estarían siempre llenas de maravillosas aventuras secretas.",
+  "img_contexto": "3EP_U2_ASOMBRO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis visto alguna vez un arcoíris doble cruzar todo el cielo después de la lluvia? ¿O la inmensa energía de un volcán brillando en la noche? Son espectáculos de la naturaleza realmente asombrosos, porque nos llenan de emoción, sorpresa y una gran alegría al contemplar cosas tan hermosas y extraordinarias.",
+    "img": "3EP_U2_ASOMBRO_tr1.webp"
+   },
+   {
+    "texto": "Cuando un mago hace aparecer un lindo conejo de un sombrero vacío, nos quedamos mudos y con los ojos abiertos. ¡Es un truco asombroso!",
+    "img": "3EP_U2_ASOMBRO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo es asombroso cuando es tan magnífico o inesperado que nos causa una enorme sorpresa, admiración o extrañeza, dejándonos con la boca abierta.",
+  "sinonimos": [
+   {
+    "texto": "Increible",
+    "img": null
+   },
+   {
+    "texto": "Maravilloso",
+    "img": null
+   },
+   {
+    "texto": "Extraordinario",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Común",
+    "img": null
+   },
+   {
+    "texto": "Aburrido",
+    "img": null
+   },
+   {
+    "texto": "Ordinario",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El mago sacó un alegre conejo blanco de su asombroso sombrero de copa.",
+   "Vimos con asombro un reluciente arcoíris doble que cruzaba todo el jardín.",
+   "El cohete espacial despegó con un asombroso rugido que hizo temblar el suelo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U2",
+  "palabra": "ENTUSIASMO",
+  "tipo": "B",
+  "contexto": "En un colorido colegio vivía Mateo, un niño conocido por su inmenso entusiasmo. Cada mañana, despertaba con una chispa brillante en los ojos y una sonrisa de oreja a oreja. Un día, se propuso pintar el mural más hermoso del patio escolar. Con un gran pincel y mucha alegría, Mateo contagió su emoción a todos sus amigos. ¡Juntos crearon una maravillosa obra llena de vida y diversión!",
+  "img_contexto": "3EP_U2_ENTUSIASMO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Os ha pasado alguna vez que os despertáis un día gris y lluvioso y, en vez de poneros tristes, corréis a poneros las botas de agua para saltar en los charcos? ¡Eso es tener un enorme entusiasmo por la aventura! No importa que llueva si tienes ganas de divertirte.",
+    "img": "3EP_U2_ENTUSIASMO_tr1.webp"
+   },
+   {
+    "texto": "Cuando vuelves del colegio a casa y tu perrito empieza a dar saltos de alegría, a dar vueltas y a mover su colita tan rápido que parece que va a salir volando como un helicóptero... ¡Te está saludando con puro entusiasmo! Te demuestra que verte le hace inmensamente feliz.",
+    "img": "3EP_U2_ENTUSIASMO_tr2.webp"
+   }
+  ],
+  "definicion": "El entusiasmo es esa fuerza mágica y súper alegre dentro de ti que te da muchísimas ganas de hacer una actividad, aprender algo nuevo o jugar.",
+  "sinonimos": [
+   {
+    "texto": "Alegría",
+    "img": null
+   },
+   {
+    "texto": "Ilusión",
+    "img": null
+   },
+   {
+    "texto": "Pasión",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Tristeza",
+    "img": null
+   },
+   {
+    "texto": "Desgana",
+    "img": null
+   },
+   {
+    "texto": "Apatía",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El adorable perrito saltaba con tanto entusiasmo que casi se cae de espaldas de la emoción.",
+   "Hoy he empezado mi primer día de clase con muchísimo entusiasmo para aprender y hacer amigos.",
+   "Aunque construir la torre de bloques era muy difícil, lo logramos con gran entusiasmo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "ESBOZAR",
+  "tipo": "B",
+  "contexto": "Lucía estaba en el jardín cuando de pronto ¡zas!, una idea brillante cruzó por su cabeza: un dragón con alas de mariposa. Corrió por su libreta y antes de que la idea se escapara, comenzó a esbozar. Sus manos se movían rápido, haciendo líneas suaves y sencillas.",
+  "img_contexto": "3EP_U3_ESBOZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Alguna vez habéis jugado a los piratas? Para encontrar un tesoro, primero hay que esbozar un mapa. Un esbozo es útil porque nos permite marcar los lugares importantes, como el árbol gigante o la roca con forma de cara, sin tardar mucho tiempo.",
+    "img": "3EP_U3_ESBOZAR_tr1.webp"
+   },
+   {
+    "texto": "Los arquitectos también usan esta palabra mágica. Antes de construir una casa de verdad, tienen que esbozar sus ideas en un plano azul. Así pueden ver dónde irán las ventanas o la chimenea antes de empezar a poner los ladrillos.",
+    "img": "3EP_U3_ESBOZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Esbozar es hacer un dibujo rápido, sencillo y sin muchos detalles para guardar una idea que tenemos en la cabeza.",
+  "sinonimos": [
+   {
+    "texto": "Bosquejar",
+    "img": null
+   },
+   {
+    "texto": "Bocetar",
+    "img": null
+   },
+   {
+    "texto": "Trazar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Terminar",
+    "img": null
+   },
+   {
+    "texto": "Detallar",
+    "img": null
+   },
+   {
+    "texto": "Finalizar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El artista empezó a esbozar el paisaje antes de que se fuera el sol.",
+   "En clase de ciencias, tuvimos que esbozar el ciclo de vida de la mariposa.",
+   "Sofía decidió esbozar un diseño para su nuevo disfraz de superhéroe."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "ILUSTRAR",
+  "tipo": "B",
+  "contexto": "A Lucas le encanta inventar cuentos de extraterrestres buenos. Como sus amigos no saben cómo imaginarlos, Lucas usa lápices de colores para ilustrar a sus personajes. Pinta un ojo gigante, cuernos de gominola y alas de mariposa. ¡Gracias a sus dibujos, todos pueden ver y disfrutar de su imaginación!",
+  "img_contexto": "3EP_U3_ILUSTRAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Has intentado montar un castillo de bloques de juguete sin mirar las instrucciones? ¡Es súper difícil! Por eso, el librito tiene dibujos que sirven para ilustrar los pasos. Esos dibujos te enseñan de forma divertida e interactiva dónde encajar exactamente cada pieza de color.",
+    "img": "3EP_U3_ILUSTRAR_tr1.webp"
+   },
+   {
+    "texto": "Imagina que ves a un perrito graciosísimo corriendo por el parque y quieres que tus padres sepan exactamente cómo es. Coges una hoja de papel y dibujas sus orejas largas y caídas. Al hacer este dibujo, estás ayudando a ilustrar tu historia para que todos puedan reírse contigo.",
+    "img": "3EP_U3_ILUSTRAR_tr2.webp"
+   }
+  ],
+  "definicion": "Consiste en poner dibujos muy divertidos en un libro de cuentos para que nos encante leerlo y nos llame más la atención.",
+  "sinonimos": [
+   {
+    "texto": "Dibujar",
+    "img": null
+   },
+   {
+    "texto": "Pintar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Borrar",
+    "img": null
+   },
+   {
+    "texto": "Tapar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Me divierte muchísimo ilustrar mi libreta del cole con estrellas de purpurina.",
+   "El maestro usó la foto de una hoja para ilustrar cómo respiran las plantas del parque.",
+   "Esta tarde vamos a ilustrar un cuento gigante de dinosaurios y piratas espaciales."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U3",
+  "palabra": "MODELAR",
+  "tipo": "B",
+  "contexto": "Ana tomó un trozo de plastilina roja y empezó a modelar con mucho cuidado. Con sus dedos, le dio forma de alas y una larga cola. ¡Había creado un pequeño dragón! Desde ese día, su dragón de arcilla la acompaña en todas sus aventuras imaginarias por la habitación.",
+  "img_contexto": "3EP_U3_MODELAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Habéis visto cómo se hace el pan o la pizza? Los panaderos usan sus manos para modelar la masa. Aplastan, estiran y dan forma redonda a la comida antes de meterla en el horno. ¡Es como jugar con plastilina pero comestible!",
+    "img": "3EP_U3_MODELAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando vamos a la playa y hacemos castillos gigantes, también estamos modelando. Usamos arena mojada, cubos y palas para dar forma a torres, murallas y puentes. ¡La arena es un material fantástico para crear!",
+    "img": "3EP_U3_MODELAR_tr2.webp"
+   }
+  ],
+  "definicion": "Modelar es usar tus manos para dar forma a cosas blandas como la plastilina, el barro o la masa de sal, y transformarlas en todo lo que te imagines.",
+  "sinonimos": [
+   {
+    "texto": "Moldear",
+    "img": null
+   },
+   {
+    "texto": "Formar",
+    "img": null
+   },
+   {
+    "texto": "Crear",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Destruir",
+    "img": null
+   },
+   {
+    "texto": "Romper",
+    "img": null
+   },
+   {
+    "texto": "Deshacer",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Yo modelé una hermosa estrella con plastilina de color azul.",
+   "En las vacaciones, me gusta modelar castillos en la arena.",
+   "Mi mamá me enseñó a modelar la masa para hacer galletas de dinosaurio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "EXTRAER",
+  "tipo": "B",
+  "contexto": "Lucas es un pequeño explorador que ama los dinosaurios. Un día, en el jardín, encontró algo muy duro bajo la tierra. Con mucho cuidado y usando sus herramientas, Lucas logró extraer un enorme hueso de juguete que estaba enterrado. ¡Se sintió como un verdadero arqueólogo sacando un tesoro de la prehistoria!",
+  "img_contexto": "3EP_U4_EXTRAER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabes que a veces podemos extraer el rico jugo de algunas frutas como las naranjas o los pomelos para desayunar.",
+    "img": "3EP_U4_EXTRAER_tr1.webp"
+   },
+   {
+    "texto": "A veces, el dentista también debe extraer un diente de leche para que salga el nuevo.",
+    "img": "3EP_U4_EXTRAER_tr2.webp"
+   }
+  ],
+  "definicion": "Extraer es cuando sacamos algo que está dentro de otra cosa o que está muy bien guardado en su lugar.",
+  "sinonimos": [
+   {
+    "texto": "Sacar",
+    "img": null
+   },
+   {
+    "texto": "Retirar",
+    "img": null
+   },
+   {
+    "texto": "Quitar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Meter",
+    "img": null
+   },
+   {
+    "texto": "Poner",
+    "img": null
+   },
+   {
+    "texto": "Introducir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Logré extraer mi juguete favorito de la caja de sorpresas.",
+   "La ardilla intentaba extraer una bellota del tronco del árbol.",
+   "El mago va a extraer un conejo de su sombrero negro."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "FIJAR",
+  "tipo": "B",
+  "contexto": "La pequeña Sofía quería fijar sus dibujos de arcoíris en la pared para que todos los vieran al entrar. Usó pedacitos de celo para fijar cada hoja con mucho cuidado. ¡No quería que se cayeran! Al terminar, dio un paso atrás para fijarse bien en su obra. ¡Ahora su habitación parece un museo brillante!",
+  "img_contexto": "3EP_U4_FIJAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En ocasiones también fijamos cosas para que no se muevan con imanes, pegamento o tornillos.",
+    "img": "3EP_U4_FIJAR_tr1.webp"
+   },
+   {
+    "texto": "A veces, fijar significa mirar algo muy, muy bien. Como cuando usamos una lupa para ver los detalles de una pequeña hormiga. Si te fijas mucho en las nubes, ¡podrás ver formas de animales divertidos!",
+    "img": "3EP_U4_FIJAR_tr2.webp"
+   }
+  ],
+  "definicion": "Fijar es sujetar algo para que se quede quieto en un lugar, o mirar algo con muchísima atención.",
+  "sinonimos": [
+   {
+    "texto": "Pegar",
+    "img": null
+   },
+   {
+    "texto": "Asegurar",
+    "img": null
+   },
+   {
+    "texto": "Observar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Despegar",
+    "img": null
+   },
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Ignorar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Puse una pegatina de estrella para fijar mi nombre en el cuaderno.",
+   "Si te fijas bien, verás que la oruga tiene muchos colores.",
+   "El abuelo usó un clavo para fijar el cuadro del salón."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U4",
+  "palabra": "MANIPULAR",
+  "tipo": "B",
+  "contexto": "A Leo le encanta construir cosas. Un día, su juguete favorito se rompió. Con mucho cuidado, Leo tuvo que manipular cada pieza pequeñita y los cables de colores para que el robot volviera a caminar. ¡Gracias a que supo manipular las piezas con sus dedos, el robot ahora puede saltar!",
+  "img_contexto": "3EP_U4_MANIPULAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Cuando pintas con tus dedos o moldeas figuras con plastilina, estás aprendiendo a manipular el arte. Tus manos son las herramientas más importantes para crear cosas nuevas y hermosas.",
+    "img": "3EP_U4_MANIPULAR_tr1.webp"
+   },
+   {
+    "texto": "En el laboratorio, los científicos deben manipular tubos de cristal y herramientas muy finas. Lo hacen con guantes y mucho cuidado para que sus experimentos salgan perfectos.",
+    "img": "3EP_U4_MANIPULAR_tr2.webp"
+   }
+  ],
+  "definicion": "Manipular es usar nuestras manos o herramientas con cuidado y habilidad para mover, cambiar o tocar algo.",
+  "sinonimos": [
+   {
+    "texto": "Manejar",
+    "img": null
+   },
+   {
+    "texto": "Moldear",
+    "img": null
+   },
+   {
+    "texto": "Tocar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Soltar",
+    "img": null
+   },
+   {
+    "texto": "Abandonar",
+    "img": null
+   },
+   {
+    "texto": "Dejar quieto",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Me gusta manipular la arena para hacer castillos.",
+   "El cirujano debe manipular sus herramientas con mucho cuidado.",
+   "Para jugar con Legos debo manipular las piezas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "ADQUIRIR",
+  "tipo": "B",
+  "contexto": "La pequeña Sofía quería adquirir un libro sobre dinosaurios que había visto en la librería del pueblo. Ahorró moneda a moneda durante semanas enteras. El día que por fin reunió el dinero, corrió emocionada a la tienda y lo compró. Al llegar a casa, lo abrió con cuidado y empezó a leer sin parar hasta que se hizo de noche.",
+  "img_contexto": "3EP_U5_ADQUIRIR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hacemos cuando vamos a una tienda y pagamos por algo? Pues eso es adquirir algo: conseguirlo a cambio de dinero o esfuerzo.",
+    "img": "3EP_U5_ADQUIRIR_tr1.webp"
+   },
+   {
+    "texto": "Cuando aprendemos un deporte nuevo practicando mucho, también decimos que hemos adquirido una habilidad.",
+    "img": "3EP_U5_ADQUIRIR_tr2.webp"
+   }
+  ],
+  "definicion": "Adquirir algo significa conseguirlo, comprarlo, aprenderlo o lograrlo gracias a un esfuerzo o intercambio.",
+  "sinonimos": [
+   {
+    "texto": "Obtener",
+    "img": null
+   },
+   {
+    "texto": "Conseguir",
+    "img": null
+   },
+   {
+    "texto": "Lograr",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Perder",
+    "img": null
+   },
+   {
+    "texto": "Ceder",
+    "img": null
+   },
+   {
+    "texto": "Entregar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Lucas quería adquirir una bicicleta nueva y ahorró durante meses para conseguirla.",
+   "La biblioteca del colegio decidió adquirir cien libros nuevos para que los niños pudieran leer más aventuras.",
+   "Con mucho esfuerzo y estudio, Julia logró adquirir grandes conocimientos sobre las estrellas y los planetas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "SUMINISTRAR",
+  "tipo": "B",
+  "contexto": "El camionero Miguel tenía que suministrar agua fresca a todos los pueblos de la montaña. Cargó su camión muy temprano y recorrió caminos llenos de curvas. En cada aldea, los vecinos le esperaban con cubos y jarras. Miguel sonrió al ver que nadie se quedaría sin beber ese día.",
+  "img_contexto": "3EP_U5_SUMINISTRAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace una tubería cuando lleva el agua desde el depósito hasta vuestras casas? Pues eso es suministrar algo: hacer llegar lo que alguien necesita hasta donde está.",
+    "img": "3EP_U5_SUMINISTRAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando los médicos llevan medicamentos a un hospital, también decimos que les suministran lo que necesitan.",
+    "img": "3EP_U5_SUMINISTRAR_tr2.webp"
+   }
+  ],
+  "definicion": "Suministrar significa proporcionar algo, entregarlo o hacerlo llegar a quien lo necesita.",
+  "sinonimos": [
+   {
+    "texto": "Proveer",
+    "img": null
+   },
+   {
+    "texto": "Abastecer",
+    "img": null
+   },
+   {
+    "texto": "Entregar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Privar",
+    "img": null
+   },
+   {
+    "texto": "Retener",
+    "img": null
+   },
+   {
+    "texto": "Quitar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La enfermera tuvo que suministrar la medicina al paciente justo a tiempo para que se recuperara.",
+   "La central eléctrica debe suministrar energía a miles de hogares cada día para que todo funcione.",
+   "El agricultor se encargó de suministrar verduras frescas a todos los mercados del pueblo cada mañana."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U5",
+  "palabra": "TRASPASAR",
+  "tipo": "B",
+  "contexto": "Mateo tenía un cochecito de juguete que ya no usaba. Decidió traspasar el cochecito a su vecino Pablo, que no tenía ninguno. Se lo dio con una gran sonrisa y Pablo se puso muy contento. Desde ese día, jugaban juntos con el cochecito cada tarde en el jardín.",
+  "img_contexto": "3EP_U5_TRASPASAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace papá cuando le da su reloj viejo a su hijo? Pues eso es traspasar algo: dárselo a otra persona para que lo use.",
+    "img": "3EP_U5_TRASPASAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando un niño deja su silla del cole a otro compañero, también decimos que la ha traspasado.",
+    "img": "3EP_U5_TRASPASAR_tr2.webp"
+   }
+  ],
+  "definicion": "Traspasar algo significa darle ese algo a otra persona, para que ella lo tenga y lo use.",
+  "sinonimos": [
+   {
+    "texto": "Pasar",
+    "img": null
+   },
+   {
+    "texto": "Dar",
+    "img": null
+   },
+   {
+    "texto": "Entregar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Quedarse",
+    "img": null
+   },
+   {
+    "texto": "Guardar",
+    "img": null
+   },
+   {
+    "texto": "Conservar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Marta quiso traspasar su muñeca a su hermana pequeña porque ya no jugaba con ella.",
+   "El abuelo decidió traspasar su huerto a sus nietos para que lo cuidaran.",
+   "Los niños del cole traspasaron sus libros viejos a la biblioteca del barrio."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "ACONDICIONAR",
+  "tipo": "B",
+  "contexto": "El jardinero Tomás tenía que acondicionar el parque del barrio antes de la fiesta. Cortó el césped, plantó flores nuevas y arregló los bancos rotos. Colocó papeleras limpias y pintó la valla de colores. Tomás sonrió al ver que el parque estaba listo para recibir a todos los vecinos.",
+  "img_contexto": "3EP_U6_ACONDICIONAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hacen papá y mamá cuando preparan la habitación del bebé con una cuna y un armario nuevo? Pues eso es acondicionar un lugar: prepararlo bien para que esté listo y cómodo.",
+    "img": "3EP_U6_ACONDICIONAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando la profesora organiza el aula con mesas y plantas nuevas, decimos que la acondiciona.",
+    "img": "3EP_U6_ACONDICIONAR_tr2.webp"
+   }
+  ],
+  "definicion": "Acondicionar significa preparar y arreglar un lugar para que esté listo y en buenas condiciones para algo.",
+  "sinonimos": [
+   {
+    "texto": "Preparar",
+    "img": null
+   },
+   {
+    "texto": "Adaptar",
+    "img": null
+   },
+   {
+    "texto": "Equipar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Desordenar",
+    "img": null
+   },
+   {
+    "texto": "Estropear",
+    "img": null
+   },
+   {
+    "texto": "Descuidar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El equipo de jardineros tuvo que acondicionar el patio del colegio para el día del deporte.",
+   "Mis padres decidieron acondicionar el garaje para convertirlo en una sala de juegos.",
+   "Los trabajadores acondicionaron la playa antes de que llegara el verano."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "HIGIENIZAR",
+  "tipo": "B",
+  "contexto": "La enfermera Lucía tenía que higienizar todos los juguetes de la guardería antes de que llegaran los niños. Cogió un spray especial y un paño suave y limpió cada pieza con mucho cuidado. Frotaba despacio los bloques de construcción y el osito de peluche. Lucía sonrió al ver que todos los juguetes brillaban limpios y listos para jugar.",
+  "img_contexto": "3EP_U6_HIGIENIZAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace mamá cuando frota la mesa de la cocina con un trapo y jabón después de comer? Pues eso es higienizar algo: limpiarlo muy bien para quitar la suciedad y los gérmenes.",
+    "img": "3EP_U6_HIGIENIZAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando el dentista limpia y desinfecta sus instrumentos antes de cada paciente, también decimos que los higieniza.",
+    "img": "3EP_U6_HIGIENIZAR_tr2.webp"
+   }
+  ],
+  "definicion": "Higienizar significa limpiar algo muy bien y desinfectarlo para quitar la suciedad y los gérmenes.",
+  "sinonimos": [
+   {
+    "texto": "Limpiar",
+    "img": null
+   },
+   {
+    "texto": "Desinfectar",
+    "img": null
+   },
+   {
+    "texto": "Esterilizar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Ensuciar",
+    "img": null
+   },
+   {
+    "texto": "Contaminar",
+    "img": null
+   },
+   {
+    "texto": "Manchar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El cocinero tuvo que higienizar la cocina antes de empezar a preparar la comida.",
+   "La maestra nos enseñó a higienizar nuestras manos antes de comer el bocadillo.",
+   "El veterinario se encargó de higienizar la jaula del conejo para que estuviera limpia y sana."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U6",
+  "palabra": "RESTAURAR",
+  "tipo": "B",
+  "contexto": "La restauradora Elena tenía que restaurar un cuadro muy antiguo del museo. Cogió sus pinceles finos y pinturas especiales y reparó cada grieta con mucho cuidado. Limpiaba despacio los colores apagados y los bordes rotos del marco. Elena sonrió al ver que el cuadro volvía a brillar como el primer día.",
+  "img_contexto": "3EP_U6_RESTAURAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace el carpintero cuando arregla una silla vieja y rota hasta dejarla como nueva? Pues eso es restaurar algo: devolverle su aspecto original, como si fuera nuevo.",
+    "img": "3EP_U6_RESTAURAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando los obreros reparan un castillo antiguo, decimos que lo restauran.",
+    "img": "3EP_U6_RESTAURAR_tr2.webp"
+   }
+  ],
+  "definicion": "Restaurar significa reparar algo viejo o estropeado para devolverlo a su estado original.",
+  "sinonimos": [
+   {
+    "texto": "Reparar",
+    "img": null
+   },
+   {
+    "texto": "Arreglar",
+    "img": null
+   },
+   {
+    "texto": "Renovar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Romper",
+    "img": null
+   },
+   {
+    "texto": "Estropear",
+    "img": null
+   },
+   {
+    "texto": "Destruir",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El restaurador tuvo que restaurar la estatua del parque para que volviera a lucir bonita.",
+   "Mi abuelo decidió restaurar su vieja bicicleta para poder montar en ella otra vez.",
+   "Los artesanos se encargaron de restaurar el reloj antiguo de la plaza del pueblo."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "BIFURCAR",
+  "tipo": "B",
+  "contexto": "El ingeniero Hugo tenía que bifurcar el camino del parque para que la gente pudiera elegir entre dos rutas diferentes. Cogió sus herramientas, midió el terreno con cuidado y trazó dos senderos nuevos que se separaban del camino principal. Colocó carteles de madera señalando cada dirección. Hugo sonrió al ver que ahora todos podían elegir su camino favorito.",
+  "img_contexto": "3EP_U7_BIFURCAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace un río cuando se divide en dos corrientes que siguen caminos diferentes? Pues eso es bifurcarse: dividirse en dos partes o direcciones.",
+    "img": "3EP_U7_BIFURCAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando una carretera se divide en dos direcciones distintas, decimos que se bifurca.",
+    "img": "3EP_U7_BIFURCAR_tr2.webp"
+   }
+  ],
+  "definicion": "Bifurcar significa dividir algo en dos partes o direcciones diferentes.",
+  "sinonimos": [
+   {
+    "texto": "Dividir",
+    "img": null
+   },
+   {
+    "texto": "Separar",
+    "img": null
+   },
+   {
+    "texto": "Ramificar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Unir",
+    "img": null
+   },
+   {
+    "texto": "Juntar",
+    "img": null
+   },
+   {
+    "texto": "Fusionar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El camino del bosque se bifurcó cerca del río, y tuvimos que elegir qué sendero seguir.",
+   "Los obreros decidieron bifurcar la tubería para que el agua llegara a dos edificios distintos.",
+   "Las vías del tren se bifurcaban hacia dos ciudades diferentes."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "PROMOVER",
+  "tipo": "B",
+  "contexto": "El profesor Andrés tenía que promover el reciclaje en el colegio. Organizó charlas, repartió carteles de colores y colocó contenedores nuevos en cada pasillo. Animaba a los niños a separar el papel, el plástico y el vidrio cada día. Andrés sonrió al ver que todos los alumnos participaban con ganas.",
+  "img_contexto": "3EP_U7_PROMOVER_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace el entrenador cuando anima a todo el equipo a entrenar más y a no rendirse nunca? Pues eso es promover algo: animar para que crezca y tenga éxito.",
+    "img": "3EP_U7_PROMOVER_tr1.webp"
+   },
+   {
+    "texto": "Cuando el ayuntamiento organiza actividades para que la gente use la bicicleta, decimos que promueve su uso.",
+    "img": "3EP_U7_PROMOVER_tr2.webp"
+   }
+  ],
+  "definicion": "Promover significa impulsar o ayudar a que algo se desarrolle, crezca o tenga éxito.",
+  "sinonimos": [
+   {
+    "texto": "Impulsar",
+    "img": null
+   },
+   {
+    "texto": "Fomentar",
+    "img": null
+   },
+   {
+    "texto": "Animar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Frenar",
+    "img": null
+   },
+   {
+    "texto": "Impedir",
+    "img": null
+   },
+   {
+    "texto": "Desanimar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "La maestra quiso promover la lectura organizando un club de libros en la biblioteca.",
+   "El alcalde decidió promover el uso de la bicicleta en la ciudad.",
+   "Los voluntarios promovieron una campaña para cuidar el medio ambiente."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U7",
+  "palabra": "PROPULSAR",
+  "tipo": "B",
+  "contexto": "La ingeniera Marta tenía que propulsar el cohete espacial antes del gran lanzamiento. Revisó los motores, llenó los tanques de combustible y comprobó cada botón del panel de control. Apretó el botón rojo con mucho cuidado y el cohete empezó a moverse hacia las estrellas. Marta sonrió al ver que todo funcionaba a la perfección.",
+  "img_contexto": "3EP_U7_PROPULSAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "¿Sabéis lo que hace el viento cuando empuja con fuerza las velas de un barco para que avance? Pues eso es propulsar algo: empujarlo con fuerza para que se mueva hacia adelante.",
+    "img": "3EP_U7_PROPULSAR_tr1.webp"
+   },
+   {
+    "texto": "Cuando los remeros mueven los remos con fuerza para que la barca avance, decimos que la propulsan.",
+    "img": "3EP_U7_PROPULSAR_tr2.webp"
+   }
+  ],
+  "definicion": "Propulsar significa impulsar algo con fuerza para que se mueva hacia adelante.",
+  "sinonimos": [
+   {
+    "texto": "Impulsar",
+    "img": null
+   },
+   {
+    "texto": "Empujar",
+    "img": null
+   },
+   {
+    "texto": "Lanzar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Frenar",
+    "img": null
+   },
+   {
+    "texto": "Detener",
+    "img": null
+   },
+   {
+    "texto": "Parar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El motor del avión consiguió propulsar la nave a gran velocidad.",
+   "Los científicos diseñaron un cohete capaz de propulsar la nave hasta la Luna.",
+   "El viento propulsó el velero hasta la otra orilla del lago."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "FUERTE",
+  "tipo": "B",
+  "contexto": "Después de la tormenta, un árbol enorme cayó atravesado en el camino del colegio. Todos los niños se pararon sin saber qué hacer, hasta que Leo se acercó. Aunque solo tenía ocho años, era muy fuerte porque entrenaba cada tarde en el parque. Apoyó bien los pies, respiró hondo y, con la ayuda de dos compañeros, empujó la rama hasta apartarla del camino.",
+  "img_contexto": "3EP_U8_FUERTE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Un caballo o un elefante son animales muy fuertes, capaces de tirar de cargas pesadísimas o levantar troncos con su propio cuerpo.",
+    "img": "3EP_U8_FUERTE_tr1.webp"
+   },
+   {
+    "texto": "Un edificio con cimientos fuertes resiste mejor los terremotos y el viento, porque su estructura no se rompe con facilidad.",
+    "img": "3EP_U8_FUERTE_tr2.webp"
+   }
+  ],
+  "definicion": "Algo o alguien es fuerte cuando tiene mucha potencia o resistencia: puede levantar peso, aguantar esfuerzo o resistir sin romperse.",
+  "sinonimos": [
+   {
+    "texto": "Robusto",
+    "img": null
+   },
+   {
+    "texto": "Potente",
+    "img": null
+   },
+   {
+    "texto": "Resistente",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Débil",
+    "img": null
+   },
+   {
+    "texto": "Frágil",
+    "img": null
+   },
+   {
+    "texto": "Flojo",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Mi hermano mayor es tan fuerte que lleva él solo todas las bolsas de la compra.",
+   "El pegamento fuerte mantiene bien unidas las piezas de la maqueta.",
+   "Hace falta ser fuerte y valiente para pedir perdón cuando te equivocas."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "SANO",
+  "tipo": "B",
+  "contexto": "Cada mañana, Sofía se levanta con mucha energía. Desayuna fruta y cereales, se lava los dientes y va andando al colegio. Como duerme temprano, come alimentos variados y hace deporte cada tarde, se siente muy sana y fuerte: casi nunca se pone enferma y siempre tiene ganas de jugar con sus amigos.",
+  "img_contexto": "3EP_U8_SANO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Un perro que pasea todos los días y come su comida en su punto es un perro sano, con el pelo brillante y mucha energía para jugar.",
+    "img": "3EP_U8_SANO_tr1.webp"
+   },
+   {
+    "texto": "Una planta sana tiene las hojas verdes y fuertes porque recibe agua, luz y cuidado cada día.",
+    "img": "3EP_U8_SANO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo o alguien está sano cuando su cuerpo funciona bien, no está enfermo y tiene la energía necesaria para hacer sus actividades diarias.",
+  "sinonimos": [
+   {
+    "texto": "Saludable",
+    "img": null
+   },
+   {
+    "texto": "Enérgico",
+    "img": null
+   },
+   {
+    "texto": "Fuerte",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Enfermo",
+    "img": null
+   },
+   {
+    "texto": "Débil",
+    "img": null
+   },
+   {
+    "texto": "Delicado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Comer frutas y verduras nos ayuda a estar sanos y fuertes.",
+   "Dormir las horas necesarias es importante para tener un cuerpo sano.",
+   "Lavarnos las manos antes de comer nos ayuda a mantenernos sanos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U8",
+  "palabra": "VULNERABLE",
+  "tipo": "B",
+  "contexto": "Durante el recreo empezó a llover muy fuerte y un gatito pequeño se quedó solo, temblando bajo un banco. Estaba tan vulnerable que no podía protegerse ni encontrar refugio él solo. Marta lo vio, se quitó su chaqueta y lo envolvió con cuidado, mientras sus amigos avisaban a la profesora para llevarlo a un lugar seguro y calentito.",
+  "img_contexto": "3EP_U8_VULNERABLE_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Los polluelos recién nacidos son muy vulnerables, porque no tienen plumas fuertes ni pueden volar todavía para escapar del peligro.",
+    "img": "3EP_U8_VULNERABLE_tr1.webp"
+   },
+   {
+    "texto": "Una casa hecha de cristal es muy vulnerable, porque hasta una piedra pequeña puede romper sus paredes con mucha facilidad.",
+    "img": "3EP_U8_VULNERABLE_tr2.webp"
+   }
+  ],
+  "definicion": "Algo o alguien es vulnerable cuando se puede dañar, herir o afectar con facilidad, porque tiene poca fuerza o protección para defenderse.",
+  "sinonimos": [
+   {
+    "texto": "Indefenso",
+    "img": null
+   },
+   {
+    "texto": "Frágil",
+    "img": null
+   },
+   {
+    "texto": "Débil",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Fuerte",
+    "img": null
+   },
+   {
+    "texto": "Protegido",
+    "img": null
+   },
+   {
+    "texto": "Seguro",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El cachorro recién nacido es tan vulnerable que necesita el cuidado de su madre para sobrevivir.",
+   "Sin el casco puesto, un ciclista es más vulnerable si se cae de la bicicleta.",
+   "Cuando estamos enfermos, nuestro cuerpo está más vulnerable a los resfriados."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "DESÉRTICO",
+  "tipo": "B",
+  "contexto": "Durante las vacaciones, la familia de Marcos visitó un paisaje desértico donde la arena parecía interminable y el sol calentaba muchísimo. Casi no había plantas, solo algunos cactus resistentes, pero a lo lejos Marcos vio un grupo de camellos caminando tranquilos por la arena caliente.",
+  "img_contexto": "3EP_U9_DESERTICO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "El camello vive muy bien en zonas desérticas porque puede aguantar muchos días sin beber agua y sus patas anchas le ayudan a caminar sobre la arena.",
+    "img": "3EP_U9_DESERTICO_tr1.webp"
+   },
+   {
+    "texto": "El Sáhara es una región desértica enorme, donde durante el día hace mucho calor pero por la noche las temperaturas bajan muchísimo.",
+    "img": "3EP_U9_DESERTICO_tr2.webp"
+   }
+  ],
+  "definicion": "Un lugar es desértico cuando tiene muy poca agua y vegetación, hace mucho calor de día y viven pocos seres vivos porque las condiciones son muy duras.",
+  "sinonimos": [
+   {
+    "texto": "Árido",
+    "img": null
+   },
+   {
+    "texto": "Seco",
+    "img": null
+   },
+   {
+    "texto": "Yermo",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Fértil",
+    "img": null
+   },
+   {
+    "texto": "Húmedo",
+    "img": null
+   },
+   {
+    "texto": "Verde",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El Sáhara es una de las zonas más desérticas del planeta, donde apenas llueve.",
+   "Sin agua para regar, el jardín se quedó desértico y las plantas se secaron.",
+   "Los camellos están preparados para vivir en paisajes desérticos llenos de arena."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "HELADO",
+  "tipo": "B",
+  "contexto": "Un día de invierno, Pablo salió a jugar con la nieve sin ponerse los guantes. Después de un rato, tenía las manos tan heladas que casi no podía moverlas. Su hermana le prestó sus guantes y le frotó las manos entre las suyas hasta que Pablo volvió a sentir los dedos calentitos.",
+  "img_contexto": "3EP_U9_HELADO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Los pingüinos caminan sobre el hielo helado de la Antártida sin sentir frío, porque su cuerpo está preparado para aguantar temperaturas muy bajas.",
+    "img": "3EP_U9_HELADO_tr1.webp"
+   },
+   {
+    "texto": "En invierno, el agua de un lago se queda tan helada que se convierte en una capa de hielo tan dura que se puede patinar encima.",
+    "img": "3EP_U9_HELADO_tr2.webp"
+   }
+  ],
+  "definicion": "Algo está helado cuando tiene una temperatura muy baja, tan fría que puede convertirse en hielo o hacernos temblar de frío.",
+  "sinonimos": [
+   {
+    "texto": "Congelado",
+    "img": null
+   },
+   {
+    "texto": "Frío",
+    "img": null
+   },
+   {
+    "texto": "Gélido",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Caliente",
+    "img": null
+   },
+   {
+    "texto": "Templado",
+    "img": null
+   },
+   {
+    "texto": "Ardiente",
+    "img": null
+   }
+  ],
+  "frases": [
+   "En invierno, el charco del patio amanece helado y parece un espejo de hielo.",
+   "Se me quedaron las manos heladas después de jugar con la nieve.",
+   "Sacamos el agua del congelador y ya estaba completamente helada."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U9",
+  "palabra": "NEBLINOSO",
+  "tipo": "B",
+  "contexto": "Una mañana neblinosa, Elena salió de casa y apenas podía ver el final de la calle. Los coches encendían las luces y todo parecía envuelto en una nube gris. Su padre la acompañó de la mano hasta el colegio, caminando despacio porque la niebla era tan espesa que no se veían ni los árboles del parque.",
+  "img_contexto": "3EP_U9_NEBLINOSO_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "Los bosques de montaña amanecen neblinosos casi todos los días, porque las nubes bajan y envuelven los árboles como si fueran fantasmas.",
+    "img": "3EP_U9_NEBLINOSO_tr1.webp"
+   },
+   {
+    "texto": "Los barcos encienden una sirena en noches neblinosas para avisar a otros barcos, porque el capitán casi no puede ver lo que tiene delante.",
+    "img": "3EP_U9_NEBLINOSO_tr2.webp"
+   }
+  ],
+  "definicion": "Un lugar o el ambiente está neblinoso cuando hay mucha niebla en el aire y es difícil ver con claridad lo que tenemos alrededor.",
+  "sinonimos": [
+   {
+    "texto": "Brumoso",
+    "img": null
+   },
+   {
+    "texto": "Nublado",
+    "img": null
+   },
+   {
+    "texto": "Gris",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Despejado",
+    "img": null
+   },
+   {
+    "texto": "Claro",
+    "img": null
+   },
+   {
+    "texto": "Soleado",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El faro guía a los barcos en las noches neblinosas para que no choquen con las rocas.",
+   "No pudimos ver la montaña porque el día estaba muy neblinoso.",
+   "Cuando la carretera está neblinosa, los coches encienden las luces para ver mejor."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "COMENTAR",
+  "tipo": "B",
+  "contexto": "Cada viernes, la clase de Lucía ve una película después de comer. Al terminar, todos se sientan en corro y comentan lo que más les ha gustado: unos hablan de las aventuras, otros de los personajes graciosos, y entre risas recuerdan sus escenas favoritas.",
+  "img_contexto": "3EP_U10_COMENTAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En la televisión, el periodista deportivo comenta cada jugada del partido para que la gente en casa entienda lo que pasa en el campo.",
+    "img": "3EP_U10_COMENTAR_tr1.webp"
+   },
+   {
+    "texto": "En casa, durante la cena, la familia comenta cómo les ha ido el día y cuenta las cosas divertidas que les han pasado.",
+    "img": "3EP_U10_COMENTAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alguien comenta algo cuando habla sobre ello, da su opinión y explica lo que piensa a otras personas.",
+  "sinonimos": [
+   {
+    "texto": "Opinar",
+    "img": null
+   },
+   {
+    "texto": "Charlar",
+    "img": null
+   },
+   {
+    "texto": "Hablar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Ignorar",
+    "img": null
+   },
+   {
+    "texto": "Silenciar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los amigos comentan la película mientras vuelven a casa.",
+   "El profesor comenta las respuestas del examen con toda la clase.",
+   "Nos gusta comentar los partidos de fútbol los domingos."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "DIALOGAR",
+  "tipo": "B",
+  "contexto": "Cada tarde, Pablo y Marta juegan juntos en el parque. Un día, los dos quieren usar el mismo columpio y se enfadan. En vez de gritar, deciden dialogar: se sientan juntos, cada uno cuenta cómo se siente y escuchan por turnos. Al final, encuentran una solución justa y siguen jugando muy contentos.",
+  "img_contexto": "3EP_U10_DIALOGAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En casa, cuando papá y mamá no se ponen de acuerdo en algo, se sientan a dialogar para tomar juntos la mejor decisión.",
+    "img": "3EP_U10_DIALOGAR_tr1.webp"
+   },
+   {
+    "texto": "En clase, cuando dos compañeros no se ponen de acuerdo con un juego, dialogan para buscar una solución que guste a los dos.",
+    "img": "3EP_U10_DIALOGAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alguien dialoga cuando habla con otra persona para compartir ideas, contar cómo se siente y buscar juntos una solución, escuchando por turnos.",
+  "sinonimos": [
+   {
+    "texto": "Hablar",
+    "img": null
+   },
+   {
+    "texto": "Conversar",
+    "img": null
+   },
+   {
+    "texto": "Comunicarse",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Pelear",
+    "img": null
+   },
+   {
+    "texto": "Ignorar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "Los amigos dialogan para resolver sus problemas sin pelear.",
+   "Es importante dialogar en casa cuando hay un desacuerdo.",
+   "Antes de enfadarnos, podemos dialogar y escuchar al otro."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
+  "unidad": "U10",
+  "palabra": "PROCLAMAR",
+  "tipo": "B",
+  "contexto": "Cada año, en el colegio de Marcos se hace un concurso de dibujo. Este curso gana con un dibujo de dinosaurios. En la fiesta final, la directora sube al escenario delante de todos y proclama su nombre en voz alta. Marcos sonríe muy orgulloso mientras todos sus compañeros aplauden.",
+  "img_contexto": "3EP_U10_PROCLAMAR_ctx.webp",
+  "transferencias": [
+   {
+    "texto": "En un partido de fútbol, cuando termina la copa, el árbitro sube al centro del campo y proclama campeón al equipo ganador.",
+    "img": "3EP_U10_PROCLAMAR_tr1.webp"
+   },
+   {
+    "texto": "En los cuentos, el rey sube a su trono delante de todo el reino y proclama una nueva ley para todos sus habitantes.",
+    "img": "3EP_U10_PROCLAMAR_tr2.webp"
+   }
+  ],
+  "definicion": "Alguien proclama algo cuando lo anuncia en voz alta y delante de mucha gente, para que todos lo escuchen y lo sepan.",
+  "sinonimos": [
+   {
+    "texto": "Anunciar",
+    "img": null
+   },
+   {
+    "texto": "Declarar",
+    "img": null
+   },
+   {
+    "texto": "Comunicar",
+    "img": null
+   }
+  ],
+  "antonimos": [
+   {
+    "texto": "Callar",
+    "img": null
+   },
+   {
+    "texto": "Susurrar",
+    "img": null
+   },
+   {
+    "texto": "Ocultar",
+    "img": null
+   }
+  ],
+  "frases": [
+   "El árbitro proclamó campeón al mejor equipo del torneo.",
+   "El alcalde proclamó el inicio de las fiestas del pueblo.",
+   "En el cuento, el rey proclamó una nueva ley para todo el reino."
+  ],
+  "fonemas": [],
+  "silabas": []
+ },
+ {
+  "curso": "3EP",
+  "curso_nombre": "3º Primaria",
+  "etapa": "primaria",
   "unidad": "U11",
   "palabra": "ESPACIOSO",
   "tipo": "B",
