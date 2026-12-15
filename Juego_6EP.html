@@ -276,7 +276,7 @@ function pregunta(){
   const q = P.qs[P.i]; P.resp=false; pintaVidas();
   $('barraP').style.width = (P.i/P.qs.length*100)+'%';
   $('enun').textContent = q.enun; $('texto').innerHTML = q.html;
-  const qi=$('qImg'); if(q.tipo==='par'){ qi.style.display='none'; } else { qi.style.display=''; qi.src=IMG[q.w.img]; }
+  const qi=$('qImg'); if(q.tipo==='par'||q.tipo==='def'){ qi.style.display='none'; } else { qi.style.display=''; qi.src=IMG[q.w.img]; }
   $('fb').classList.remove('on'); $('sig').style.display='none';
   const o = $('ops'); o.innerHTML='';
   if(q.tipo==='par'){ pintaPares(q); return arrancaTiempo(40); }
