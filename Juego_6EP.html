@@ -613,7 +613,7 @@ function nuevaGlobos(){
   $('gEnun').innerHTML = q.enun+'  ·  '+G.ronda+'/'+G.total; $('gTexto').innerHTML = q.html;
   const im=$('gImg'); if(q.tipo==='def'){ im.style.display='none'; } else { im.style.display=''; im.src=IMG[q.w.img]; }
   const n=q.ops.length, orden=mezcla(q.ops.map((o,i)=>i));
-  const vy = Math.min(118, 60+5*G.ronda);
+  const vy = Math.min(72, 38+3.5*G.ronda);
   G.globos = q.ops.map((o,i)=>({t:o, ok:norm(o)===norm(q.ok), x:(i+.5)*W/n+(Math.random()-.5)*26, y:H+70+orden[i]*55+Math.random()*20,
      vy:vy*(.92+Math.random()*.18), ph:Math.random()*6, col:COLORES[(i+G.ronda)%COLORES.length], pop:0}));
   G.estado='juega'; G.t0=0; G.tt=0; G.msg=''; $('gMsg').textContent=''; pintaG();
@@ -648,7 +648,7 @@ function pinchaGlobo(e){
   if(!mejor) return;
   mejor.popped=true; mejor.pop=.28;
   if(mejor.ok){
-    const bono=Math.round(Math.max(0,1-G.t0/9)*10); G.racha++; const g=10+Math.min(G.racha,5)*2+bono; G.puntos+=g; sonOk();
+    const bono=Math.round(Math.max(0,1-G.t0/13)*10); G.racha++; const g=10+Math.min(G.racha,5)*2+bono; G.puntos+=g; sonOk();
     G.msg='¡Bien! +'+g+(bono>=7?'  ⚡ rápido':''); G.msgCol='var(--verde)'; G.estado='pausa'; pintaG(); ponSigGlobos(900);
   } else {
     G.vidas--; G.racha=0; sonMal(); G.flash=.35; G.msg='«'+cap(mejor.t)+'» no es'; G.msgCol='var(--rojo)'; pintaG();
