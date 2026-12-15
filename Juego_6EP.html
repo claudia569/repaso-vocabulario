@@ -61,6 +61,9 @@ position:relative;min-height:112px}
 .objG{display:inline-block;font-size:30px;line-height:1.2;background:#fff2c2;color:#7a4b00;border:3px solid var(--ambar);border-radius:12px;padding:2px 16px;margin:6px 0 2px;text-transform:none;letter-spacing:.02em;font-weight:800}
 #aCuenta{font-size:20px;font-weight:800;text-align:center;margin:8px 0 10px;color:#22262b}
 #aCuenta small{display:block;font-size:13px;font-weight:700;color:#6b7280;letter-spacing:0}
+.seccion{color:#fff;text-align:center;font-size:20px;letter-spacing:.12em;margin:26px 0 0;text-shadow:0 2px 0 rgba(0,0,0,.2)}
+.pildora.tit{text-align:center;line-height:1.15;padding:5px 14px}
+.pildora.tit small{display:block;font-size:12px;font-weight:700;opacity:.9}
 .hueco{display:inline-block;min-width:90px;border-bottom:4px solid var(--ambar);color:transparent;user-select:none}
 .ops{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:560px){.ops{grid-template-columns:1fr}.texto{font-size:18px}}
@@ -100,7 +103,8 @@ position:relative;min-height:112px}
   <div class="barra"><span class="pildora" id="totalEstrellas">★ 0 / 30</span> <span class="pildora" id="record">🏅 Récord: 0</span>
     <span><button class="btn sec" id="btnSonido" style="padding:6px 12px;font-size:15px">🔊</button></span></div>
   <div class="mapa" id="mapa"></div>
-  <div class="centro"><button class="btn" id="btnRapido">⚡ Modo rápido (todas las unidades)</button></div>
+  <div class="centro"><button class="btn" id="btnRapido">⚡ RETO (TODAS LAS UNIDADES)</button></div>
+  <h2 class="seccion">🎮 MINIJUEGOS</h2>
   <div class="fila"><button class="btn" id="btnBarra">🎯 Barra de precisión</button><button class="btn" id="btnAtrapa">🧺 Atrapa palabras</button><button class="btn" id="btnGlobos">🎈 Globos</button><button class="btn" id="btnCarrera">🏁 Carrera</button></div>
   <p class="pie">Se juega en cualquier navegador. Tu progreso se guarda en este ordenador. Versión de PRUEBA.</p>
 </section>
@@ -123,7 +127,7 @@ position:relative;min-height:112px}
 
 <section id="barra" class="pantalla">
   <div class="barra"><button class="btn sec" id="bSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora">🎯 Barra de precisión</span>
+    <span class="pildora tit">🎯 Barra de precisión<small>↔️ Antónimos</small></span>
     <span class="pildora"><span class="cor" id="bVidas"></span> &nbsp; ★ <span id="bPuntos">0</span></span></div>
   <div class="prog"><div id="bProg"></div></div>
   <div class="tarjeta">
@@ -138,7 +142,7 @@ position:relative;min-height:112px}
 
 <section id="atrapa" class="pantalla">
   <div class="barra"><button class="btn sec" id="aSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora">🧺 Atrapa palabras</span>
+    <span class="pildora tit">🧺 Atrapa palabras<small>🟰 Sinónimos y ↔️ antónimos</small></span>
     <span class="pildora"><span class="cor" id="aVidas"></span> &nbsp; ★ <span id="aPuntos">0</span></span></div>
   <div class="prog"><div id="aProg"></div></div>
   <div class="tarjeta">
@@ -152,7 +156,7 @@ position:relative;min-height:112px}
 
 <section id="globos" class="pantalla">
   <div class="barra"><button class="btn sec" id="gSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora">🎈 Globos</span>
+    <span class="pildora tit">🎈 Globos<small>📖 Definiciones</small></span>
     <span class="pildora"><span class="cor" id="gVidas"></span> &nbsp; ★ <span id="gPuntos">0</span></span></div>
   <div class="prog"><div id="gProg"></div></div>
   <div class="tarjeta">
@@ -166,7 +170,7 @@ position:relative;min-height:112px}
 
 <section id="carrera" class="pantalla">
   <div class="barra"><button class="btn sec" id="cSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora">🏁 Carrera</span>
+    <span class="pildora tit">🏁 Carrera<small>🟰 Sinónimos</small></span>
     <span class="pildora"><span class="cor" id="cVidas"></span> &nbsp; ★ <span id="cPuntos">0</span></span></div>
   <div class="tarjeta">
     <div class="carr"><span>🏎️ Tú</span><div class="trk"><div id="cTu"></div></div></div>
@@ -338,7 +342,7 @@ function pintaMapa(){
     b.onclick = () => empezar({modo:'u', u});
     m.appendChild(b);
   });
-  $('record').textContent = '🏅 Récord modo rápido: '+(prog.rec||0);
+  $('record').textContent = '🏅 Récord reto: '+(prog.rec||0);
   $('btnBarra').innerHTML = '🎯 Barra de precisión<small>↔️ Antónimos · Récord: '+(prog.recBarra||0)+'</small>';
   $('btnAtrapa').innerHTML = '🧺 Atrapa palabras<small>🟰 Sinónimos y ↔️ antónimos · Récord: '+(prog.recAtrapa||0)+'</small>';
   $('btnGlobos').innerHTML = '🎈 Globos<small>📖 Definiciones · Récord: '+(prog.recGlobos||0)+'</small>';
@@ -352,7 +356,7 @@ function mostrar(id){ document.querySelectorAll('.pantalla').forEach(s=>s.classL
 function empezar(cfg){
   reiniciar = () => empezar(cfg);
   P = {cfg, qs: cfg.modo==='u'?preguntasUnidad(cfg.u):preguntasRapido(), i:0, vidas:3, fallos:0, puntos:0, racha:0, resp:false, t:null};
-  $('titulo').textContent = cfg.modo==='u' ? 'Unidad '+cfg.u.replace('U','') : '⚡ Modo rápido';
+  $('titulo').textContent = cfg.modo==='u' ? 'Unidad '+cfg.u.replace('U','') : '⚡ RETO';
   $('cajaT').style.display = cfg.modo==='r' ? 'block':'none';
   mostrar('juego'); pregunta();
 }
