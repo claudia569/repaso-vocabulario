@@ -267,7 +267,7 @@ function qContexto(w,pool){
   const cand = w.frases.map(f=>marca(f,w)).filter(Boolean);
   if(!cand.length) return null;
   const o = opsSin(w,pool);
-  return {tipo:'ctx', enun:'En la frase, ¿qué significa la palabra marcada?', html:'«'+azar(cand,1)[0]+'»', ...o, w};
+  return {tipo:'ctx', enun:'¿Qué significa la palabra marcada?', html:'«'+azar(cand,1)[0]+'»', ...o, w};
 }
 function qSinonimo(w,pool){
   const o = opsSin(w,pool);
