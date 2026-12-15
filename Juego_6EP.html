@@ -36,6 +36,9 @@ position:relative;min-height:112px}
 .tarjeta{background:#fff;border-radius:20px;padding:22px;box-shadow:0 6px 0 rgba(0,0,0,.2)}
 .enun{font-size:15px;font-weight:800;color:var(--azul);text-transform:uppercase;letter-spacing:.05em;margin:0 0 10px}
 .texto{font-size:21px;line-height:1.45;margin:0 0 18px;font-weight:600}
+.qcab{display:flex;gap:18px;align-items:flex-start;margin-bottom:18px}.qcab .texto{flex:1;margin:0}
+#qImg{width:190px;height:auto;max-height:140px;object-fit:cover;border-radius:12px;flex:0 0 190px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+@media(max-width:560px){.qcab{flex-direction:column-reverse}#qImg{width:100%;flex:none;max-height:170px}}
 .hueco{display:inline-block;min-width:90px;border-bottom:4px solid var(--ambar);color:transparent;user-select:none}
 .ops{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:560px){.ops{grid-template-columns:1fr}.texto{font-size:18px}}
@@ -87,7 +90,7 @@ position:relative;min-height:112px}
   <div class="prog"><div id="barraP"></div></div>
   <div class="tarjeta">
     <p class="enun" id="enun"></p>
-    <p class="texto" id="texto"></p>
+    <div class="qcab"><p class="texto" id="texto"></p><img id="qImg" alt=""></div>
     <div class="ops" id="ops"></div>
     <div id="fb"><img id="fbImg" alt=""><div><div class="res" id="fbRes"></div><div class="pal" id="fbPal"></div>
       <p id="fbDef"></p><p id="fbFrase" style="font-style:italic;color:#4b5563"></p></div></div>
@@ -273,6 +276,7 @@ function pregunta(){
   const q = P.qs[P.i]; P.resp=false; pintaVidas();
   $('barraP').style.width = (P.i/P.qs.length*100)+'%';
   $('enun').textContent = q.enun; $('texto').innerHTML = q.html;
+  const qi=$('qImg'); if(q.tipo==='par'){ qi.style.display='none'; } else { qi.style.display=''; qi.src=IMG[q.w.img]; }
   $('fb').classList.remove('on'); $('sig').style.display='none';
   const o = $('ops'); o.innerHTML='';
   if(q.tipo==='par'){ pintaPares(q); return arrancaTiempo(40); }
