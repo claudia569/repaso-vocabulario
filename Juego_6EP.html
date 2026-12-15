@@ -283,7 +283,7 @@ function qAntonimo(w,pool){
 }
 function qIntruso(w,pool){
   const bien = azar(w.ant,1)[0];
-  return {tipo:'int', enun:'Busca el intruso', html:'Dos de estas palabras significan '+IG('algo parecido')+' a <b>'+esc(cap(w.palabra))+'</b>. ¿Cuál es la <b>intrusa</b> '+OP('la contraria')+'?',
+  return {tipo:'int', enun:'Busca la intrusa '+OP('la que NO es igual'), html:'¿Cuál de estas palabras <b>NO</b> significa '+IG('lo mismo')+' que <b>'+esc(cap(w.palabra))+'</b>?',
     ops:mezcla([bien,...azar(w.sin,2)]), ok:bien, w};
 }
 function qVF(w,pool){
