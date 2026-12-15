@@ -245,7 +245,7 @@ function marca(texto, w){   // pone en negrita la palabra tal como aparece en la
 }
 
 /* ---------- generar preguntas ---------- */
-function opcionesPalabra(w, pool, n=4){
+function opcionesPalabra(w, pool, n=3){
   const mismo = esVerbo(w);
   const otras = pool.filter(x=>x!==w && esVerbo(x)===mismo);
   const base = otras.length>=n-1 ? otras : pool.filter(x=>x!==w);
@@ -254,9 +254,9 @@ function opcionesPalabra(w, pool, n=4){
 function opsSin(w,pool){
   const bien = azar(w.sin,1)[0];
   const propios = new Set(w.sin.map(norm));
-  let mal = [...azar(w.ant,2)];
+  let mal = [...azar(w.ant,1)];
   const otros = pool.filter(x=>x!==w).flatMap(x=>x.sin).filter(s=>!propios.has(norm(s)) && !w.ant.map(norm).includes(norm(s)));
-  mal.push(...azar([...new Set(otros)],3-mal.length));
+  mal.push(...azar([...new Set(otros)],2-mal.length));
   return {ops:mezcla([bien,...mal]), ok:bien};
 }
 function qDefinicion(w,pool){
@@ -276,15 +276,15 @@ function qSinonimo(w,pool){
 function qAntonimo(w,pool){
   const bien = azar(w.ant,1)[0];
   const propios = new Set(w.ant.map(norm));
-  let mal = [...azar(w.sin,2)];
+  let mal = [...azar(w.sin,1)];
   const otros = pool.filter(x=>x!==w).flatMap(x=>x.ant).filter(s=>!propios.has(norm(s)) && !w.sin.map(norm).includes(norm(s)));
-  mal.push(...azar([...new Set(otros)],3-mal.length));
+  mal.push(...azar([...new Set(otros)],2-mal.length));
   return {tipo:'ant', enun:'Busca el antónimo '+OP('lo contrario'), html:'¿Qué palabra significa '+OP('lo contrario')+' de <b>'+esc(cap(w.palabra))+'</b>?', ops:mezcla([bien,...mal]), ok:bien, w};
 }
 function qIntruso(w,pool){
   const bien = azar(w.ant,1)[0];
-  return {tipo:'int', enun:'Busca el intruso', html:'Tres de estas palabras significan '+IG('algo parecido')+' a <b>'+esc(cap(w.palabra))+'</b>. ¿Cuál es la <b>intrusa</b> '+OP('la contraria')+'?',
-    ops:mezcla([bien,...w.sin]), ok:bien, w};
+  return {tipo:'int', enun:'Busca el intruso', html:'Dos de estas palabras significan '+IG('algo parecido')+' a <b>'+esc(cap(w.palabra))+'</b>. ¿Cuál es la <b>intrusa</b> '+OP('la contraria')+'?',
+    ops:mezcla([bien,...azar(w.sin,2)]), ok:bien, w};
 }
 function qVF(w,pool){
   const verdad = Math.random()<.5, usaSin = Math.random()<.5;
@@ -543,7 +543,7 @@ function nuevaAtrapa(){
   const prohib = new Set([...w.sin,...w.ant].map(norm));
   const extra = [...new Set(DATOS.filter(x=>x!==w).flatMap(x=>[...x.sin,...x.ant]).filter(s=>!prohib.has(norm(s))))];
   A.cola = mezcla([...buenas.map(t=>({t,ok:true})), ...malas.map(t=>({t,ok:false})), ...azar(extra,2).map(t=>({t,ok:false}))]);
-  A.items=[]; A.spawn=1; A.vel = 95+22*A.ronda; A.estado='jugando'; A.t=0;
+  A.items=[]; A.spawn=1; A.vel = 58+13*A.ronda; A.estado='jugando'; A.t=0;
   $('aEnun').innerHTML = 'Atrapa los '+(A.tipo==='sin'?IG('SINÓNIMOS'):OP('ANTÓNIMOS'))+' de <b>'+esc(cap(w.palabra).toUpperCase())+'</b> &nbsp;·&nbsp; palabra '+A.ronda+'/'+A.total;
   pintaA(); A.raf = requestAnimationFrame(cuadroAtrapa);
 }
@@ -557,7 +557,7 @@ function cuadroAtrapa(ts){
     if(A.cola.length && A.spawn<=0){
       const it = A.cola.shift(); cx.font='700 23px "Segoe UI",system-ui,sans-serif';
       it.w = cx.measureText(cap(it.t)).width+26; let mejor=-1; for(let k=0;k<8;k++){ const x=it.w/2+8+Math.random()*(W-it.w-16); const d=Math.min(999,...A.items.filter(o=>o.y<190).map(o=>Math.abs(o.x-x))); if(d>mejor){ mejor=d; it.x=x; } } it.y=-20; it.vy=A.vel*(.9+Math.random()*.25);
-      A.items.push(it); A.spawn = Math.max(.85, 1.5-.09*A.ronda);
+      A.items.push(it); A.spawn = Math.max(1.05, 1.75-.08*A.ronda);
     }
     for(const it of A.items){ it.y += it.vy*dt; }
     A.items = A.items.filter(it=>{
@@ -679,7 +679,7 @@ const cc = $('cc'), ccx = cc.getContext('2d');
 const PY = H-86, TIPOS_C = [qDefinicion,qSinonimo,qAntonimo,qIntruso,qContexto];
 function empezarCarrera(){
   paraMinis(); reiniciar = empezarCarrera;
-  C = {ronda:0,total:10,vidas:3,puntos:0,racha:0,lane:1,px:0,n:4,gate:null,estado:'fin',q:null,raf:0,to:0,t:0,rival:0,franja:0,msg:'',msgCol:'',acelTecla:false,acelBtn:false,tq:0,tNormal:5};
+  C = {ronda:0,total:10,vidas:3,puntos:0,racha:0,lane:1,px:0,n:3,gate:null,estado:'fin',q:null,raf:0,to:0,t:0,rival:0,franja:0,msg:'',msgCol:'',acelTecla:false,acelBtn:false,tq:0,tNormal:5};
   C.px = (C.lane+.5)*W/C.n; mostrar('carrera'); nuevaCarrera();
 }
 function pintaC(){
@@ -687,7 +687,7 @@ function pintaC(){
   $('cTu').style.width=((C.ronda-(C.estado==='resp'?0:1))/C.total*100)+'%'; $('cRi').style.width=Math.min(100,C.rival*100)+'%';
 }
 function nuevaCarrera(){
-  C.ronda++; let q; do { q = TIPOS_C[Math.floor(Math.random()*TIPOS_C.length)](azar(DATOS,1)[0], DATOS); } while(!q || q.ops.length!==4);
+  C.ronda++; let q; do { q = TIPOS_C[Math.floor(Math.random()*TIPOS_C.length)](azar(DATOS,1)[0], DATOS); } while(!q || q.ops.length!==3);
   C.q=q; $('cEnun').innerHTML=q.enun+'  ·  '+C.ronda+'/'+C.total; $('cTexto').innerHTML=q.html;
   const im=$('cImg'); if(q.tipo==='def'){ im.style.display='none'; } else { im.style.display=''; im.src=IMG[q.w.img]; }
   C.gate={y:-70, res:null}; C.estado='lee'; C.tq=0; C.tNormal=1.5+(PY+40)/Math.min(88,46+4*C.ronda); C.msg=''; $('cMsg').textContent=''; pintaC();
