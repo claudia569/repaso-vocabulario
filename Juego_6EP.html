@@ -59,6 +59,8 @@ position:relative;min-height:112px}
 #fbSA{font-size:14.5px;line-height:1.7;margin:6px 0 0}
 .obj{background:#fff2c2;color:#7a4b00;border-radius:6px;padding:0 6px;font-weight:800}
 .objG{display:inline-block;font-size:30px;line-height:1.2;background:#fff2c2;color:#7a4b00;border:3px solid var(--ambar);border-radius:12px;padding:2px 16px;margin:6px 0 2px;text-transform:none;letter-spacing:.02em;font-weight:800}
+#aCuenta{font-size:20px;font-weight:800;text-align:center;margin:8px 0 10px;color:#22262b}
+#aCuenta small{display:block;font-size:13px;font-weight:700;color:#6b7280;letter-spacing:0}
 .hueco{display:inline-block;min-width:90px;border-bottom:4px solid var(--ambar);color:transparent;user-select:none}
 .ops{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:560px){.ops{grid-template-columns:1fr}.texto{font-size:18px}}
@@ -141,6 +143,7 @@ position:relative;min-height:112px}
   <div class="prog"><div id="aProg"></div></div>
   <div class="tarjeta">
     <p class="enun" id="aEnun" style="font-size:18px"></p>
+    <p id="aCuenta"></p>
     <canvas id="cv" width="480" height="440"></canvas>
     <p id="aMsg"></p>
     <p style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Mueve la cesta con el ratón, el dedo o las flechas ← →. Atrapa solo las palabras que piden; si cae una equivocada, pierdes una vida.</p>
@@ -539,6 +542,10 @@ function empezarAtrapa(){
   A = {ronda:0, total:6, vidas:3, puntos:0, racha:0, cx:W/2, items:[], cola:[], spawn:1, estado:'jugando', raf:0, to:0, t:0, msg:'', msgT:0, flash:0};
   mostrar('atrapa'); nuevaAtrapa();
 }
+function pintaCuenta(){
+  const c=A.buenas.filter(x=>x==='c').length, f=A.buenas.filter(x=>x==='f').length, n=A.buenas.length;
+  $('aCuenta').innerHTML = 'Por atrapar: '+A.buenas.map(x=>x==='c'?'✅':x==='f'?'❌':'⬜').join(' ')+'<small>'+c+' de '+n+' atrapadas'+(f?' · '+f+' escapada'+(f>1?'s':''):'')+'</small>';
+}
 function pintaA(){ $('aVidas').textContent=vidasTxt(A.vidas); $('aPuntos').textContent=A.puntos; $('aProg').style.width=((A.ronda-1)/A.total*100)+'%'; }
 function nuevaAtrapa(){
   A.ronda++; const w = azar(DATOS,1)[0]; A.w=w; A.tipo = Math.random()<.5?'sin':'ant';
@@ -546,9 +553,10 @@ function nuevaAtrapa(){
   const prohib = new Set([...w.sin,...w.ant].map(norm));
   const extra = [...new Set(DATOS.filter(x=>x!==w).flatMap(x=>[...x.sin,...x.ant]).filter(s=>!prohib.has(norm(s))))];
   A.cola = mezcla([...buenas.map(t=>({t,ok:true})), ...malas.map(t=>({t,ok:false})), ...azar(extra,2).map(t=>({t,ok:false}))]);
+  A.buenas = A.cola.filter(i=>i.ok).map(()=>'p');
   A.items=[]; A.spawn=1; A.vel = 58+13*A.ronda; A.estado='jugando'; A.t=0;
   $('aEnun').innerHTML = 'Atrapa los '+(A.tipo==='sin'?IG('SINÓNIMOS'):OP('ANTÓNIMOS'))+' de &nbsp;<span style="font-size:13px;color:#6b7280;text-transform:none">(palabra '+A.ronda+'/'+A.total+')</span><br><span class="objG">'+esc(cap(w.palabra))+'</span>';
-  pintaA(); A.raf = requestAnimationFrame(cuadroAtrapa);
+  pintaA(); pintaCuenta(); A.raf = requestAnimationFrame(cuadroAtrapa);
 }
 function cuadroAtrapa(ts){
   if(!A || A.estado==='fin') return;
@@ -566,11 +574,11 @@ function cuadroAtrapa(ts){
     A.items = A.items.filter(it=>{
       const cogida = it.y+19>=SUELO && it.y-19<=SUELO+34 && Math.abs(it.x-A.cx) < (it.w/2*.55+28);
       if(cogida){
-        if(it.ok){ A.racha++; A.puntos += 10+Math.min(A.racha,5)*2; sonOk(); A.msg='¡Bien! '+cap(it.t); A.msgT=.7; }
+        if(it.ok){ A.buenas[A.buenas.indexOf('p')]='c'; pintaCuenta(); A.racha++; A.puntos += 10+Math.min(A.racha,5)*2; sonOk(); A.msg='¡Bien! '+cap(it.t); A.msgT=.7; }
         else { A.vidas--; A.racha=0; sonMal(); A.flash=.4; A.msg = (A.tipo==='sin' ? A.w.ant : A.w.sin).map(norm).includes(norm(it.t)) ? '¡Ojo! «'+cap(it.t)+'» es un '+(A.tipo==='sin'?'antónimo':'sinónimo')+', al revés' : '«'+cap(it.t)+'» no tiene que ver con '+cap(A.w.palabra); A.msgT=1.8; }
         pintaA(); return false;
       }
-      if(it.y>H+30){ if(it.ok){ A.racha=0; A.msg='Se te escapó «'+cap(it.t)+'»'; A.msgT=1.2; } return false; }
+      if(it.y>H+30){ if(it.ok){ A.buenas[A.buenas.indexOf('p')]='f'; pintaCuenta(); A.racha=0; A.msg='Se te escapó «'+cap(it.t)+'»'; A.msgT=1.2; } return false; }
       return true;
     });
     if(A.vidas<=0){ A.estado='fin'; dibujaA(); return finMini('🧺 Atrapa palabras', A.puntos, 'recAtrapa', false); }
