@@ -287,11 +287,6 @@ function qAntonimo(w,pool){
   mal.push(...azar([...new Set(otros)],2-mal.length));
   return {tipo:'ant', enun:'Busca el antónimo '+OP('lo contrario'), html:'¿Qué palabra significa '+OP('lo contrario')+' de <b class="obj">'+esc(cap(w.palabra))+'</b>?', ops:mezcla([bien,...mal]), ok:bien, w};
 }
-function qIntruso(w,pool){
-  const bien = azar(w.ant,1)[0];
-  return {tipo:'int', enun:'Busca la intrusa '+OP('la que NO es igual'), html:'¿Cuál de estas palabras <b>NO</b> significa '+IG('lo mismo')+' que <b class="obj">'+esc(cap(w.palabra))+'</b>?',
-    ops:mezcla([bien,...azar(w.sin,2)]), ok:bien, w};
-}
 function qVF(w,pool){
   const verdad = Math.random()<.5, usaSin = Math.random()<.5;
   const otros = pool.filter(x=>x!==w);
@@ -309,7 +304,7 @@ function qPares(ws){
   }
   return {tipo:'par', enun:'Une cada palabra con su sinónimo '+IG('lo mismo'), html:'Pulsa una palabra y después su sinónimo.', pares, w:ws[0]};
 }
-const TIPOS = [qDefinicion,qContexto,qSinonimo,qAntonimo,qIntruso,qVF];
+const TIPOS = [qDefinicion,qContexto,qSinonimo,qAntonimo,qVF];
 function qAzar(w,pool){
   for(const fn of mezcla(TIPOS)){ const q=fn(w,pool); if(q) return q; }
 }
@@ -317,7 +312,7 @@ function preguntasUnidad(u){
   const ws = DATOS.filter(w=>w.u===u), qs=[];
   ws.forEach(w=>{
     qs.push(qDefinicion(w,DATOS));
-    for(const fn of mezcla([qContexto,qIntruso,qVF,qSinonimo,qAntonimo])){ const q=fn(w,DATOS); if(q){ qs.push(q); break; } }
+    for(const fn of mezcla([qContexto,qVF,qSinonimo,qAntonimo])){ const q=fn(w,DATOS); if(q){ qs.push(q); break; } }
   });
   const par = qPares(ws); if(par) qs.push(par);
   azar(ws,2-(par?1:0)).forEach(w=>qs.push(qAzar(w,DATOS)));
@@ -344,10 +339,10 @@ function pintaMapa(){
     m.appendChild(b);
   });
   $('record').textContent = '🏅 Récord modo rápido: '+(prog.rec||0);
-  $('btnBarra').innerHTML = '🎯 Barra de precisión<small>Récord: '+(prog.recBarra||0)+'</small>';
-  $('btnAtrapa').innerHTML = '🧺 Atrapa palabras<small>Récord: '+(prog.recAtrapa||0)+'</small>';
-  $('btnGlobos').innerHTML = '🎈 Globos<small>Récord: '+(prog.recGlobos||0)+'</small>';
-  $('btnCarrera').innerHTML = '🏁 Carrera<small>Récord: '+(prog.recCarrera||0)+'</small>';
+  $('btnBarra').innerHTML = '🎯 Barra de precisión<small>↔️ Antónimos · Récord: '+(prog.recBarra||0)+'</small>';
+  $('btnAtrapa').innerHTML = '🧺 Atrapa palabras<small>🟰 Sinónimos y ↔️ antónimos · Récord: '+(prog.recAtrapa||0)+'</small>';
+  $('btnGlobos').innerHTML = '🎈 Globos<small>📖 Definiciones · Récord: '+(prog.recGlobos||0)+'</small>';
+  $('btnCarrera').innerHTML = '🏁 Carrera<small>🟰 Sinónimos · Récord: '+(prog.recCarrera||0)+'</small>';
   $('totalEstrellas').textContent = '★ '+total+' / '+(unidades.length*3);
 }
 
@@ -482,7 +477,7 @@ function empezarBarra(){
 function pintaB(){ $('bVidas').textContent=vidasTxt(B.vidas); $('bPuntos').textContent=B.puntos; $('bProg').style.width=((B.ronda-(B.estado==='corre'?1:0))/B.total*100)+'%'; }
 function nuevaBarra(){
   B.ronda++;
-  let q; do { q = qAzar(azar(DATOS,1)[0], DATOS); } while(q.tipo==='vf'); B.q = q;   // vf solo tiene 2 zonas: sería suerte
+  const q = qAntonimo(azar(DATOS,1)[0], DATOS); B.q = q;   // la Barra: solo antónimos
   $('bEnun').innerHTML = q.enun+'  ·  '+B.ronda+'/'+B.total;
   $('bTexto').innerHTML = q.html;
   const im=$('bImg'); if(q.tipo==='def'){ im.style.display='none'; } else { im.style.display=''; im.src=IMG[q.w.img]; }
@@ -611,7 +606,7 @@ $('aSalir').onclick = () => { paraMinis(); pintaMapa(); mostrar('menu'); };
 /* ---------- 3. Globos ---------- */
 const cg = $('cg'), gx = cg.getContext('2d');
 const COLORES = ['#e8112d','#1268b3','#00a94f','#f5a800','#8e44ad','#e67e22'];
-const TIPOS_G = [qDefinicion,qSinonimo,qAntonimo,qIntruso];
+const TIPOS_G = [qDefinicion];   // Globos: solo definiciones
 function empezarGlobos(){
   paraMinis(); reiniciar = empezarGlobos;
   G = {ronda:0,total:10,vidas:3,puntos:0,racha:0,globos:[],estado:'fin',q:null,raf:0,to:0,t:0,tt:0,t0:0,msg:'',flash:0};
@@ -687,7 +682,7 @@ $('gSalir').onclick = () => { paraMinis(); pintaMapa(); mostrar('menu'); };
 
 /* ---------- 4. Carrera ---------- */
 const cc = $('cc'), ccx = cc.getContext('2d');
-const PY = H-86, TIPOS_C = [qDefinicion,qSinonimo,qAntonimo,qIntruso,qContexto];
+const PY = H-86, TIPOS_C = [qSinonimo];   // Carrera: solo sinónimos
 function empezarCarrera(){
   paraMinis(); reiniciar = empezarCarrera;
   C = {ronda:0,total:10,vidas:3,puntos:0,racha:0,lane:1,px:0,n:3,gate:null,estado:'fin',q:null,raf:0,to:0,t:0,rival:0,franja:0,msg:'',msgCol:'',acelTecla:false,acelBtn:false,tq:0,tNormal:5};
