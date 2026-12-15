@@ -75,7 +75,7 @@ position:relative;min-height:112px}
 <section id="menu" class="pantalla on">
   <h1>🚀 Misión Vocabulario</h1>
   <p class="sub">6.º de Primaria · 1.er trimestre · 10 unidades, 30 palabras</p>
-  <div class="barra"><span class="pildora" id="totalEstrellas">★ 0 / 30</span>
+  <div class="barra"><span class="pildora" id="totalEstrellas">★ 0 / 30</span> <span class="pildora" id="record">🏅 Récord: 0</span>
     <span><button class="btn sec" id="btnSonido" style="padding:6px 12px;font-size:15px">🔊</button></span></div>
   <div class="mapa" id="mapa"></div>
   <div class="centro"><button class="btn" id="btnRapido">⚡ Modo rápido (todas las unidades)</button></div>
@@ -259,6 +259,7 @@ function pintaMapa(){
     b.onclick = () => empezar({modo:'u', u});
     m.appendChild(b);
   });
+  $('record').textContent = '🏅 Récord modo rápido: '+(prog.rec||0);
   $('totalEstrellas').textContent = '★ '+total+' / '+(unidades.length*3);
 }
 
@@ -284,11 +285,12 @@ function pregunta(){
     b.onclick=()=>responde(b,t); o.appendChild(b); });
   arrancaTiempo(20);
 }
+const bonusRapidez = () => P.cfg.modo==='r' ? Math.round(Math.max(0,1-(Date.now()-P.t0)/(P.lim*1000))*10) : 0;
 function arrancaTiempo(s){
   if(P.cfg.modo!=='r') return;
   const barra=$('barraT'); barra.style.transition='none'; barra.style.transform='scaleX(1)'; barra.offsetWidth;
   barra.style.transition='transform '+s+'s linear'; barra.style.transform='scaleX(0)';
-  clearTimeout(P.t); P.t=setTimeout(()=>{ const q=P.qs[P.i]; q.tipo==='par' ? finPares(false) : responde(null,null); }, s*1000);
+  P.t0=Date.now(); P.lim=s; clearTimeout(P.t); P.t=setTimeout(()=>{ const q=P.qs[P.i]; q.tipo==='par' ? finPares(false) : responde(null,null); }, s*1000);
 }
 function botonSig(){
   const s=$('sig'); s.style.display='inline-block';
@@ -311,9 +313,10 @@ function pintaPares(q){
 }
 function finPares(bien){
   if(P.resp) return; P.resp=true; clearTimeout(P.t);
+  const bono = bien ? bonusRapidez() : 0; P.puntos += bono; pintaVidas();
   if(!bien && P.vidas>0){ P.vidas--; P.fallos++; pintaVidas(); }
   document.querySelectorAll('#ops .op').forEach(b=>b.disabled=true);
-  $('fbRes').textContent = bien ? '¡Muy bien, todo emparejado!' : 'Casi… repasa estas parejas:';
+  $('fbRes').textContent = bien ? '¡Muy bien, todo emparejado!'+(P.cfg.modo==='r'?'  ⚡ +'+bono+' por rapidez':'') : 'Casi… repasa estas parejas:';
   $('fbRes').style.color = bien ? 'var(--verde)' : 'var(--rojo)';
   $('fbPal').textContent = ''; $('fbImg').style.display='none';
   const q=P.qs[P.i]; $('fbDef').textContent = q.pares.map(p=>cap(p.w.palabra)+' = '+cap(p.sin)).join('   ·   '); $('fbFrase').textContent='';
@@ -324,11 +327,12 @@ function responde(btn,t){
   const q = P.qs[P.i]; const bien = t!==null && norm(t)===norm(q.ok);
   if(P.cfg.modo==='r'){ const b=$('barraT'); b.style.transition='none'; }
   document.querySelectorAll('#ops .op').forEach(b=>{ b.disabled=true; if(norm(b.textContent)===norm(q.ok)) b.classList.add('ok'); });
-  if(bien){ P.racha++; P.puntos += 10 + Math.min(P.racha,5)*2; sonOk(); }
+  let bono=0;
+  if(bien){ P.racha++; bono=bonusRapidez(); P.puntos += 10 + Math.min(P.racha,5)*2 + bono; sonOk(); }
   else { if(btn) btn.classList.add('mal'); P.racha=0; P.vidas--; P.fallos++; sonMal(); }
   pintaVidas();
   const w=q.w;
-  $('fbRes').textContent = bien ? '¡Muy bien!' : (t===null?'¡Se acabó el tiempo!':'Casi…');
+  $('fbRes').textContent = bien ? '¡Muy bien!'+(P.cfg.modo==='r'?'  ⚡ +'+bono+' por rapidez':'') : (t===null?'¡Se acabó el tiempo!':'Casi…');
   $('fbRes').style.color = bien ? 'var(--verde)' : 'var(--rojo)';
   $('fbPal').textContent = cap(w.palabra);
   $('fbDef').textContent = w.def;
@@ -350,6 +354,9 @@ function final(){
   $('finTxt').textContent = gano
     ? (P.cfg.modo==='u' ? 'Has acabado la unidad con '+P.fallos+' fallo'+(P.fallos===1?'':'s')+'. Puntos: '+P.puntos+'.' : 'Has aguantado las 15 palabras. Puntos: '+P.puntos+'.')
     : 'Te has quedado sin vidas. Repasa y vuelve a intentarlo. Puntos: '+P.puntos+'.';
+  let recTxt='';
+  if(P.cfg.modo==='r'){ if(P.puntos>(prog.rec||0)){ prog.rec=P.puntos; guardar(); recTxt=' 🏅 ¡Nuevo récord!'; } else recTxt=' Tu récord: '+(prog.rec||0)+'.'; }
+  $('finTxt').textContent += recTxt;
   $('finEst').textContent = P.cfg.modo==='u' && gano ? '★'.repeat(est)+'☆'.repeat(3-est) : '';
   mostrar('fin');
 }
