@@ -763,10 +763,6 @@ def generar_indice(resumen):
                 f'<span class="etapa pendiente">'
                 f'<span><strong>{etapa}</strong><small>{cursos}</small></span>'
                 f'<span class="n">en preparación</span></span>')
-    filas.append('<a class="etapa" href="Juego_5EP.html"><span><strong>🎮 Juego · 5º Primaria</strong><small>Misión Vocabulario: 1.er trimestre (U1–U10)</small></span><span class="n">30 palabras</span></a>')
-    filas.append('<a class="etapa" href="Juego_6EP.html"><span><strong>🎮 Juego · 6º Primaria</strong><small>Misión Vocabulario: 1.er trimestre (U1–U10)</small></span><span class="n">30 palabras</span></a>')
-    filas.append('<a class="etapa" href="Juego_1ESO.html"><span><strong>🎮 Juego · 1º ESO</strong><small>Misión Vocabulario: 1.er trimestre (U1–U9)</small></span><span class="n">27 palabras</span></a>')
-    filas.append('<a class="etapa" href="Juego_1CFGB.html"><span><strong>🎮 Juego · 1º CFGB</strong><small>Misión Vocabulario: 1.er trimestre (U1–U10)</small></span><span class="n">30 palabras</span></a>')
     html = f"""<!DOCTYPE html>
 <html lang="es">
 <head>
