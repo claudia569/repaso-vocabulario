@@ -16,9 +16,9 @@ JUEGOS = [  # (archivo, titulo, detalle, palabras)
  ('Juego_1ESO.html', '1º ESO',      'Misión Vocabulario · 1.er trimestre (U1–U9)', 27),
  ('Juego_2ESO.html', '2º ESO',      'Misión Vocabulario · 1.er trimestre (U1–U10)', 30),
  ('Juego_1CFGB.html','1º CFGB',     'Misión Vocabulario · 1.er trimestre (U1–U10)', 30),
+ ('Juego_2CFGB.html','2º CFGB',     'Misión Vocabulario · 1.er trimestre (U1–U10)', 30),
 ]
 filas = ''.join(f'<a class="etapa" href="{f}"><span><strong>🎮 {t}</strong><small>{d}</small></span><span class="n">{n} palabras</span></a>' for f,t,d,n in JUEGOS)
-filas += '<span class="etapa pendiente"><span><strong>Más cursos</strong><small>2º CFGB</small></span><span class="n">en preparación</span></span>'
 html = f"""<!DOCTYPE html>
 <html lang="es">
 <head>
