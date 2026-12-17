@@ -93,22 +93,54 @@ position:relative;min-height:112px}
 .centro{text-align:center}
 .cor{color:#e8112d;letter-spacing:3px}
 .pie{color:#cfe6fa;text-align:center;font-size:12.5px;margin-top:18px}
+.vozfila{display:none;margin:-4px 0 10px}
+.escucha{background:#fff;border:3px solid var(--cian);border-radius:999px;font-size:16px;font-weight:800;padding:4px 14px;color:var(--azul)}
+.alt{float:right;font-size:17px;background:#fff;border-radius:999px;padding:0 7px;border:1px solid var(--borde);margin-left:8px;cursor:pointer}
+/* ===== tema oscuro (ESO / CFGB) ===== */
+body.osc{background:radial-gradient(ellipse at 20% 0%,#2b1366 0,#0a0d2a 55%,#03040e 100%);--texto:#e8ecff;--gris:#18204d;--borde:#33407a;--azul:#7be8ff;--cian:#00e5ff;--ambar:#ffd23f;--verde:#19f08a;--rojo:#ff4b6e}
+.osc h1{text-shadow:0 0 18px #00e5ff,0 2px 0 #000}
+.osc .sub,.osc .pie{color:#9fb0ee}
+.osc .btn{background:linear-gradient(#ff3fa4,#c0127a);color:#fff;box-shadow:0 4px 0 #7a0a4d,0 0 16px #ff2d9566}
+.osc .btn:active{box-shadow:0 1px 0 #7a0a4d}
+.osc .btn.sec,.osc .btn.repaso{background:#151c45;color:#9ff1ff;box-shadow:0 4px 0 #080c26,inset 0 0 0 1px #2c3a85}
+.osc .pildora{background:rgba(120,140,255,.16)}
+.osc .tarjeta{background:#10173a;box-shadow:0 6px 0 rgba(0,0,0,.5),0 0 0 1px #2c3a85}
+.osc .enun{color:#7be8ff}
+.osc .nodo{background:#121a42;color:#e8ecff;box-shadow:0 4px 0 rgba(0,0,0,.5),0 0 0 1px #2c3a85}
+.osc .nodo:disabled{background:#0b1030;color:#4a5588}.osc .nodo:disabled .n{color:#4a5588}
+.osc .nodo .ps{color:#aab4e8}.osc .nodo .st i{color:#2b3566}
+.osc .op{background:#18204d;border-color:#33407a;color:#e8ecff}
+.osc .op:hover:not(:disabled){border-color:#00e5ff;background:#1d2a66}
+.osc .op.ok{background:#0b4d36;border-color:#19f08a}.osc .op.mal{background:#5a1230;border-color:#ff4b6e}
+.osc .op.sel{border-color:#ff2d95;background:#3a1550}
+.osc .alt,.osc .escucha{background:#151c45;color:#9ff1ff;border-color:#2c3a85}
+.osc .zonas{border-color:#33407a}.osc .zona{background:#18204d;color:#e8ecff}.osc .zona:nth-child(even){background:#111845}
+.osc .zona.ok{background:#0b4d36}.osc .zona.mal{background:#5a1230}
+.osc .marcador{background:#ff2d95;box-shadow:0 0 0 2px #fff,0 0 14px #ff2d95}
+.osc #fb{background:#0b1130;border-color:#33407a}.osc #fbFrase{color:#aab4e8!important}.osc #fb .pal{color:#7be8ff}
+.osc .obj,.osc .marca{background:#4a1a66;color:#ffe0f7}
+.osc .objG{background:#2a1050;color:#fff;border-color:#ff2d95;box-shadow:0 0 14px #ff2d9588}
+.osc .chip.igual{background:#0b4d36;color:#a8ffd6;border-color:#19f08a}.osc .chip.opuesto{background:#5a1230;color:#ffc2d0;border-color:#ff4b6e}
+.osc .trk{background:#1a2350}.osc .carr,.osc #aCuenta{color:#e8ecff}.osc #aCuenta small{color:#8d99d6}
+.osc .tarjeta p[style*="6b7280"]{color:#8d99d6!important}
+.osc #cv,.osc #cg,.osc #cc{background:#070b1f;box-shadow:0 0 0 2px #2c3a85,0 0 22px #3b4cff55}
+.osc .tiempo,.osc .prog{background:rgba(120,140,255,.2)}
 </style>
 </head>
 <body>
 <div id="app">
 
 <section id="menu" class="pantalla on">
-  <h1>🚀 Misión Vocabulario</h1>
+  <h1 id="h1">🚀 Misión Vocabulario</h1>
   <p class="sub">2.º de CFGB · 1.er trimestre · 10 unidades, 30 palabras</p>
   <div class="barra"><span class="pildora" id="totalEstrellas">★ 0</span> <span class="pildora" id="record">🏅 Récord: 0</span>
-    <span><button class="btn sec" id="btnSonido" style="padding:6px 12px;font-size:15px">🔊</button></span></div>
+    <span><button class="btn sec" id="btnVoz" style="display:none;padding:6px 12px;font-size:15px">🔊 Voz: sí</button> <button class="btn sec" id="btnSonido" style="padding:6px 12px;font-size:15px">🔊</button></span></div>
   <div class="mapa" id="mapa"></div>
   <div class="centro"><button class="btn" id="btnRapido">⚡ RETO (TODAS LAS UNIDADES)</button></div>
-  <h2 class="seccion">🎮 MINIJUEGOS</h2>
+  <h2 class="seccion" id="hMini">🎮 MINIJUEGOS</h2>
   <div class="fila"><button class="btn" id="btnBarra">🎯 Barra de precisión</button><button class="btn" id="btnAtrapa">🧺 Atrapa palabras</button><button class="btn" id="btnGlobos">🎈 Globos</button><button class="btn" id="btnCarrera">🏁 Carrera</button></div>
   <div class="centro" style="margin-top:22px"><a class="btn repaso" href="https://sites.google.com/santiagoapostolcabanyal.es/vocabulario/repaso" target="_top">📚 Ir al repaso de vocabulario</a></div>
-  <p class="pie">Se juega en cualquier navegador. Tu progreso se guarda en este ordenador. Versión de PRUEBA.</p>
+  <p class="pie">Se juega en cualquier navegador. Tu progreso se guarda en este ordenador.</p>
 </section>
 
 <section id="juego" class="pantalla">
@@ -119,6 +151,7 @@ position:relative;min-height:112px}
   <div class="prog"><div id="barraP"></div></div>
   <div class="tarjeta">
     <p class="enun" id="enun"></p>
+    <div class="vozfila"><button class="escucha" id="qVoz">🔊 Escuchar</button></div>
     <div class="qcab"><p class="texto" id="texto"></p><img id="qImg" alt=""></div>
     <div class="ops" id="ops"></div>
     <div id="fb"><img id="fbImg" alt=""><div><div class="res" id="fbRes"></div><div class="pal" id="fbPal"></div>
@@ -129,55 +162,59 @@ position:relative;min-height:112px}
 
 <section id="barra" class="pantalla">
   <div class="barra"><button class="btn sec" id="bSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora tit">🎯 Barra de precisión<small>↔️ Antónimos</small></span>
+    <span class="pildora tit" id="tBarra"></span>
     <span class="pildora"><span class="cor" id="bVidas"></span> &nbsp; ★ <span id="bPuntos">0</span></span></div>
   <div class="prog"><div id="bProg"></div></div>
   <div class="tarjeta">
     <p class="enun" id="bEnun"></p>
+    <div class="vozfila"><button class="escucha" id="bVoz">🔊 Escuchar</button></div>
     <div class="qcab"><p class="texto" id="bTexto"></p><img id="bImg" alt=""></div>
     <div class="zonas" id="bZonas"><div class="marcador" id="bMarca"></div></div>
     <button class="btn" id="bParar" style="width:100%;margin-top:14px;font-size:22px">¡PARAR!</button>
     <p id="bMsg"></p>
-    <p style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Para el marcador sobre la palabra correcta: botón, barra espaciadora o toca la barra. Cuanto más al centro, más puntos.</p>
+    <p id="hBarra" style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Para el marcador sobre la palabra correcta: botón, barra espaciadora o toca la barra. Cuanto más al centro, más puntos.</p>
   </div>
 </section>
 
 <section id="atrapa" class="pantalla">
   <div class="barra"><button class="btn sec" id="aSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora tit">🧺 Atrapa palabras<small>🟰 Sinónimos y ↔️ antónimos</small></span>
+    <span class="pildora tit" id="tAtrapa"></span>
     <span class="pildora"><span class="cor" id="aVidas"></span> &nbsp; ★ <span id="aPuntos">0</span></span></div>
   <div class="prog"><div id="aProg"></div></div>
   <div class="tarjeta">
     <p class="enun" id="aEnun" style="font-size:18px"></p>
+    <div class="vozfila"><button class="escucha" id="aVoz">🔊 Escuchar</button></div>
     <p id="aCuenta"></p>
     <canvas id="cv" width="480" height="440"></canvas>
     <p id="aMsg"></p>
-    <p style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Mueve la cesta con el ratón, el dedo o las flechas ← →. Atrapa solo las palabras que piden; si cae una equivocada, pierdes una vida.</p>
+    <p id="hAtrapa" style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Mueve la cesta con el ratón, el dedo o las flechas ← →. Atrapa solo las palabras que piden; si cae una equivocada, pierdes una vida.</p>
   </div>
 </section>
 
 <section id="globos" class="pantalla">
   <div class="barra"><button class="btn sec" id="gSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora tit">🎈 Globos<small>📖 Definiciones</small></span>
+    <span class="pildora tit" id="tGlobos"></span>
     <span class="pildora"><span class="cor" id="gVidas"></span> &nbsp; ★ <span id="gPuntos">0</span></span></div>
   <div class="prog"><div id="gProg"></div></div>
   <div class="tarjeta">
     <p class="enun" id="gEnun"></p>
+    <div class="vozfila"><button class="escucha" id="gVoz">🔊 Escuchar</button></div>
     <div class="qcab"><p class="texto" id="gTexto"></p><img id="gImg" alt=""></div>
     <canvas id="cg" width="480" height="440"></canvas>
     <p id="gMsg"></p>
-    <p style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Pulsa (o toca) el globo correcto antes de que se escape. Si explotas uno equivocado, o se escapa el bueno, pierdes una vida.</p>
+    <p id="hGlobos" style="text-align:center;color:#6b7280;font-size:13px;margin:6px 0 0">Pulsa (o toca) el globo correcto antes de que se escape. Si explotas uno equivocado, o se escapa el bueno, pierdes una vida.</p>
   </div>
 </section>
 
 <section id="carrera" class="pantalla">
   <div class="barra"><button class="btn sec" id="cSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
-    <span class="pildora tit">🏁 Carrera<small>🟰 Sinónimos</small></span>
+    <span class="pildora tit" id="tCarrera"></span>
     <span class="pildora"><span class="cor" id="cVidas"></span> &nbsp; ★ <span id="cPuntos">0</span></span></div>
   <div class="tarjeta">
-    <div class="carr"><span>🏎️ Tú</span><div class="trk"><div id="cTu"></div></div></div>
-    <div class="carr"><span>🚙 Rival</span><div class="trk"><div id="cRi" style="background:#e8112d"></div></div></div>
+    <div class="carr"><span id="lbTu">🏎️ Tú</span><div class="trk"><div id="cTu"></div></div></div>
+    <div class="carr"><span id="lbRi">🚙 Rival</span><div class="trk"><div id="cRi" style="background:#e8112d"></div></div></div>
     <p class="enun" id="cEnun" style="margin-top:12px"></p>
+    <div class="vozfila"><button class="escucha" id="cVoz">🔊 Escuchar</button></div>
     <div class="qcab"><p class="texto" id="cTexto"></p><img id="cImg" alt=""></div>
     <canvas id="cc" width="480" height="440"></canvas>
     <button class="btn" id="cAcel" style="width:100%;margin-top:10px;font-size:18px;touch-action:none;user-select:none">⏩ ¡Lo sé! Acelerar (mantén pulsado)</button>
@@ -202,6 +239,7 @@ position:relative;min-height:112px}
 const DATOS = [{"u": "U1", "palabra": "SOLICITUD", "def": "Documento en el que pides algo por escrito a una persona o a un organismo, como una ayuda o una plaza.", "sin": ["Petición", "Demanda", "Pedido"], "ant": ["Concesión"], "frases": ["Para pedir la beca de comedor hay que rellenar una solicitud y entregarla en la secretaría.", "Su solicitud de prácticas llegó a tiempo, así que la empresa le contestó esa misma semana."], "neg": ["pides algo por escrito"], "img": ""}, {"u": "U1", "palabra": "INSTANCIA", "def": "Escrito formal, con unos datos y una petición, que se presenta en una oficina para pedir algo.", "sin": ["Escrito", "Documento", "Petición"], "ant": [], "frases": ["Presentó una instancia en el Ayuntamiento para pedir un certificado de empadronamiento.", "En la instancia hay que poner el nombre, el DNI, lo que se pide y la firma."], "neg": ["Escrito formal", "se presenta en una oficina"], "img": ""}, {"u": "U1", "palabra": "FORMULARIO", "def": "Hoja con huecos para rellenar con tus datos, en papel o en una página web.", "sin": ["Impreso", "Ficha", "Hoja"], "ant": [], "frases": ["Antes de entrar en la biblioteca tuvo que rellenar un formulario con sus datos.", "El formulario de la web no se envía si dejas algún campo obligatorio vacío."], "neg": ["huecos para rellenar"], "img": ""}, {"u": "U2", "palabra": "CORREO", "def": "Sistema para enviar y recibir mensajes escritos por internet, o cada uno de esos mensajes.", "sin": ["Email", "Mail", "Correspondencia"], "ant": [], "frases": ["Mandó un correo a la empresa para preguntar el horario de las prácticas.", "Cada mañana revisa el correo por si ha llegado algún aviso importante."], "neg": ["enviar y recibir mensajes"], "img": ""}, {"u": "U2", "palabra": "MENSAJE", "def": "Texto corto que se envía a una persona para contarle o pedirle algo.", "sin": ["Aviso", "Recado", "Nota"], "ant": [], "frases": ["Le dejó un mensaje a su jefa para avisarla de que llegaría tarde.", "El mensaje era tan claro que nadie tuvo dudas sobre lo que había que hacer."], "neg": ["Texto corto"], "img": ""}, {"u": "U2", "palabra": "NOTIFICACIÓN", "def": "Aviso que te llega para informarte de algo, por ejemplo en el móvil o en el correo.", "sin": ["Aviso", "Comunicado", "Anuncio"], "ant": [], "frases": ["Le llegó una notificación al móvil para avisarle de que el pedido había salido.", "La notificación del centro decía que mañana no habría clase por la tarde."], "neg": ["Aviso que te llega"], "img": ""}, {"u": "U3", "palabra": "CONSULTA", "def": "Pregunta que haces a alguien que sabe del tema para aclarar una duda.", "sin": ["Pregunta", "Duda", "Cuestión"], "ant": ["Respuesta"], "frases": ["Un cliente hizo una consulta sobre el precio de la impresora y le atendieron enseguida.", "Si tienes una consulta sobre tu horario, puedes preguntarla en jefatura."], "neg": ["aclarar una duda"], "img": ""}, {"u": "U3", "palabra": "SUGERENCIA", "def": "Idea que alguien te propone para mejorar algo, sin obligarte a hacerla.", "sin": ["Propuesta", "Idea", "Consejo"], "ant": ["Imposición", "Orden"], "frases": ["Dejó una sugerencia en el buzón para que haya más papeleras en el patio.", "La encargada escuchó su sugerencia y cambió el cartel de sitio."], "neg": ["Idea que alguien te propone"], "img": ""}, {"u": "U3", "palabra": "QUEJA", "def": "Mensaje con el que dices que algo no te ha gustado o no ha ido bien.", "sin": ["Reclamación", "Protesta", "Reproche"], "ant": ["Elogio", "Felicitación"], "frases": ["Presentó una queja porque el paquete llegó roto.", "Su queja fue atendida y la tienda le devolvió el dinero."], "neg": ["algo no te ha gustado"], "img": ""}, {"u": "U4", "palabra": "INTEGRIDAD", "def": "Forma de ser de la persona que actúa siempre con rectitud, sin hacer trampas aunque nadie la vea.", "sin": ["Rectitud", "Honradez", "Entereza"], "ant": ["Corrupción", "Deshonestidad"], "frases": ["Su integridad hizo que devolviera el dinero que se había encontrado en la tienda.", "En un trabajo es importante la integridad: hacer lo correcto aunque no te controlen."], "neg": ["actúa siempre con rectitud"], "img": ""}, {"u": "U4", "palabra": "HONESTIDAD", "def": "Cualidad de quien dice la verdad y no engaña ni coge lo que no es suyo.", "sin": ["Honradez", "Sinceridad", "Franqueza"], "ant": ["Deshonestidad", "Engaño", "Falsedad"], "frases": ["Por su honestidad, contó el error que había cometido en lugar de esconderlo.", "La honestidad de la cajera hizo que avisara de que le había devuelto de más."], "neg": ["dice la verdad"], "img": ""}, {"u": "U4", "palabra": "RESPONSABILIDAD", "def": "Obligación de hacer bien tu tarea y de dar cuenta de lo que haces.", "sin": ["Deber", "Obligación", "Compromiso"], "ant": ["Descuido", "Negligencia", "Irresponsabilidad"], "frases": ["Tiene la responsabilidad de cerrar el almacén y revisar que todo queda apagado.", "Con responsabilidad, entregó el trabajo en la fecha acordada."], "neg": ["hacer bien tu tarea"], "img": ""}, {"u": "U5", "palabra": "REDACTAR", "def": "Escribir un texto pensando bien lo que quieres decir para que quien lo lea lo entienda.", "sin": ["Escribir", "Elaborar", "Componer"], "ant": ["Borrar", "Tachar"], "frases": ["Para pedir la beca, redactó una solicitud clara y sin faltas.", "Hoy toca redactar un correo para pedir información a la empresa."], "neg": ["Escribir un texto"], "img": ""}, {"u": "U5", "palabra": "RESUMIR", "def": "Contar lo más importante de un texto o de una historia con pocas palabras.", "sin": ["Sintetizar", "Abreviar", "Condensar"], "ant": ["Ampliar", "Alargar", "Desarrollar"], "frases": ["El profesor les pidió que resumieran el texto en cinco líneas.", "Para resumir bien, primero subraya las ideas principales."], "neg": ["lo más importante"], "img": ""}, {"u": "U5", "palabra": "TRANSCRIBIR", "def": "Pasar a escrito lo que has oído, o copiar un texto en otro soporte sin cambiarlo.", "sin": ["Copiar", "Anotar", "Reproducir"], "ant": [], "frases": ["La secretaria transcribió en el ordenador el acta de la reunión.", "Tuvo que transcribir el mensaje de voz para dejarlo por escrito."], "neg": ["Pasar a escrito"], "img": ""}, {"u": "U6", "palabra": "ARCHIVADOR", "def": "Carpeta o mueble con anillas o cajones donde se guardan documentos ordenados.", "sin": ["Carpeta", "Clasificador", "Fichero"], "ant": [], "frases": ["Guardó las facturas del mes en el archivador azul.", "El archivador de la oficina tiene separadores para cada cliente."], "neg": ["donde se guardan documentos ordenados"], "img": ""}, {"u": "U6", "palabra": "ESTANTERÍA", "def": "Mueble con baldas donde se colocan cosas, como cajas, libros o material.", "sin": ["Estante", "Balda", "Anaquel"], "ant": [], "frases": ["En la estantería del almacén colocaron las cajas por tamaños.", "Los rollos de papel están en la estantería de arriba."], "neg": ["Mueble con baldas"], "img": ""}, {"u": "U6", "palabra": "COMPARTIMENTO", "def": "Cada una de las partes o huecos en que se divide una caja, un mueble o un espacio.", "sin": ["Departamento", "Casilla", "Hueco"], "ant": [], "frases": ["El cajón tiene un compartimento para los bolígrafos y otro para las grapas.", "En cada compartimento de la caja guardaron un tipo de tornillo."], "neg": ["Cada una de las partes o huecos"], "img": ""}, {"u": "U7", "palabra": "JORNADA", "def": "Tiempo que trabajas cada día, o el día de trabajo completo.", "sin": ["Día laboral", "Horas de trabajo", "Tiempo de trabajo"], "ant": [], "frases": ["Su jornada empieza a las ocho y termina a las cuatro.", "Hoy fue una jornada larga, con mucha gente en el mostrador."], "neg": ["Tiempo que trabajas cada día"], "img": ""}, {"u": "U7", "palabra": "TURNO", "def": "Momento o periodo que te toca trabajar, o el orden en el que se atiende a las personas.", "sin": ["Vez", "Tanda", "Relevo"], "ant": [], "frases": ["Esta semana le tocó el turno de mañana.", "Esperó su turno en la ventanilla hasta que lo llamaron."], "neg": ["te toca trabajar"], "img": ""}, {"u": "U7", "palabra": "HORARIO", "def": "Lista que dice a qué horas hay que hacer cada cosa, como entrar, trabajar o salir.", "sin": ["Calendario", "Programa", "Cuadrante"], "ant": [], "frases": ["Consultó el horario para saber a qué hora empezaba su turno.", "El horario de la oficina cambia en verano: se abre solo por las mañanas."], "neg": ["a qué horas"], "img": ""}, {"u": "U8", "palabra": "FACTURA", "def": "Documento que muestra lo que se ha vendido, su precio y quién lo ha comprado, y que sirve para pagar.", "sin": ["Cuenta", "Minuta", "Nota de pago"], "ant": [], "frases": ["La empresa envió la factura con el precio de los materiales y el IVA.", "Hay que guardar la factura por si hace falta hacer una reclamación."], "neg": ["lo que se ha vendido, su precio"], "img": ""}, {"u": "U8", "palabra": "RECIBO", "def": "Papel que demuestra que has pagado algo o que has entregado una cosa.", "sin": ["Justificante", "Resguardo", "Acuse"], "ant": [], "frases": ["Al pagar el alquiler, el casero le dio un recibo.", "Guardó el recibo de la luz para tener la prueba de que estaba pagado."], "neg": ["has pagado algo"], "img": ""}, {"u": "U8", "palabra": "TICKET", "def": "Papelito que da la tienda al pagar y que dice lo que has comprado y cuánto ha costado.", "sin": ["Tique", "Comprobante", "Vale"], "ant": [], "frases": ["Para cambiar la camiseta tuvo que enseñar el ticket de compra.", "El ticket de la caja decía que había pagado tres bolígrafos y un cuaderno."], "neg": ["lo que has comprado y cuánto ha costado"], "img": ""}, {"u": "U9", "palabra": "PRIORIZAR", "def": "Decidir qué cosa es más importante o urgente y hacerla antes que las demás.", "sin": ["Preferir", "Anteponer", "Destacar"], "ant": ["Descuidar", "Relegar"], "frases": ["Tuvo que priorizar los pedidos urgentes y dejar los demás para la tarde.", "Para priorizar bien, lo primero es apuntar todo lo que hay que hacer."], "neg": ["más importante o urgente"], "img": ""}, {"u": "U9", "palabra": "GESTIONAR", "def": "Ocuparte de hacer los trámites o las tareas necesarias para conseguir algo.", "sin": ["Administrar", "Tramitar", "Dirigir"], "ant": ["Descuidar", "Abandonar"], "frases": ["Ella gestiona los pedidos y se encarga de que lleguen a tiempo.", "Gestionó la baja del cliente en un par de minutos."], "neg": ["trámites o las tareas"], "img": ""}, {"u": "U9", "palabra": "DESPACHAR", "def": "Atender a una persona, resolver un asunto o enviar algo que estaba pendiente.", "sin": ["Atender", "Resolver", "Enviar"], "ant": ["Retener", "Acumular"], "frases": ["Despachó a los clientes de la cola con rapidez y buenas maneras.", "Antes de irse, despachó los paquetes que estaban listos."], "neg": ["Atender a una persona"], "img": ""}, {"u": "U10", "palabra": "FOTOCOPIAR", "def": "Hacer con una máquina una copia en papel de un documento.", "sin": ["Copiar", "Reproducir", "Duplicar"], "ant": [], "frases": ["Fue a fotocopiar el contrato para quedarse con una copia.", "La secretaria fotocopió los apuntes para toda la clase."], "neg": ["copia en papel"], "img": ""}, {"u": "U10", "palabra": "ESCANEAR", "def": "Pasar un documento por un aparato para guardarlo como archivo en el ordenador.", "sin": ["Digitalizar", "Capturar"], "ant": [], "frases": ["Escaneó la factura y la guardó en la carpeta del cliente.", "Para enviar el DNI por correo tuvo que escanearlo antes."], "neg": ["guardarlo como archivo"], "img": ""}, {"u": "U10", "palabra": "ENCUADERNAR", "def": "Unir varias hojas y ponerles una tapa para formar un cuaderno o un dosier.", "sin": ["Empastar", "Unir", "Juntar"], "ant": ["Desencuadernar", "Desmontar"], "frases": ["Encuadernó el trabajo con espiral y una tapa transparente.", "En la copistería encuadernan los proyectos en media hora."], "neg": ["Unir varias hojas"], "img": ""}];
 const IMG = {};
 const CLAVE = 'vocab2cfgb_t1_v1';
+const VOZ = false, OSC = true;   // VOZ: lectura en voz alta (1.º EP) · OSC: tema oscuro/espacial (ESO y CFGB)
 const SOLO_FICHA = true || !Object.keys(IMG).length;   // true: la imagen (una lámina con la palabra y su definición) solo se ve al contestar
 const $ = id => document.getElementById(id);
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -227,6 +265,27 @@ function pita(f,d,t='sine'){
 }
 const sonOk = () => { pita(660,.12); setTimeout(()=>pita(880,.18),110); };
 const sonMal = () => pita(180,.3,'sawtooth');
+const sonLaser = () => { pita(1400,.07,'square'); setTimeout(()=>pita(700,.1,'square'),60); };
+/* voz (solo 1.º EP) */
+let vozOn = VOZ && prog.voz!==false;
+const hablable = s => s.replace(/<[^>]+>/g,' ').replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200d]/gu,'').replace(/_{2,}/g,' en blanco ').replace(/\s+/g,' ').trim();
+function di(txt,fuerza){
+  if(!VOZ || !('speechSynthesis' in window) || (!vozOn && !fuerza)) return;
+  try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(hablable(txt)); u.lang='es-ES'; u.rate=.9; speechSynthesis.speak(u); }catch(e){}
+}
+const NOM = OSC ? {barra:'📡 Escáner', atrapa:'🛸 Recolector', globos:'☄️ Láser', carrera:'🚀 Carrera espacial'}
+                : {barra:'🎯 Barra de precisión', atrapa:'🧺 Atrapa palabras', globos:'🎈 Globos', carrera:'🏁 Carrera'};
+const SUB = {barra:'↔️ Antónimos', atrapa:'🟰 Sinónimos y ↔️ antónimos', globos:'📖 Definiciones', carrera:'🟰 Sinónimos'};
+for(const k of ['Barra','Atrapa','Globos','Carrera']) $('t'+k).innerHTML = NOM[k.toLowerCase()]+'<small>'+SUB[k.toLowerCase()]+'</small>';
+if(OSC){
+  document.body.classList.add('osc'); $('h1').textContent='🛰️ Misión Vocabulario'; $('hMini').textContent='👾 MINIJUEGOS';
+  $('bParar').textContent='📡 ¡ESCANEAR!';
+  $('hBarra').textContent='Detén el escáner sobre la palabra correcta: botón, barra espaciadora o toca la barra. Cuanto más al centro, más puntos.';
+  $('hAtrapa').textContent='Mueve la nave con el ratón, el dedo o las flechas ← →. Recoge solo las cápsulas que piden; si recoges una equivocada, pierdes una vida.';
+  $('hGlobos').textContent='Dispara (clic o toca) al asteroide correcto antes de que se escape. Si destruyes uno equivocado, o se escapa el bueno, pierdes una vida.';
+  $('lbTu').textContent='🚀 Tú'; $('lbRi').textContent='👾 Rival'; $('cAcel').textContent='🔥 ¡Lo sé! Propulsores (mantén pulsado)';
+}
+if(VOZ){ document.querySelectorAll('.vozfila').forEach(e=>e.style.display='block'); $('btnVoz').style.display=''; }
 
 /* ---------- enmascarar la palabra ---------- */
 function raiz(w){
@@ -351,10 +410,10 @@ function pintaMapa(){
     m.appendChild(b);
   });
   $('record').textContent = '🏅 Récord reto: '+(prog.rec||0);
-  $('btnBarra').innerHTML = '🎯 Barra de precisión<small>↔️ Antónimos · Récord: '+(prog.recBarra||0)+'</small>';
-  $('btnAtrapa').innerHTML = '🧺 Atrapa palabras<small>🟰 Sinónimos y ↔️ antónimos · Récord: '+(prog.recAtrapa||0)+'</small>';
-  $('btnGlobos').innerHTML = '🎈 Globos<small>📖 Definiciones · Récord: '+(prog.recGlobos||0)+'</small>';
-  $('btnCarrera').innerHTML = '🏁 Carrera<small>🟰 Sinónimos · Récord: '+(prog.recCarrera||0)+'</small>';
+  $('btnBarra').innerHTML = NOM.barra+'<small>'+SUB.barra+' · Récord: '+(prog.recBarra||0)+'</small>';
+  $('btnAtrapa').innerHTML = NOM.atrapa+'<small>'+SUB.atrapa+' · Récord: '+(prog.recAtrapa||0)+'</small>';
+  $('btnGlobos').innerHTML = NOM.globos+'<small>'+SUB.globos+' · Récord: '+(prog.recGlobos||0)+'</small>';
+  $('btnCarrera').innerHTML = NOM.carrera+'<small>'+SUB.carrera+' · Récord: '+(prog.recCarrera||0)+'</small>';
   $('totalEstrellas').textContent = '★ '+total+' / '+(unidades.length*3);
 }
 
@@ -376,10 +435,12 @@ function pregunta(){
   const qi=$('qImg'); if(q.tipo==='par'||q.tipo==='def'||SOLO_FICHA){ qi.style.display='none'; } else { qi.style.display=''; qi.src=IMG[q.w.img]; }
   $('fb').classList.remove('on'); $('sig').style.display='none';
   const o = $('ops'); o.innerHTML='';
-  if(q.tipo==='par'){ pintaPares(q); return arrancaTiempo(40); }
-  q.ops.forEach(t=>{ const b=document.createElement('button'); b.className='op'; b.textContent=cap(t);
+  di(q.enun+'. '+q.html);
+  if(q.tipo==='par'){ pintaPares(q); return arrancaTiempo(VOZ?55:40); }
+  q.ops.forEach(t=>{ const b=document.createElement('button'); b.className='op'; b.dataset.t=cap(t); b.textContent=cap(t);
+    if(VOZ){ const a=document.createElement('span'); a.className='alt'; a.textContent='🔊'; a.title='Escuchar'; a.onclick=e=>{ e.stopPropagation(); di(cap(t),true); }; b.appendChild(a); }
     b.onclick=()=>responde(b,t); o.appendChild(b); });
-  arrancaTiempo(20);
+  arrancaTiempo(VOZ?30:20);
 }
 const bonusRapidez = () => P.cfg.modo==='r' ? Math.round(Math.max(0,1-(Date.now()-P.t0)/(P.lim*1000))*10) : 0;
 function arrancaTiempo(s){
@@ -422,7 +483,7 @@ function responde(btn,t){
   if(P.resp) return; P.resp=true; clearTimeout(P.t);
   const q = P.qs[P.i]; const bien = t!==null && norm(t)===norm(q.ok);
   if(P.cfg.modo==='r'){ const b=$('barraT'); b.style.transition='none'; }
-  document.querySelectorAll('#ops .op').forEach(b=>{ b.disabled=true; if(norm(b.textContent)===norm(q.ok)) b.classList.add('ok'); });
+  document.querySelectorAll('#ops .op').forEach(b=>{ b.disabled=true; if(norm(b.dataset.t||b.textContent)===norm(q.ok)) b.classList.add('ok'); });
   let bono=0;
   if(bien){ P.racha++; bono=bonusRapidez(); P.puntos += 10 + Math.min(P.racha,5)*2 + bono; sonOk(); }
   else { if(btn) btn.classList.add('mal'); P.racha=0; P.vidas--; P.fallos++; sonMal(); }
@@ -436,6 +497,7 @@ function responde(btn,t){
   $('fbSA').innerHTML = '<span class="chip igual">🟰</span> '+w.sin.map(s=>esc(cap(s))).join(', ')+(w.ant.length?'<br><span class="chip opuesto">↔️</span> '+w.ant.map(s=>esc(cap(s))).join(', '):'');
   if(IMG[w.img]){ $('fbImg').style.display=''; $('fbImg').src = IMG[w.img]; } else $('fbImg').style.display='none'; $('fb').classList.add('on');
   botonSig();
+  if(VOZ && vozOn) setTimeout(()=>di(cap(w.palabra)+'. '+w.def),400);
 }
 $('sig').onclick = () => {
   if(P.vidas<=0 || P.i===P.qs.length-1){ final(); return; }
@@ -461,9 +523,14 @@ $('finOtra').onclick = () => reiniciar();
 $('finMenu').onclick = $('btnSalir').onclick = () => { if(P) clearTimeout(P.t); paraMinis(); pintaMapa(); mostrar('menu'); };
 $('btnRapido').onclick = () => empezar({modo:'r'});
 $('btnSonido').onclick = () => { sonido=!sonido; $('btnSonido').textContent = sonido?'🔊':'🔇'; };
+const pintaVoz = () => { $('btnVoz').textContent = vozOn ? '🔊 Voz: sí' : '🔇 Voz: no'; };
+$('btnVoz').onclick = () => { vozOn=!vozOn; prog.voz=vozOn; guardar(); pintaVoz(); if(vozOn) di('Hola',true); else try{speechSynthesis.cancel();}catch(e){} };
+pintaVoz();
+$('qVoz').onclick = () => { const q=P&&P.qs[P.i]; if(q) di(q.enun+'. '+q.html,true); };
 
 /* ================= MINIJUEGOS SUELTOS ================= */
 function paraMinis(){
+  if(VOZ){ try{ speechSynthesis.cancel(); }catch(e){} }
   if(B){ cancelAnimationFrame(B.raf); clearTimeout(B.to); B.estado='fin'; }
   if(A){ cancelAnimationFrame(A.raf); clearTimeout(A.to); A.estado='fin'; }
   if(G){ cancelAnimationFrame(G.raf); clearTimeout(G.to); G.estado='fin'; }
@@ -491,7 +558,7 @@ function nuevaBarra(){
   B.ronda++;
   const q = qAntonimo(azar(DATOS.filter(w=>w.ant.length),1)[0], DATOS); B.q = q;   // la Barra: solo antónimos
   $('bEnun').innerHTML = q.enun+'  ·  '+B.ronda+'/'+B.total;
-  $('bTexto').innerHTML = q.html;
+  $('bTexto').innerHTML = q.html; di(q.enun+'. '+q.html);
   const im=$('bImg'); if(q.tipo==='def'||SOLO_FICHA){ im.style.display='none'; } else { im.style.display=''; im.src=IMG[q.w.img]; }
   const z=$('bZonas'); z.querySelectorAll('.zona').forEach(e=>e.remove());
   q.ops.forEach(o=>{ const d=document.createElement('div'); d.className='zona'; d.textContent=cap(o); z.insertBefore(d,$('bMarca')); });
@@ -524,7 +591,7 @@ function pararBarra(){
     $('bMsg').textContent = 'Era «'+cap(q.ok)+'»  ·  '+cap(q.w.palabra)+': '+q.w.def.split('. ')[0]; $('bMsg').style.color='var(--rojo)';
   }
   pintaB();
-  B.to = setTimeout(()=>{ if(B.vidas<=0 || B.ronda>=B.total){ finMini('🎯 Barra de precisión', B.puntos, 'recBarra', B.vidas>0); } else nuevaBarra(); }, bien?1100:2600);
+  B.to = setTimeout(()=>{ if(B.vidas<=0 || B.ronda>=B.total){ finMini(NOM.barra, B.puntos, 'recBarra', B.vidas>0); } else nuevaBarra(); }, bien?1100:2600);
 }
 $('bParar').addEventListener('pointerdown', e=>{ e.preventDefault(); pararBarra(); });
 $('bZonas').addEventListener('pointerdown', e=>{ e.preventDefault(); pararBarra(); });
@@ -533,6 +600,7 @@ document.addEventListener('keydown', e=>{
 });
 document.addEventListener('keyup', e=>{ if(e.code==='Space' && $('barra').classList.contains('on')) e.preventDefault(); });
 $('btnBarra').onclick = empezarBarra;
+$('bVoz').onclick = () => { if(B&&B.q) di(B.q.enun+'. '+B.q.html,true); };
 $('bSalir').onclick = () => { paraMinis(); pintaMapa(); mostrar('menu'); };
 
 /* ---------- 2. Atrapa palabras ---------- */
@@ -563,6 +631,7 @@ function nuevaAtrapa(){
   A.buenas = A.cola.filter(i=>i.ok).map(()=>'p');
   A.items=[]; A.spawn=1; A.vel = 58+13*A.ronda; A.estado='jugando'; A.t=0;
   $('aEnun').innerHTML = 'Atrapa los '+(A.tipo==='sin'?IG('SINÓNIMOS'):OP('ANTÓNIMOS'))+' de &nbsp;<span style="font-size:13px;color:#6b7280;text-transform:none">(palabra '+A.ronda+'/'+A.total+')</span><br><span class="objG">'+esc(cap(w.palabra))+'</span>';
+  di('Atrapa los '+(A.tipo==='sin'?'sinónimos':'antónimos')+' de '+w.palabra);
   pintaA(); pintaCuenta(); A.raf = requestAnimationFrame(cuadroAtrapa);
 }
 function cuadroAtrapa(ts){
@@ -588,9 +657,9 @@ function cuadroAtrapa(ts){
       if(it.y>H+30){ if(it.ok){ A.buenas[A.buenas.indexOf('p')]='f'; pintaCuenta(); A.racha=0; A.msg='Se te escapó «'+cap(it.t)+'»'; A.msgT=1.2; } return false; }
       return true;
     });
-    if(A.vidas<=0){ A.estado='fin'; dibujaA(); return finMini('🧺 Atrapa palabras', A.puntos, 'recAtrapa', false); }
+    if(A.vidas<=0){ A.estado='fin'; dibujaA(); return finMini(NOM.atrapa, A.puntos, 'recAtrapa', false); }
     if(!A.cola.length && !A.items.length){
-      if(A.ronda>=A.total){ A.estado='fin'; return finMini('🧺 Atrapa palabras', A.puntos, 'recAtrapa', true); }
+      if(A.ronda>=A.total){ A.estado='fin'; return finMini(NOM.atrapa, A.puntos, 'recAtrapa', true); }
       A.estado='banner'; A.msg='¡Siguiente palabra!'; A.msgT=1.1;
       A.to = setTimeout(()=>{ if(A && A.estado==='banner') nuevaAtrapa(); }, 1100);
     }
@@ -604,7 +673,20 @@ function pildora(x,y,w,h,r,fill,line){
   cx.beginPath(); cx.moveTo(x+r,y); cx.arcTo(x+w,y,x+w,y+h,r); cx.arcTo(x+w,y+h,x,y+h,r); cx.arcTo(x,y+h,x,y,r); cx.arcTo(x,y,x+w,y,r); cx.closePath();
   cx.fillStyle=fill; cx.fill(); cx.lineWidth=2.5; cx.strokeStyle=line; cx.stroke();
 }
+function estrellas(c,tt,n){
+  for(let i=0;i<n;i++){ const x=(i*83.7+17)%W, y=(i*131.3+29)%H, r=.6+(i%3)*.5, a=.35+.45*Math.abs(Math.sin(tt*1.3+i)); c.fillStyle='rgba(255,255,255,'+a+')'; c.fillRect(x,y,r*1.6,r*1.6); }
+}
+function dibujaAosc(){
+  const g = cx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#05081c'); g.addColorStop(1,'#1b1245');
+  cx.fillStyle = A.flash>0 ? '#4a1030' : g; cx.fillRect(0,0,W,H); estrellas(cx,(A.t||0)/1000,40);
+  cx.fillStyle='#00e5ff'; cx.fillRect(0,H-6,W,3); cx.fillStyle='#ff2d95'; cx.fillRect(0,H-3,W,3);
+  cx.textAlign='center'; cx.textBaseline='middle'; cx.font='700 23px "Segoe UI",system-ui,sans-serif';
+  for(const it of A.items){ cx.save(); cx.shadowColor='#00e5ff'; cx.shadowBlur=12; pildora(it.x-it.w/2,it.y-20,it.w,40,20,'#0d1538','#00e5ff'); cx.restore(); cx.fillStyle='#e8fbff'; cx.fillText(cap(it.t),it.x,it.y+1); }
+  cx.save(); cx.shadowColor='#7be8ff'; cx.shadowBlur=14; cx.font='54px "Segoe UI Emoji","Apple Color Emoji",sans-serif'; cx.fillStyle='#000'; cx.fillText('🛸',A.cx,SUELO+14); cx.restore();
+  cx.fillStyle='rgba(0,229,255,.18)'; cx.beginPath(); cx.moveTo(A.cx-18,SUELO+30); cx.lineTo(A.cx+18,SUELO+30); cx.lineTo(A.cx+40,H-6); cx.lineTo(A.cx-40,H-6); cx.closePath(); cx.fill();
+}
 function dibujaA(){
+  if(OSC) return dibujaAosc();
   const g = cx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#d9efff'); g.addColorStop(1,'#f4fbff');
   cx.fillStyle = A.flash>0 ? '#ffd6db' : g; cx.fillRect(0,0,W,H);
   cx.fillStyle='#bfe3a8'; cx.fillRect(0,H-22,W,22);
@@ -613,6 +695,7 @@ function dibujaA(){
   cx.font='52px "Segoe UI Emoji","Apple Color Emoji",sans-serif'; cx.fillText('🧺',A.cx,SUELO+22);
 }
 $('btnAtrapa').onclick = empezarAtrapa;
+$('aVoz').onclick = () => { if(A&&A.w) di('Atrapa los '+(A.tipo==='sin'?'sinónimos':'antónimos')+' de '+A.w.palabra,true); };
 $('aSalir').onclick = () => { paraMinis(); pintaMapa(); mostrar('menu'); };
 
 /* ---------- 3. Globos ---------- */
@@ -628,7 +711,7 @@ function pintaG(){ $('gVidas').textContent=vidasTxt(G.vidas); $('gPuntos').textC
 function nuevaGlobos(){
   G.ronda++;
   const q = TIPOS_G[Math.floor(Math.random()*TIPOS_G.length)](azar(DATOS,1)[0], DATOS); G.q=q;
-  $('gEnun').innerHTML = q.enun+'  ·  '+G.ronda+'/'+G.total; $('gTexto').innerHTML = q.html;
+  $('gEnun').innerHTML = q.enun+'  ·  '+G.ronda+'/'+G.total; $('gTexto').innerHTML = q.html; di(q.enun+'. '+q.html);
   const im=$('gImg'); if(q.tipo==='def'||SOLO_FICHA){ im.style.display='none'; } else { im.style.display=''; im.src=IMG[q.w.img]; }
   const n=q.ops.length, orden=mezcla(q.ops.map((o,i)=>i));
   const vy = Math.min(72, 38+3.5*G.ronda);
@@ -649,20 +732,21 @@ function cuadroGlobos(ts){
     if(escapado){ G.vidas--; G.racha=0; sonMal(); G.flash=.35; pintaG(); G.estado='pausa'; escapado.popped=true;
       G.msg='Se escapó: era «'+cap(G.q.ok)+'»'; ponSigGlobos(1800); }
   }
-  if(G.flash>0) G.flash-=dt;
+  if(G.flash>0) G.flash-=dt; if(G.laser && G.laser.t>0) G.laser.t-=dt;
   $('gMsg').textContent = G.msg; $('gMsg').style.color = G.msgCol||'';
   dibujaG();
   G.raf=requestAnimationFrame(cuadroGlobos);
 }
 function ponSigGlobos(ms){
   G.to=setTimeout(()=>{ if(!G || G.estado==='fin') return;
-    if(G.vidas<=0 || G.ronda>=G.total){ G.estado='fin'; cancelAnimationFrame(G.raf); finMini('🎈 Globos', G.puntos, 'recGlobos', G.vidas>0); } else nuevaGlobos(); }, ms);
+    if(G.vidas<=0 || G.ronda>=G.total){ G.estado='fin'; cancelAnimationFrame(G.raf); finMini(NOM.globos, G.puntos, 'recGlobos', G.vidas>0); } else nuevaGlobos(); }, ms);
 }
 function pinchaGlobo(e){
   if(!G || G.estado!=='juega') return;
   const r=cg.getBoundingClientRect(), px=(e.clientX-r.left)/r.width*W, py=(e.clientY-r.top)/r.height*H;
   let mejor=null, md=9;
   for(const b of G.globos){ if(b.popped) continue; const p=posG(b), d=Math.pow((px-p.x)/52,2)+Math.pow((py-(p.y-8))/62,2); if(d<=1 && d<md){ md=d; mejor=b; } }
+  if(OSC){ const q=mejor?posG(mejor):{x:px,y:py}; G.laser={x:q.x,y:mejor?q.y-8:q.y,t:.16}; sonLaser(); }
   if(!mejor) return;
   mejor.popped=true; mejor.pop=.28;
   if(mejor.ok){
@@ -674,7 +758,28 @@ function pinchaGlobo(e){
   }
 }
 cg.addEventListener('pointerdown', e=>{ e.preventDefault(); pinchaGlobo(e); });
+function dibujaGosc(){
+  const g=gx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#05081c'); g.addColorStop(1,'#1b1245');
+  gx.fillStyle = G.flash>0 ? '#4a1030' : g; gx.fillRect(0,0,W,H); estrellas(gx,G.tt,40);
+  gx.textAlign='center'; gx.textBaseline='middle';
+  for(const b of G.globos){
+    const p=posG(b);
+    if(b.popped){ if(b.pop>0){ gx.font='60px "Segoe UI Emoji","Apple Color Emoji",sans-serif'; gx.globalAlpha=Math.max(0,b.pop/.28); gx.fillStyle='#000'; gx.fillText('💥',p.x,p.y); gx.globalAlpha=1; } continue; }
+    gx.beginPath(); for(let k=0;k<11;k++){ const a=k/11*Math.PI*2, r=1+.1*Math.sin(k*2.3+b.ph*5); const X=p.x+Math.cos(a)*54*r, Y=p.y-8+Math.sin(a)*60*r; k?gx.lineTo(X,Y):gx.moveTo(X,Y); } gx.closePath();
+    const gr=gx.createRadialGradient(p.x-16,p.y-30,6,p.x,p.y-8,70); gr.addColorStop(0,'#5b6492'); gr.addColorStop(1,'#1a2048'); gx.fillStyle=gr; gx.fill();
+    gx.save(); gx.shadowColor=b.col; gx.shadowBlur=14; gx.lineWidth=3; gx.strokeStyle=b.col; gx.stroke(); gx.restore();
+    let s=21; gx.font='800 '+s+'px "Segoe UI",system-ui,sans-serif'; const tx=cap(b.t);
+    while(gx.measureText(tx).width>86 && s>11){ s--; gx.font='800 '+s+'px "Segoe UI",system-ui,sans-serif'; }
+    gx.fillStyle='#fff'; gx.shadowColor='rgba(0,0,0,.8)'; gx.shadowBlur=4; gx.fillText(tx,p.x,p.y-8); gx.shadowBlur=0;
+  }
+  // cañón láser
+  gx.fillStyle='#2c3a85'; gx.beginPath(); gx.moveTo(W/2-26,H); gx.lineTo(W/2-12,H-22); gx.lineTo(W/2+12,H-22); gx.lineTo(W/2+26,H); gx.closePath(); gx.fill();
+  gx.fillStyle='#00e5ff'; gx.fillRect(W/2-4,H-34,8,16);
+  if(G.laser && G.laser.t>0){ gx.save(); gx.lineCap='round'; gx.shadowColor='#ff2d95'; gx.shadowBlur=16; gx.strokeStyle='#ff2d95'; gx.lineWidth=6; gx.beginPath(); gx.moveTo(W/2,H-34); gx.lineTo(G.laser.x,G.laser.y); gx.stroke();
+    gx.shadowBlur=0; gx.strokeStyle='#fff'; gx.lineWidth=2; gx.stroke(); gx.restore(); }
+}
 function dibujaG(){
+  if(OSC) return dibujaGosc();
   const g=gx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#bfe6ff'); g.addColorStop(1,'#f7fcff');
   gx.fillStyle = G.flash>0 ? '#ffd6db' : g; gx.fillRect(0,0,W,H);
   gx.textAlign='center'; gx.textBaseline='middle';
@@ -690,6 +795,7 @@ function dibujaG(){
   }
 }
 $('btnGlobos').onclick = empezarGlobos;
+$('gVoz').onclick = () => { if(G&&G.q) di(G.q.enun+'. '+G.q.html,true); };
 $('gSalir').onclick = () => { paraMinis(); pintaMapa(); mostrar('menu'); };
 
 /* ---------- 4. Carrera ---------- */
@@ -706,7 +812,7 @@ function pintaC(){
 }
 function nuevaCarrera(){
   C.ronda++; let q; do { q = TIPOS_C[Math.floor(Math.random()*TIPOS_C.length)](azar(DATOS,1)[0], DATOS); } while(!q || q.ops.length!==3);
-  C.q=q; $('cEnun').innerHTML=q.enun+'  ·  '+C.ronda+'/'+C.total; $('cTexto').innerHTML=q.html;
+  C.q=q; $('cEnun').innerHTML=q.enun+'  ·  '+C.ronda+'/'+C.total; $('cTexto').innerHTML=q.html; di(q.enun+'. '+q.html);
   const im=$('cImg'); if(q.tipo==='def'||SOLO_FICHA){ im.style.display='none'; } else { im.style.display=''; im.src=IMG[q.w.img]; }
   C.gate={y:-70, res:null}; C.estado='lee'; C.tq=0; C.tNormal=1.5+(PY+40)/Math.min(88,46+4*C.ronda); C.msg=''; $('cMsg').textContent=''; pintaC();
   C.to=setTimeout(()=>{ if(C && C.estado==='lee') C.estado='corre'; }, 1500);
@@ -718,7 +824,7 @@ function cuadroCarrera(ts){
   const acel = (C.acelTecla||C.acelBtn) && (C.estado==='lee'||C.estado==='corre');
   if(C.estado==='lee'||C.estado==='corre') C.tq += dt;
   if(acel && C.estado==='lee'){ clearTimeout(C.to); C.estado='corre'; }
-  C.franja = (C.franja + (105+(C.racha>=3?35:0)+(acel?170:0))*dt) % 60;
+  const vf=(105+(C.racha>=3?35:0)+(acel?170:0))*dt; C.franja = (C.franja + vf) % 60; C.scroll=(C.scroll||0)+vf; C.acelNow=acel;
   C.rival += dt/150; C.px += ((C.lane+.5)*W/C.n - C.px)*Math.min(1,14*dt);
   if(C.estado==='corre'){
     C.gate.y += Math.min(88,46+4*C.ronda)*(acel?3:1)*dt;
@@ -740,7 +846,7 @@ function evaluaCarrera(){
       C.estado='fin'; cancelAnimationFrame(C.raf);
       const gana = C.vidas>0 && C.rival<1; let extra='';
       if(gana){ C.puntos+=50; extra=' ¡Has ganado al rival! (+50)'; } else if(C.vidas>0) extra=' El rival ha llegado antes…';
-      finMini('🏁 Carrera', C.puntos, 'recCarrera', gana, extra);
+      finMini(NOM.carrera, C.puntos, 'recCarrera', gana, extra);
     } else nuevaCarrera();
   }, 1700);
 }
@@ -752,7 +858,36 @@ document.addEventListener('keydown', e=>{
   if(e.key==='ArrowLeft'||e.key==='a'||e.key==='A'){ C.lane=Math.max(0,C.lane-1); e.preventDefault(); }
   if(e.key==='ArrowRight'||e.key==='d'||e.key==='D'){ C.lane=Math.min(C.n-1,C.lane+1); e.preventDefault(); }
 });
+function dibujaCosc(){
+  const cw=W/C.n;
+  const g=ccx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#04061a'); g.addColorStop(1,'#150f3d'); ccx.fillStyle=g; ccx.fillRect(0,0,W,H);
+  for(let i=0;i<26;i++){ const x=(i*83.7+11)%W, y=((i*137.5)+(C.scroll||0)*(.5+(i%3)*.35))%(H+40)-20, l=8+(i%3)*9; ccx.fillStyle='rgba(190,215,255,'+(.25+(i%3)*.2)+')'; ccx.fillRect(x,y,1.6+(i%2),l); }
+  ccx.fillStyle='rgba(0,229,255,.45)'; for(let l=1;l<C.n;l++) for(let y=-60+C.franja;y<H;y+=60) ccx.fillRect(l*cw-2,y,4,26);
+  ccx.save(); ccx.shadowColor='#ff2d95'; ccx.shadowBlur=14; ccx.fillStyle='#ff2d95'; ccx.fillRect(0,0,6,H); ccx.fillRect(W-6,0,6,H); ccx.restore();
+  ccx.textAlign='center'; ccx.textBaseline='middle';
+  if(C.estado!=='lee'){
+    const gy=C.gate.y, res=C.gate.res;
+    C.q.ops.forEach((o,i)=>{
+      let col='#241a78', ln='#00e5ff';
+      if(res){ if(i===res.ok){ col='#0b6b45'; ln='#19f08a'; } else if(i===res.lane){ col='#7a1230'; ln='#ff4b6e'; } else { col='#2a3050'; ln='#46506e'; } }
+      const x=i*cw+8; ccx.beginPath(); ccx.moveTo(x+14,gy-28); ccx.arcTo(x+cw-16,gy-28,x+cw-16,gy+28,14); ccx.arcTo(x+cw-16,gy+28,x,gy+28,14); ccx.arcTo(x,gy+28,x,gy-28,14); ccx.arcTo(x,gy-28,x+cw-16,gy-28,14); ccx.closePath();
+      ccx.fillStyle=col; ccx.fill(); ccx.save(); ccx.shadowColor=ln; ccx.shadowBlur=12; ccx.lineWidth=3; ccx.strokeStyle=ln; ccx.stroke(); ccx.restore();
+      let s=20; ccx.font='800 '+s+'px "Segoe UI",system-ui,sans-serif'; const tx=cap(o);
+      while(ccx.measureText(tx).width>cw-30 && s>10){ s--; ccx.font='800 '+s+'px "Segoe UI",system-ui,sans-serif'; }
+      ccx.fillStyle='#fff'; ccx.fillText(tx,i*cw+cw/2-4,gy);
+    });
+  } else { ccx.fillStyle='#bfe8ffcc'; ccx.font='800 24px "Segoe UI",system-ui,sans-serif'; ccx.fillText('Lee la pregunta… ¡prepárate!',W/2,H/2-40); }
+  // nave del jugador
+  const px=C.px, py=PY, fl=(C.acelNow?34:18)+Math.abs(Math.sin((C.scroll||0)/9))*8;
+  ccx.fillStyle='#ff9d1a'; ccx.beginPath(); ccx.moveTo(px-9,py+26); ccx.lineTo(px,py+26+fl); ccx.lineTo(px+9,py+26); ccx.closePath(); ccx.fill();
+  ccx.fillStyle='#ffe08a'; ccx.beginPath(); ccx.moveTo(px-4,py+26); ccx.lineTo(px,py+26+fl*.6); ccx.lineTo(px+4,py+26); ccx.closePath(); ccx.fill();
+  ccx.fillStyle='#ff2d95'; ccx.beginPath(); ccx.moveTo(px-12,py-4); ccx.lineTo(px-34,py+30); ccx.lineTo(px-12,py+22); ccx.closePath(); ccx.fill();
+  ccx.beginPath(); ccx.moveTo(px+12,py-4); ccx.lineTo(px+34,py+30); ccx.lineTo(px+12,py+22); ccx.closePath(); ccx.fill();
+  ccx.fillStyle='#dfe6ff'; ccx.beginPath(); ccx.moveTo(px,py-42); ccx.lineTo(px+15,py+28); ccx.lineTo(px-15,py+28); ccx.closePath(); ccx.fill();
+  ccx.fillStyle='#00b8e6'; ccx.beginPath(); ccx.ellipse(px,py-6,6,12,0,0,Math.PI*2); ccx.fill();
+}
 function dibujaC(){
+  if(OSC) return dibujaCosc();
   const cw=W/C.n;
   ccx.fillStyle='#4b5563'; ccx.fillRect(0,0,W,H);
   ccx.fillStyle='#fff';
@@ -784,6 +919,7 @@ bAc.addEventListener('contextmenu',e=>e.preventDefault());
 document.addEventListener('keydown', e=>{ if(C && $('carrera').classList.contains('on') && (e.key==='ArrowUp'||e.key==='w'||e.key==='W'||e.code==='Space')){ e.preventDefault(); C.acelTecla=true; } });
 document.addEventListener('keyup', e=>{ if(C && (e.key==='ArrowUp'||e.key==='w'||e.key==='W'||e.code==='Space')) C.acelTecla=false; });
 $('btnCarrera').onclick = empezarCarrera;
+$('cVoz').onclick = () => { if(C&&C.q) di(C.q.enun+'. '+C.q.html,true); };
 $('cSalir').onclick = () => { paraMinis(); pintaMapa(); mostrar('menu'); };
 pintaMapa();
 </script>

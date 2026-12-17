@@ -4,10 +4,10 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 idx = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
 css = re.search(r'<style>(.*?)</style>', idx, re.S).group(1)
 JUEGOS = [  # (archivo, titulo, detalle, palabras)
- ('Juego_INF3.html', 'Infantil 3 años', 'Con dibujos y voz · 1.er trimestre (U1–U10)', 30),
- ('Juego_INF4.html', 'Infantil 4 años', 'Con dibujos y voz · 1.er trimestre (U1–U10)', 30),
- ('Juego_INF5.html', 'Infantil 5 años', 'Con dibujos y voz · 1.er trimestre (U1–U10)', 30),
- ('Juego_1EP.html',  '1º Primaria', 'Misión Vocabulario · 1.er trimestre (U1–U10)', 30),
+ ('Juego_INF3.html', 'Infantil 3 años', 'Con dibujos, voz y minijuegos · 1.er trimestre (U1–U10)', 30),
+ ('Juego_INF4.html', 'Infantil 4 años', 'Con dibujos, voz y minijuegos · 1.er trimestre (U1–U10)', 30),
+ ('Juego_INF5.html', 'Infantil 5 años', 'Con dibujos, voz y minijuegos · 1.er trimestre (U1–U10)', 30),
+ ('Juego_1EP.html',  '1º Primaria', 'Con voz · 1.er trimestre (U1–U10)', 30),
  ('Juego_2EP.html',  '2º Primaria', 'Misión Vocabulario · 1.er trimestre (U1–U10)', 30),
  ('Juego_3EP.html',  '3º Primaria', 'Misión Vocabulario · 1.er trimestre (U1–U10)', 30),
  ('Juego_4EP.html',  '4º Primaria', 'Misión Vocabulario · 1.er trimestre (U1–U4 y U8–U10)', 21),

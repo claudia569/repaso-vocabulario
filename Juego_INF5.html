@@ -58,6 +58,25 @@ button{font:inherit;cursor:pointer}
 @media(max-width:560px){#fb{flex-direction:column;text-align:center}}
 #sig{margin-top:14px;display:none;float:right}
 .pie{color:#cfe6fa;text-align:center;font-size:12.5px;margin-top:18px}
+.seccion{color:#fff;text-align:center;font-size:22px;letter-spacing:.1em;margin:26px 0 10px;text-shadow:0 2px 0 rgba(0,0,0,.2)}
+.btn small{display:block;font-weight:700;font-size:13px;opacity:.85}
+.cielo{position:relative;display:flex;justify-content:space-around;align-items:flex-start;gap:8px;height:400px;padding:14px 6px 0;border-radius:18px;overflow:hidden;background:linear-gradient(#aee3ff,#f4fbff 85%,#9ad87a 85%)}
+.globo{flex:1;max-width:210px;background:none;border:0;padding:0;animation:sube .9s ease-out both,flota 2.8s ease-in-out calc(.9s + var(--d,0s)) infinite alternate;-webkit-tap-highlight-color:transparent}
+.globo .bola{display:block;width:100%;aspect-ratio:4/5;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 32% 28%,#ffffffaa 0,var(--c) 38%);padding:14% 14% 10%;box-shadow:inset -8px -10px 0 rgba(0,0,0,.12)}
+.globo .bola img{width:100%;aspect-ratio:1;border-radius:50%;background:#fff;object-fit:cover;border:3px solid #fff}
+.globo .hilo{display:block;width:3px;height:70px;background:#8a97a6;margin:0 auto}
+.globo.pop .bola{animation:pum .4s forwards}.globo.pop .hilo{opacity:0}
+.globo.no{animation:sacude .4s}
+@keyframes sube{from{transform:translateY(420px)}to{transform:translateY(0)}}
+@keyframes flota{from{transform:translateY(0)}to{transform:translateY(-16px)}}
+@keyframes pum{50%{transform:scale(1.25)}to{transform:scale(1.7);opacity:0}}
+@keyframes sacude{25%{transform:translateX(-12px)}75%{transform:translateX(12px)}}
+.mem{display:grid;gap:12px;margin:12px auto;max-width:620px}
+.carta{aspect-ratio:1;border-radius:18px;border:4px solid var(--borde);background:#1268b3;color:#fff;font-size:46px;display:flex;align-items:center;justify-content:center;padding:6px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.carta .frente{display:none;flex-direction:column;align-items:center;gap:4px;width:100%;color:var(--texto);font-size:20px;font-weight:800}
+.carta .frente img{width:100%;max-width:120px;aspect-ratio:1;border-radius:12px;background:#fff}
+.carta.vol{background:#fff}.carta.vol .dorso{display:none}.carta.vol .frente{display:flex}
+.carta.par{border-color:var(--verde);background:#d6f5e3}
 </style>
 </head>
 <body>
@@ -69,8 +88,10 @@ button{font:inherit;cursor:pointer}
     <span><button class="btn sec" id="btnVoz" style="padding:6px 12px;font-size:16px">🔊 Voz</button></span></div>
   <div class="mapa" id="mapa"></div>
   <div class="centro"><button class="btn" id="btnReto">⚡ RETO (TODAS LAS UNIDADES)</button></div>
+  <h2 class="seccion">🎮 MINIJUEGOS</h2>
+  <div class="fila"><button class="btn" id="btnGlobos">🎈 Globos</button><button class="btn" id="btnMemoria">🃏 Memoria</button></div>
   <div class="centro" style="margin-top:22px"><a class="btn sec" style="display:inline-block;text-decoration:none" href="https://sites.google.com/santiagoapostolcabanyal.es/vocabulario/repaso" target="_top">📚 Ir al repaso de vocabulario</a></div>
-  <p class="pie">Toca el altavoz 🔊 para que el ordenador lea. Tu progreso se guarda en este ordenador.</p>
+  <p class="pie">Toca el altavoz 🔊 para que el ordenador lea. Hay dibujos, no hace falta leer. Tu progreso se guarda en este ordenador.</p>
 </section>
 
 <section id="juego" class="pantalla">
@@ -85,6 +106,28 @@ button{font:inherit;cursor:pointer}
     <div id="fb"><img id="fbImg" alt=""><div><div class="res" id="fbRes"></div><div class="pal" id="fbPal"></div>
       <p id="fbDef"></p><p id="fbFrase" style="font-style:italic;color:#4b5563"></p></div></div>
     <button class="btn" id="sig">Siguiente →</button><div style="clear:both"></div>
+  </div>
+</section>
+
+<section id="globos" class="pantalla">
+  <div class="barra"><button class="btn sec" id="gSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
+    <span class="pildora">🎈 Globos</span><span class="pildora" id="gRonda"></span></div>
+  <div class="prog"><div id="gProg"></div></div>
+  <div class="tarjeta">
+    <div class="centro"><p class="enun" style="margin-bottom:2px">Toca el globo de…</p>
+      <div class="qgran" style="margin:2px 0 8px"><span class="palG" id="gPal"></span><button class="hablar" id="gVoz" title="Escuchar">🔊</button></div></div>
+    <div class="cielo" id="cielo"></div>
+    <p class="centro" id="gMsg" style="font-size:22px;font-weight:800;min-height:30px;margin:8px 0 0"></p>
+  </div>
+</section>
+
+<section id="memoria" class="pantalla">
+  <div class="barra"><button class="btn sec" id="mSalir" style="padding:6px 14px;font-size:15px">← Salir</button>
+    <span class="pildora">🃏 Memoria</span><span class="pildora" id="mMov"></span></div>
+  <div class="tarjeta">
+    <div class="centro"><p class="enun">Da la vuelta a las cartas y encuentra las parejas</p></div>
+    <div class="mem" id="mem"></div>
+    <p class="centro" id="mMsg" style="font-size:22px;font-weight:800;min-height:30px;margin:8px 0 0"></p>
   </div>
 </section>
 
@@ -143,11 +186,11 @@ function qRel(w,tipo){
 }
 function preguntasUnidad(u){
   const qs=[];
-  DATOS.filter(w=>w.u===u).forEach(w=>{ qs.push(qDib(w), qRel(w,'sin'), qRel(w,'ant')); });
+  DATOS.filter(w=>w.u===u).forEach(w=>{ qs.push(qDib(w), qRel(w,Math.random()<.5?'sin':'ant')); });   // 2 preguntas por palabra = 6 por unidad
   return mezcla(qs);
 }
 function preguntasReto(){
-  return azar(DATOS,15).map(w=>{ const r=Math.random(); return r<.34?qDib(w):qRel(w,r<.67?'sin':'ant'); });
+  return azar(DATOS,8).map(w=>{ const r=Math.random(); return r<.34?qDib(w):qRel(w,r<.67?'sin':'ant'); });
 }
 
 /* mapa */
@@ -167,8 +210,9 @@ function pintaMapa(){
 function mostrar(id){ document.querySelectorAll('.pantalla').forEach(s=>s.classList.toggle('on',s.id===id)); window.scrollTo(0,0); }
 
 /* partida */
-let P;
+let P, reiniciar=()=>{};
 function empezar(cfg){
+  reiniciar=()=>empezar(cfg);
   P={cfg, qs:cfg.modo==='u'?preguntasUnidad(cfg.u):preguntasReto(), i:0, vidas:3, fallos:0, puntos:0, resp:false};
   $('titulo').textContent = cfg.modo==='u' ? 'Unidad '+cfg.u.replace('U','') : '⚡ RETO';
   mostrar('juego'); pregunta();
@@ -205,9 +249,11 @@ function responde(btn,op){
 }
 $('sig').onclick=()=>{ if(P.vidas<=0||P.i===P.qs.length-1) return fin(); P.i++; pregunta(); };
 $('btnSalir').onclick=()=>{ speechSynthesis&&speechSynthesis.cancel(); pintaMapa(); mostrar('menu'); };
+function alMenu(){ GL=null; M=null; try{speechSynthesis.cancel();}catch(e){} pintaMapa(); mostrar('menu'); }
+$('gSalir').onclick=$('mSalir').onclick=alMenu;
 $('btnReto').onclick=()=>empezar({modo:'r'});
 $('finMenu').onclick=()=>{ pintaMapa(); mostrar('menu'); };
-$('finOtra').onclick=()=>empezar(P.cfg);
+$('finOtra').onclick=()=>reiniciar();
 function fin(){
   const gano=P.vidas>0; const est=!gano?0:(P.fallos<=1?3:P.fallos<=3?2:1);
   if(P.cfg.modo==='u'){ if(est>(prog[P.cfg.u]||0)){ prog[P.cfg.u]=est; guardar(); } }
@@ -219,6 +265,73 @@ function fin(){
   $('finEst').textContent=P.cfg.modo==='u'?'★'.repeat(est)+'☆'.repeat(3-est):'';
   mostrar('fin'); di(gano?'¡Muy bien!':'¡Inténtalo otra vez!');
 }
+
+/* ---------- minijuegos adaptados ---------- */
+const NPARES = 4;
+const COL = ['#e8112d','#1268b3','#00a94f','#f5a800','#8e44ad'];
+function finMini(clave, est, tit, txt){
+  if(est>(prog[clave]||0)){ prog[clave]=est; guardar(); }
+  $('finIcono').textContent='🎉'; $('finTit').textContent=tit; $('finTxt').textContent=txt;
+  $('finEst').textContent='★'.repeat(est)+'☆'.repeat(3-est); mostrar('fin'); di('¡Muy bien!');
+}
+/* Globos: la voz dice una palabra y se toca el globo con su dibujo. Sin vidas ni tiempo. */
+let GL=null;
+function empezarGlobos(){ reiniciar=empezarGlobos; GL={ws:azar(DATOS,8), i:0, fallos:0, resp:false}; mostrar('globos'); rondaGlobos(); }
+function rondaGlobos(){
+  const g=GL, w=g.ws[g.i]; g.resp=false;
+  $('gProg').style.width=(g.i/g.ws.length*100)+'%'; $('gRonda').textContent=(g.i+1)+' / '+g.ws.length; $('gMsg').textContent='';
+  $('gPal').textContent=cap(w.palabra); $('gVoz').onclick=()=>di('Toca el globo de '+w.palabra,true);
+  const cielo=$('cielo'); cielo.innerHTML='';
+  mezcla([w,...otrasPalabras(w,2)]).forEach((x,k)=>{
+    const b=document.createElement('button'); b.className='globo'; b.style.setProperty('--c',COL[(k+g.i)%COL.length]); b.style.setProperty('--d',(k*.35)+'s');
+    b.innerHTML='<span class="bola"><img src="'+imgDe(x)+'" alt=""></span><span class="hilo"></span>';
+    b.onclick=()=>pinchaGlobo(b,x,w); cielo.appendChild(b);
+  });
+  di('Toca el globo de '+w.palabra);
+}
+function pinchaGlobo(b,x,w){
+  const g=GL; if(!g||g.resp) return;
+  if(x===w){
+    g.resp=true; b.classList.add('pop'); sonOk(); $('gMsg').textContent='¡Muy bien!'; $('gMsg').style.color='var(--verde)'; di('¡Muy bien!');
+    setTimeout(()=>{ if(GL!==g) return;
+      if(g.i>=g.ws.length-1){ const est=g.fallos<=1?3:g.fallos<=4?2:1; finMini('recG',est,'¡Globos reventados!','Has encontrado los 8 globos. Fallos: '+g.fallos+'.'); }
+      else { g.i++; rondaGlobos(); } }, 1300);
+  } else {
+    g.fallos++; b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); sonMal();
+    $('gMsg').textContent='Ese es «'+cap(x.palabra)+'». ¡Prueba otro!'; $('gMsg').style.color='var(--rojo)'; di('Ese es '+x.palabra+'. Busca '+w.palabra);
+  }
+}
+$('btnGlobos').onclick=empezarGlobos;
+/* Memoria: parejas de dibujos; al girar una carta la voz dice su nombre. */
+let M=null;
+function empezarMemoria(){
+  reiniciar=empezarMemoria; const ws=azar(DATOS,NPARES);
+  const m=M={cartas:mezcla([...ws,...ws]), abiertas:[], hechas:0, mov:0, bloq:false}; mostrar('memoria');
+  const cont=$('mem'); cont.innerHTML=''; cont.style.gridTemplateColumns='repeat('+(NPARES===3?3:4)+',1fr)'; $('mMsg').textContent=''; $('mMov').textContent='Intentos: 0';
+  m.cartas.forEach((w,i)=>{
+    const c=document.createElement('button'); c.className='carta'; c.innerHTML='<span class="dorso">❓</span><span class="frente"><img src="'+imgDe(w)+'" alt=""><span>'+cap(w.palabra)+'</span></span>';
+    c.onclick=()=>giraCarta(m,c,w); cont.appendChild(c);
+  });
+}
+function giraCarta(m,c,w){
+  if(M!==m||m.bloq||c.classList.contains('vol')||c.classList.contains('par')) return;
+  c.classList.add('vol'); m.abiertas.push({c,w}); di(cap(w.palabra),true);
+  if(m.abiertas.length<2) return;
+  m.mov++; $('mMov').textContent='Intentos: '+m.mov; const [a,b]=m.abiertas; m.abiertas=[]; m.bloq=true;
+  if(a.w===b.w){
+    sonOk(); a.c.classList.add('par'); b.c.classList.add('par'); m.hechas++; $('mMsg').textContent='¡Pareja!'; $('mMsg').style.color='var(--verde)';
+    setTimeout(()=>{ if(M!==m) return; m.bloq=false; $('mMsg').textContent=''; if(m.hechas===NPARES){ const est=m.mov<=NPARES+1?3:m.mov<=NPARES*2?2:1; finMini('recM',est,'¡Todas las parejas!','Lo has hecho en '+m.mov+' intentos.'); } },1000);
+  } else {
+    sonMal(); $('mMsg').textContent='Casi… ¡otra vez!'; $('mMsg').style.color='var(--rojo)';
+    setTimeout(()=>{ if(M!==m) return; a.c.classList.remove('vol'); b.c.classList.remove('vol'); m.bloq=false; $('mMsg').textContent=''; },1400);
+  }
+}
+$('btnMemoria').onclick=empezarMemoria;
+function pintaMini(){
+  const est=k=>'★'.repeat(prog[k]||0)+'☆'.repeat(3-(prog[k]||0));
+  $('btnGlobos').innerHTML='🎈 Globos<small>'+est('recG')+'</small>'; $('btnMemoria').innerHTML='🃏 Memoria<small>'+est('recM')+'</small>';
+}
+const _pm=pintaMapa; pintaMapa=function(){ _pm(); pintaMini(); };
 pintaVoz(); pintaMapa();
 </script>
 </body>
